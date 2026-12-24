@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>BotArena • Cargo Clash</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./bots.js"></script>
+  <script defer src="./duel.js"></script>
+  <script defer src="./league.js"></script>
+  <script defer src="./harbor.js"></script>
+  <script defer src="./screen.js"></script>
+  <script defer src="./ui.js"></script>
+</head>
+<body>
+  <header><div class="shell">
+    <div class="brand">
+      <svg width="40" height="40" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="M9 0h2v4h5v2h2v2h2v7h-2v2h-3v2H5v-2H2v-2H0V8h2V6h2V4h5Z" fill="#ffce50"/>
+        <path d="M4 8h12v6H4zM7 16h6v1H7z" fill="#15192e"/>
+        <path d="M6 9h2v3H6zm6 0h2v3h-2z" fill="#ffffce"/>
+      </svg>
+      <span>BOT<b>ARENA</b></span>
+    </div>
+    <nav aria-label="Main"></nav>
+    <button data-action="rules" id="rules">Rules</button>
+  </div></header>
+  <main id="view" class="shell"></main>
+  <input type="file" id="import" accept=".json,application/json" hidden>
+  <dialog id="manual">
+    <button data-action="close" class="close" aria-label="Close rules">×</button>
+    <span class="kicker">Cargo Clash / Rulebook</span>
+    <h2>Sealed bids</h2>
+    <p>Each seed deals 30 orders. Each shipment needs 1–5 units and has a price ceiling of 8–28 points. Both bots start each leg with 24 units.</p>
+    <p>Both bots privately quote an integer price or pass. They see the order and their own available capacity. A bid must be above cost (3 points per unit), at or below the ceiling and fit the remaining capacity.</p>
+    <p>The lowest valid bid wins. Seat 1 wins equal bids. If neither bid qualifies, nobody scores. Only the winner spends capacity and earns its bid minus cost.</p>
+    <p>Leg 2 replays the same 30 orders with seats swapped and fresh capacity. The higher combined score wins. Equal scores draw.</p>
+    <p class="sub">Shortcuts &nbsp; Space plays or pauses. Use ← and → to step. Home and End jump to the first and last orders.</p>
+  </dialog>
+  <output role="status" id="notice" hidden></output>
+</body>
+</html>
