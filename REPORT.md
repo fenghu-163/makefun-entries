@@ -115,3 +115,13 @@ Evaluating all 18 raw candidates plus `v1` blind to author/track labels against 
   - **Post-Exit Recovery:** **`Free = 1,705.4 MB`** (`Used = 13,878.0 MB`, full memory recovery confirmed)
 - **Post-Exit Residual & Safety Audit:**
   - `LingeringAfter3s = 0`, `Reclaimed = 0`, `UnreclaimedResiduals = 0` (all spawned processes exited cleanly on their own; `44/44` pre-existing host baseline processes remained untouched).
+
+---
+
+## 5. Official Kit Bundle, Redaction & Gate Validation Summary
+
+- **Official Competition Kit:** `u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076-kit` (`bundle_sha256 = 05a9d451a8af6c3a72bba08f8dc167bcd19aab9f950377ed13532f39870910c0`, `makefun 0.1.0`)
+- **Runtime Gate Guardrails (`main.py`):** Enforces pre-write `program/v1` gate invariants (`1 <= len <= 160` characters, non-whitespace, single-line without `\r`/`\n`, no outer quotation-mark wrapping, UTF-8 write to `OUTPUT_PATH` defaulting to `"/output/entry.txt"`).
+- **Transcript Discovery & Privacy Redaction (`makefun bundle`):**
+  - **7 Native Antigravity Sessions Discovered:** `1` `/swarm` coordinator (`49775d6f`), `5` swarm workers (`ideator-1` `d83076e1`, `ideator-2` `b457096c`, `ideator-3` `595870f3`, `builder` `68f94732`, `verifier` `675d687f`), and `1` outer dispatched worker session (`518997e8`), plus `3` user instruction/agent context files and `mcp_servers: []` (`--mcp none`).
+  - **Redaction Applied:** Built-in credential/path/username/email scrubbing plus explicit `--redact` personal-identifier scrubbing verified clean prior to archive creation.
