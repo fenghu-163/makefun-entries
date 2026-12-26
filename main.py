@@ -15,28 +15,27 @@ def geometry(k):
         neighbors.append([j for j in cells if d[j] == 1])
         steps.append([0] + d[:-1])
     target = sum((i + 1) << (4 * i) for i in range(k * k - 1))
-    directions = []
-    # Edges are indexed so every node can refer to the legal continuations
-    # of its last edge, excluding an immediate reversal.
+    # Link directed edges once per width. A continuation carries its own
+    # allowed next steps, excluding the strictly wasteful immediate undo.
+    edges = {}
     for z in cells:
         for j in neighbors[z]:
-            directions.append((z, j))
-    edges = []
-    for z, j in directions:
-        masks = [t << (4 * z) | t << (4 * j) for t in cells]
-        rising = [steps[z][t] > steps[j][t] for t in cells]
-        edges.append((4 * j, masks, rising))
-    onward = [[directions.index((j, d)) for d in neighbors[j] if d != z]
-              for z, j in directions]
-    first = [[directions.index((z, j)) for j in neighbors[z]] for z in cells]
-    return steps, target, edges, onward, first
+            swaps = []
+            for t in cells:
+                mask = t << (4 * z) | t << (4 * j)
+                swaps.append((mask, t if steps[z][t] > steps[j][t] else 0))
+            edges[z, j] = (4 * j, swaps, [])
+    for (z, j), (_, _, following) in edges.items():
+        following.extend(edges[j, d] for d in neighbors[j] if d != z)
+    first = [[edges[z, j] for j in neighbors[z]] for z in cells]
+    return steps, target, first
 
 
 grids = {k: geometry(k) for k in (3, 4)}
 
 
 def solve(k, tiles, cost):
-    steps, goal, edges, onward, first = grids[k]
+    steps, goal, first = grids[k]
     blank = tiles.index(0)
     seen = parity = start = h = 0
     for i, t in enumerate(tiles):
@@ -53,36 +52,37 @@ def solve(k, tiles, cost):
 
     # A slide toward home preserves g+Manhattan. A slide away increases
     # it by twice the tile's cost. Thus search only needs to price detours.
-    moves = [(shift, [(mask, w if up else 0)
-                      for mask, up, w in zip(masks, rising, cost)], onward[i])
-             for i, (shift, masks, rising) in enumerate(edges)]
     closed = set()
     waiting = {}
     prices = []
     active = [(start, first[blank])]
     penalty = 0
     while True:
+        # Within this entire priority level a tile always incurs the
+        # same extra cost, so find its destination bucket just once.
+        by_tile = [None] * 16
         while active:
             board, options = active.pop()
             if board in closed:
                 continue
             closed.add(board)
-            for edge in options:
-                shift, swaps, following = moves[edge]
-                mask, extra = swaps[board >> shift & 15]
+            for shift, swaps, following in options:
+                mask, t = swaps[board >> shift & 15]
                 nxt = board ^ mask
-                if not extra:
+                if not t:
                     if nxt == goal:
                         return h + 2 * penalty
                     active.append((nxt, following))
                 else:
-                    key = penalty + extra
-                    bucket = waiting.get(key)
+                    bucket = by_tile[t]
                     if bucket is None:
-                        heappush(prices, key)
-                        waiting[key] = [(nxt, following)]
-                    else:
-                        bucket.append((nxt, following))
+                        key = penalty + cost[t]
+                        bucket = waiting.get(key)
+                        if bucket is None:
+                            heappush(prices, key)
+                            waiting[key] = bucket = []
+                        by_tile[t] = bucket
+                    bucket.append((nxt, following))
         penalty = heappop(prices)
         active = waiting.pop(penalty)
 
