@@ -55,24 +55,24 @@ def solve(k, tiles, cost):
     closed = set()
     waiting = {}
     prices = []
-    active = [(start, 0, first[blank])]
+    active = [(start, first[blank])]
     penalty = 0
     while True:
         # Within this entire priority level a tile always incurs the
         # same extra cost, so find its destination bucket just once.
         by_tile = [None] * 16
         while active:
-            parent, mask, options = active.pop()
-            board = parent ^ mask
-            if board == goal:
-                return h + 2 * penalty
+            board, options = active.pop()
             if board in closed:
                 continue
             closed.add(board)
             for shift, swaps, following in options:
                 mask, t = swaps[board >> shift & 15]
+                nxt = board ^ mask
                 if not t:
-                    active.append((board, mask, following))
+                    if nxt == goal:
+                        return h + 2 * penalty
+                    active.append((nxt, following))
                 else:
                     bucket = by_tile[t]
                     if bucket is None:
@@ -82,7 +82,7 @@ def solve(k, tiles, cost):
                             heappush(prices, key)
                             waiting[key] = bucket = []
                         by_tile[t] = bucket
-                    bucket.append((board, mask, following))
+                    bucket.append((nxt, following))
         penalty = heappop(prices)
         active = waiting.pop(penalty)
 
