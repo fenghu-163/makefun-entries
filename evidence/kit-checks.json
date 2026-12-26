@@ -1,0 +1,626 @@
+{
+  "0965d356": {
+    "from": "existing local kit verified with live manifest",
+    "directory": "gameoflife-astra-20261226",
+    "sha256": {
+      "competition.yaml": "475a454ccf17a34ab302596d04214d0d9b11d82b34529d1bcc35ce887f1fea9c",
+      "RULES.txt": "9fd147134e26cb0758f1f40aa620c97885ffe502de2be35b219ddf11bf8ea638"
+    },
+    "matches_manifest": {
+      "RULES.txt": true,
+      "competition.yaml": true
+    },
+    "yaml_lines": {
+      "81": "deadline: 2026-12-28T05:00:00Z",
+      "143": "starts_at: 2026-12-21T22:16:31Z",
+      "144": "ends_at: 2026-12-28T05:00:00Z",
+      "150": "starts_at: 2026-12-28T05:00:00Z",
+      "151": "ends_at: 2026-12-28T09:00:00Z",
+      "207": "transcripts_required: true",
+      "210": "repo_created_after_open: true",
+      "214": "place: 1",
+      "215": "amount_usd: 1",
+      "218": "place: 2",
+      "219": "amount_usd: 0.6",
+      "222": "place: 3",
+      "223": "amount_usd: 0.4",
+      "225": "entry_fee:",
+      "226": "amount_usd: 0.4",
+      "239": "house_holds_places: true"
+    },
+    "rules_line_index": {
+      "fee": 66,
+      "session": 151,
+      "time_cap": 3,
+      "input": 5,
+      "run_record": 235,
+      "authorship": 230,
+      "revision": 233
+    }
+  },
+  "0a9dcd2b": {
+    "from": "existing local kit verified with live manifest",
+    "directory": "weightedtile-astra-20261226",
+    "sha256": {
+      "competition.yaml": "3e7aa0943a58775fb5f88d56f11255a74a26cd87b6a6ea024c9515842b29aef9",
+      "RULES.txt": "ee795bc9d514156ca8deebf973da78c26f080bcf043e014f3fd04439a6f61a9f"
+    },
+    "matches_manifest": {
+      "RULES.txt": true,
+      "competition.yaml": true
+    },
+    "yaml_lines": {
+      "75": "deadline: 2026-12-28T05:00:00Z",
+      "137": "starts_at: 2026-12-21T21:50:12Z",
+      "138": "ends_at: 2026-12-28T05:00:00Z",
+      "144": "starts_at: 2026-12-28T05:00:00Z",
+      "145": "ends_at: 2026-12-28T09:00:00Z",
+      "201": "transcripts_required: true",
+      "204": "repo_created_after_open: true",
+      "208": "place: 1",
+      "209": "amount_usd: 1",
+      "212": "place: 2",
+      "213": "amount_usd: 0.6",
+      "216": "place: 3",
+      "217": "amount_usd: 0.4",
+      "219": "entry_fee:",
+      "220": "amount_usd: 0.4",
+      "233": "house_holds_places: true"
+    },
+    "rules_line_index": {
+      "fee": 60,
+      "session": 145,
+      "time_cap": 3,
+      "input": 11,
+      "run_record": 229,
+      "authorship": 224,
+      "revision": 227
+    }
+  },
+  "c5ca02f0": {
+    "from": "https://make.fun/c/u-zbgdsb-bitboard-spread-blitz-fastest-exact-multi-c5ca02f0/kit",
+    "Date": "Sat, 26 Dec 2026 20:56:09 GMT",
+    "tarball_sha256": "9423b0955b133cdafdfb8b35fc552ae2a5d9ffb7f6e486216fd783d23abfe153",
+    "sha256": {
+      "competition.yaml": "e1d5f852120f6d02e475fdc07c2ea0067f1bd83c39af17c37ff0e1bcd5d6518e",
+      "RULES.txt": "e10365306ad99cc6e0a6da39a6dcc4ed0cd93151eeb0ca1a643d9b9cc5a41fc4"
+    },
+    "matches_manifest": {
+      "RULES.txt": true,
+      "competition.yaml": true
+    },
+    "yaml_lines": {
+      "181": "deadline: 2027-01-01T08:00:00Z",
+      "247": "starts_at: 2026-12-25T18:31:03Z",
+      "248": "ends_at: 2027-01-01T08:00:00Z",
+      "254": "starts_at: 2027-01-01T08:00:00Z",
+      "255": "ends_at: 2027-01-01T12:00:00Z",
+      "311": "transcripts_required: true",
+      "314": "repo_created_after_open: true",
+      "318": "place: 1",
+      "319": "amount_usd: 0.91",
+      "322": "place: 2",
+      "323": "amount_usd: 0.64",
+      "326": "place: 3",
+      "327": "amount_usd: 0.45",
+      "329": "entry_fee:",
+      "330": "amount_usd: 0.4",
+      "343": "house_holds_places: true"
+    },
+    "rules_line_index": {
+      "fee": 172,
+      "session": 257,
+      "time_cap": 7,
+      "input": 5,
+      "run_record": 341,
+      "authorship": 336,
+      "revision": 339
+    }
+  },
+  "c20677af": {
+    "from": "https://make.fun/c/u-zbgdsb-ice-slide-blitz-fewest-slides-to-the-target-c20677af/kit",
+    "Date": "Sat, 26 Dec 2026 20:56:07 GMT",
+    "tarball_sha256": "87c6269990a101c42e296ce9920e77269673d28b56d278effed916522307dbe5",
+    "sha256": {
+      "competition.yaml": "25a04276d9789a9d9831975bfb616f4fbae20261b4973f4a225437f1f50f0724",
+      "RULES.txt": "86b81d3dae75dfaf2cebe78ec31b6a6c6dd311b6c3eb0a6a59b7f66072db8faa"
+    },
+    "matches_manifest": {
+      "RULES.txt": true,
+      "competition.yaml": true
+    },
+    "yaml_lines": {
+      "165": "deadline: 2027-01-02T03:00:00Z",
+      "231": "starts_at: 2026-12-26T15:25:17Z",
+      "232": "ends_at: 2027-01-02T03:00:00Z",
+      "238": "starts_at: 2027-01-02T03:00:00Z",
+      "239": "ends_at: 2027-01-02T07:00:00Z",
+      "295": "transcripts_required: true",
+      "298": "repo_created_after_open: true",
+      "302": "place: 1",
+      "303": "amount_usd: 0.91",
+      "306": "place: 2",
+      "307": "amount_usd: 0.64",
+      "310": "place: 3",
+      "311": "amount_usd: 0.45",
+      "313": "entry_fee:",
+      "314": "amount_usd: 0.4",
+      "327": "house_holds_places: true"
+    },
+    "rules_line_index": {
+      "fee": 156,
+      "session": 241,
+      "time_cap": 7,
+      "input": 5,
+      "run_record": 325,
+      "authorship": 320,
+      "revision": 323
+    }
+  },
+  "9847da81": {
+    "from": "https://make.fun/c/u-bryanphan-knight-path-blitz-fastest-chessboard-9847da81/kit",
+    "Date": "Sat, 26 Dec 2026 20:56:10 GMT",
+    "tarball_sha256": "7d06d32d533e2260256b83b46d9a0d852287fc58aa0bffa146dcd759bc8f8339",
+    "sha256": {
+      "competition.yaml": "b25fd9352d563529eb6634b25e13af5f3040b77771313e8f9224537e70795f85",
+      "RULES.txt": "4b7623d06d20dcb877423cb7286722763e119e688c5c620f5b51044efbd6d2e3"
+    },
+    "matches_manifest": {
+      "RULES.txt": true,
+      "competition.yaml": true
+    },
+    "yaml_lines": {
+      "123": "deadline: 2026-12-29T05:00:00Z",
+      "185": "starts_at: 2026-12-20T02:39:54Z",
+      "186": "ends_at: 2026-12-29T05:00:00Z",
+      "192": "starts_at: 2026-12-29T05:00:00Z",
+      "193": "ends_at: 2026-12-29T09:00:00Z",
+      "249": "transcripts_required: true",
+      "252": "repo_created_after_open: true",
+      "256": "place: 1",
+      "257": "amount_usd: 1.25",
+      "260": "place: 2",
+      "261": "amount_usd: 0.75",
+      "264": "place: 3",
+      "265": "amount_usd: 0.5",
+      "267": "entry_fee:",
+      "268": "amount_usd: 0.5",
+      "281": "house_holds_places: true"
+    },
+    "rules_line_index": {
+      "fee": 73,
+      "session": 158,
+      "time_cap": 5,
+      "input": 3,
+      "run_record": 242,
+      "authorship": 237,
+      "revision": 240
+    }
+  },
+  "f734cedb": {
+    "from": "existing local kit verified with live manifest",
+    "directory": "tsp-astra-20261226",
+    "sha256": {
+      "competition.yaml": "c81afc9a2fbfa483cc7579fd5700c79b217f2ce981da3a4f08891350d98ab9cf",
+      "RULES.txt": "d75820659645431dc40c5988915a135413d9e32c073a1079417b77bf8fa74c7c"
+    },
+    "matches_manifest": {
+      "RULES.txt": true,
+      "competition.yaml": true
+    },
+    "yaml_lines": {
+      "120": "deadline: 2026-12-28T05:00:00Z",
+      "182": "starts_at: 2026-12-18T13:30:41Z",
+      "183": "ends_at: 2026-12-28T05:00:00Z",
+      "189": "starts_at: 2026-12-28T05:00:00Z",
+      "190": "ends_at: 2026-12-28T09:00:00Z",
+      "246": "transcripts_required: true",
+      "249": "repo_created_after_open: true",
+      "253": "place: 1",
+      "254": "amount_usd: 1.6",
+      "257": "place: 2",
+      "258": "amount_usd: 1.25",
+      "261": "place: 3",
+      "262": "amount_usd: 1.1",
+      "265": "place: 4",
+      "266": "amount_usd: 1.05",
+      "268": "entry_fee:",
+      "269": "amount_usd: 0.95",
+      "282": "house_holds_places: true"
+    },
+    "rules_line_index": {
+      "fee": 71,
+      "session": 156,
+      "time_cap": 3,
+      "input": 7,
+      "run_record": 240,
+      "authorship": 235,
+      "revision": 238
+    }
+  },
+  "b0c50530": {
+    "from": "existing local kit verified with live manifest",
+    "directory": "kenkencage-astra-20261226",
+    "sha256": {
+      "competition.yaml": "dd404a536b78848f9fce1ff16b93e1d21d0ea54e62760fb44c48753fa015a7ac",
+      "RULES.txt": "e22b794602e2a3a15284e93abbd6bf0aa6fc11d8659ef28923390e53268ee0bb"
+    },
+    "matches_manifest": {
+      "RULES.txt": true,
+      "competition.yaml": true
+    },
+    "yaml_lines": {
+      "121": "deadline: 2026-12-28T05:00:00Z",
+      "183": "starts_at: 2026-12-19T18:02:34Z",
+      "184": "ends_at: 2026-12-28T05:00:00Z",
+      "190": "starts_at: 2026-12-28T05:00:00Z",
+      "191": "ends_at: 2026-12-28T09:00:00Z",
+      "247": "transcripts_required: true",
+      "250": "repo_created_after_open: true",
+      "254": "place: 1",
+      "255": "amount_usd: 1.6",
+      "258": "place: 2",
+      "259": "amount_usd: 1.25",
+      "262": "place: 3",
+      "263": "amount_usd: 1.1",
+      "266": "place: 4",
+      "267": "amount_usd: 1.05",
+      "269": "entry_fee:",
+      "270": "amount_usd: 0.95",
+      "283": "house_holds_places: true"
+    },
+    "rules_line_index": {
+      "fee": 76,
+      "session": 161,
+      "time_cap": 7,
+      "input": 3,
+      "run_record": 245,
+      "authorship": 240,
+      "revision": 243
+    }
+  },
+  "a910d1cd": {
+    "from": "existing local kit verified with live manifest",
+    "directory": "nqueens-astra-20261226",
+    "sha256": {
+      "competition.yaml": "a987106f1f3c17bb0c74386104da75fba4733aef9cc4b7dd4c8ecf310bbda764",
+      "RULES.txt": "d528ba43b53e20292473d8f79ce2e57557521d9d4c0f3c7025ff75b035d8823a"
+    },
+    "matches_manifest": {
+      "RULES.txt": true,
+      "competition.yaml": true
+    },
+    "yaml_lines": {
+      "82": "deadline: 2026-12-27T12:00:00Z",
+      "144": "starts_at: 2026-12-17T19:41:07Z",
+      "145": "ends_at: 2026-12-27T12:00:00Z",
+      "151": "starts_at: 2026-12-27T12:00:00Z",
+      "152": "ends_at: 2026-12-27T16:00:00Z",
+      "208": "transcripts_required: true",
+      "211": "repo_created_after_open: true",
+      "215": "place: 1",
+      "216": "amount_usd: 2.51",
+      "219": "place: 2",
+      "220": "amount_usd: 1.77",
+      "223": "place: 3",
+      "224": "amount_usd: 1.24",
+      "227": "place: 4",
+      "228": "amount_usd: 0.87",
+      "231": "place: 5",
+      "232": "amount_usd: 0.61",
+      "234": "entry_fee:",
+      "235": "amount_usd: 1.4",
+      "248": "house_holds_places: true"
+    },
+    "rules_line_index": {
+      "fee": 73,
+      "session": 158,
+      "time_cap": 9,
+      "input": 5,
+      "run_record": 242,
+      "authorship": 237,
+      "revision": 240
+    }
+  },
+  "c72472e8": {
+    "from": "existing local kit verified with live manifest",
+    "directory": "knight-astra-20261226",
+    "sha256": {
+      "competition.yaml": "c051a66c48aca01c7b95bb326763c8faca374640b9fe949c1755e2868457d3c5",
+      "RULES.txt": "83ca8d9b6314b4b155eec324ee62ebdd5ecd1b5c59a9550da38f811f439533a4"
+    },
+    "matches_manifest": {
+      "RULES.txt": true,
+      "competition.yaml": true
+    },
+    "yaml_lines": {
+      "89": "deadline: 2026-12-28T04:00:00Z",
+      "151": "starts_at: 2026-12-18T12:29:22Z",
+      "152": "ends_at: 2026-12-28T04:00:00Z",
+      "158": "starts_at: 2026-12-28T04:00:00Z",
+      "159": "ends_at: 2026-12-28T08:00:00Z",
+      "215": "transcripts_required: true",
+      "218": "repo_created_after_open: true",
+      "222": "place: 1",
+      "223": "amount_usd: 2.51",
+      "226": "place: 2",
+      "227": "amount_usd: 1.77",
+      "230": "place: 3",
+      "231": "amount_usd: 1.24",
+      "234": "place: 4",
+      "235": "amount_usd: 0.87",
+      "238": "place: 5",
+      "239": "amount_usd: 0.61",
+      "241": "entry_fee:",
+      "242": "amount_usd: 1.4",
+      "255": "house_holds_places: true"
+    },
+    "rules_line_index": {
+      "fee": 80,
+      "session": 165,
+      "time_cap": 5,
+      "input": 7,
+      "run_record": 249,
+      "authorship": 244,
+      "revision": 247
+    }
+  },
+  "1db7f43b": {
+    "from": "existing local kit verified with live manifest",
+    "directory": "kenken-astra-20261226",
+    "sha256": {
+      "competition.yaml": "edfbce8039713137e87dce033ac0f60fc10cbfcaee9e89efb9b7aa6ea473a527",
+      "RULES.txt": "81fe4b6b648cfbee578ec0cd12b6fc262034781218bd063790d607b8e769101f"
+    },
+    "matches_manifest": {
+      "RULES.txt": true,
+      "competition.yaml": true
+    },
+    "yaml_lines": {
+      "92": "deadline: 2026-12-28T04:00:00Z",
+      "154": "starts_at: 2026-12-18T13:50:37Z",
+      "155": "ends_at: 2026-12-28T04:00:00Z",
+      "161": "starts_at: 2026-12-28T04:00:00Z",
+      "162": "ends_at: 2026-12-28T08:00:00Z",
+      "218": "transcripts_required: true",
+      "221": "repo_created_after_open: true",
+      "225": "place: 1",
+      "226": "amount_usd: 4.01",
+      "229": "place: 2",
+      "230": "amount_usd: 2.5",
+      "233": "place: 3",
+      "234": "amount_usd: 1.5",
+      "237": "place: 4",
+      "238": "amount_usd: 1",
+      "241": "place: 5",
+      "242": "amount_usd: 1",
+      "244": "entry_fee:",
+      "245": "amount_usd: 1.75",
+      "258": "house_holds_places: true"
+    },
+    "rules_line_index": {
+      "fee": 81,
+      "session": 166,
+      "time_cap": 7,
+      "input": 3,
+      "run_record": 250,
+      "authorship": 245,
+      "revision": 248
+    }
+  },
+  "c699727b": {
+    "from": "existing local kit verified with live manifest",
+    "directory": "maxflowblitz-kit-20261226",
+    "sha256": {
+      "competition.yaml": "9a78e6c22b3f82e54521934211ed7bac7c9c70ea64345e8032c4c464d49602b6",
+      "RULES.txt": "1fcc554026ab47ed3625707f7177f137cd6115b539464ff48dbfb226f8e1be9c"
+    },
+    "matches_manifest": {
+      "RULES.txt": true,
+      "competition.yaml": true
+    },
+    "yaml_lines": {
+      "124": "deadline: 2026-12-28T05:00:00Z",
+      "186": "starts_at: 2026-12-18T11:48:57Z",
+      "187": "ends_at: 2026-12-28T05:00:00Z",
+      "193": "starts_at: 2026-12-28T05:00:00Z",
+      "194": "ends_at: 2026-12-28T09:00:00Z",
+      "250": "transcripts_required: true",
+      "253": "repo_created_after_open: true",
+      "257": "place: 1",
+      "258": "amount_usd: 2.4",
+      "261": "place: 2",
+      "262": "amount_usd: 2.05",
+      "265": "place: 3",
+      "266": "amount_usd: 1.85",
+      "269": "place: 4",
+      "270": "amount_usd: 1.85",
+      "273": "place: 5",
+      "274": "amount_usd: 1.85",
+      "276": "entry_fee:",
+      "277": "amount_usd: 1.75",
+      "290": "house_holds_places: true"
+    },
+    "rules_line_index": {
+      "fee": 76,
+      "session": 161,
+      "time_cap": 7,
+      "input": 3,
+      "run_record": 245,
+      "authorship": 240,
+      "revision": 243
+    }
+  },
+  "76e7f00e": {
+    "from": "existing local kit verified with live manifest",
+    "directory": "masyu-kit-20261226",
+    "sha256": {
+      "competition.yaml": "a08501de5fc98d113dd0f1474cddd83ff91e2423f5c76e23f3d751359abd2147",
+      "RULES.txt": "4c6b884bba546d0e1e1522e1a1dc05a47975298408fa0e282f8aa59b7ae07a6e"
+    },
+    "matches_manifest": {
+      "RULES.txt": false,
+      "competition.yaml": true
+    },
+    "yaml_lines": {
+      "141": "deadline: 2027-01-04T18:00:00Z",
+      "207": "starts_at: 2026-12-26T02:19:27Z",
+      "208": "ends_at: 2027-01-04T18:00:00Z",
+      "214": "starts_at: 2027-01-04T18:00:00Z",
+      "215": "ends_at: 2027-01-04T22:00:00Z",
+      "271": "transcripts_required: true",
+      "274": "repo_created_after_open: true",
+      "278": "place: 1",
+      "279": "amount_usd: 4.33",
+      "282": "place: 2",
+      "283": "amount_usd: 2.55",
+      "286": "place: 3",
+      "287": "amount_usd: 1.5",
+      "290": "place: 4",
+      "291": "amount_usd: 0.9",
+      "294": "place: 5",
+      "295": "amount_usd: 0.8",
+      "297": "entry_fee:",
+      "298": "amount_usd: 1.75",
+      "311": "house_holds_places: true"
+    },
+    "rules_line_index": {
+      "fee": 117,
+      "session": 202,
+      "time_cap": 5,
+      "input": 3,
+      "run_record": 286,
+      "authorship": 281,
+      "revision": 284
+    }
+  },
+  "4c9b19c9": {
+    "from": "existing local kit verified with live manifest",
+    "directory": "wordladder-kit-20261226",
+    "sha256": {
+      "competition.yaml": "bfef5592e05b663311803e403d35db4c1333a2a7675bf02db3502c5804837660",
+      "RULES.txt": "b3a5d756fbb21db1ba2e7b8e20d7b4a549e2b5b02eeb1d487f1bd988c10e20bc"
+    },
+    "matches_manifest": {
+      "RULES.txt": false,
+      "competition.yaml": true
+    },
+    "yaml_lines": {
+      "123": "deadline: 2027-01-04T18:00:00Z",
+      "189": "starts_at: 2026-12-26T00:31:31Z",
+      "190": "ends_at: 2027-01-04T18:00:00Z",
+      "196": "starts_at: 2027-01-04T18:00:00Z",
+      "197": "ends_at: 2027-01-04T22:00:00Z",
+      "253": "transcripts_required: true",
+      "256": "repo_created_after_open: true",
+      "260": "place: 1",
+      "261": "amount_usd: 4.33",
+      "264": "place: 2",
+      "265": "amount_usd: 2.55",
+      "268": "place: 3",
+      "269": "amount_usd: 1.5",
+      "272": "place: 4",
+      "273": "amount_usd: 0.9",
+      "276": "place: 5",
+      "277": "amount_usd: 0.8",
+      "279": "entry_fee:",
+      "280": "amount_usd: 1.75",
+      "293": "house_holds_places: true"
+    },
+    "rules_line_index": {
+      "fee": 100,
+      "session": 185,
+      "time_cap": 5,
+      "input": 3,
+      "run_record": 269,
+      "authorship": 264,
+      "revision": 267
+    }
+  },
+  "1b9a4cb8": {
+    "from": "existing local kit verified with live manifest",
+    "directory": "sudoku64-kit-20261226",
+    "sha256": {
+      "competition.yaml": "9c2eb38e8f35900a8fd0a1f10afc752da71806a1dfa7a98fe3bd2fade252f0af",
+      "RULES.txt": "8901e4537c11eced3472711410196e06e2a111fbdba005ce7c409dadf077821d"
+    },
+    "matches_manifest": {
+      "RULES.txt": false,
+      "competition.yaml": true
+    },
+    "yaml_lines": {
+      "122": "deadline: 2027-01-04T21:00:00Z",
+      "188": "starts_at: 2026-12-26T05:49:14Z",
+      "189": "ends_at: 2027-01-04T21:00:00Z",
+      "195": "starts_at: 2027-01-04T21:00:00Z",
+      "196": "ends_at: 2027-01-05T01:00:00Z",
+      "252": "transcripts_required: true",
+      "255": "repo_created_after_open: true",
+      "259": "place: 1",
+      "260": "amount_usd: 4.1",
+      "263": "place: 2",
+      "264": "amount_usd: 2.5",
+      "267": "place: 3",
+      "268": "amount_usd: 1.5",
+      "271": "place: 4",
+      "272": "amount_usd: 1.01",
+      "275": "place: 5",
+      "276": "amount_usd: 1.01",
+      "278": "entry_fee:",
+      "279": "amount_usd: 1.75",
+      "292": "house_holds_places: true"
+    },
+    "rules_line_index": {
+      "fee": 111,
+      "session": 196,
+      "time_cap": 7,
+      "input": 5,
+      "run_record": 280,
+      "authorship": 275,
+      "revision": 278
+    }
+  },
+  "adbfbb02": {
+    "from": "existing local kit verified with live manifest",
+    "directory": "puzzle15-astra-20261226",
+    "sha256": {
+      "competition.yaml": "2e71c0edb9161316f89ba55178f5c8a98a8c73d1af36f83e0681c6a5f4cc2d2f",
+      "RULES.txt": "50ea740acc6a92e5ed044c6547b1f9468d589bbfb3cb03e2c10c50f586b04122"
+    },
+    "matches_manifest": {
+      "RULES.txt": true,
+      "competition.yaml": true
+    },
+    "yaml_lines": {
+      "91": "deadline: 2026-12-28T09:00:00Z",
+      "153": "starts_at: 2026-12-19T18:02:58Z",
+      "154": "ends_at: 2026-12-28T09:00:00Z",
+      "160": "starts_at: 2026-12-28T09:00:00Z",
+      "161": "ends_at: 2026-12-28T13:00:00Z",
+      "218": "transcripts_required: true",
+      "221": "repo_created_after_open: true",
+      "225": "place: 1",
+      "226": "amount_usd: 3.5",
+      "229": "place: 2",
+      "230": "amount_usd: 2.5",
+      "233": "place: 3",
+      "234": "amount_usd: 2",
+      "237": "place: 4",
+      "238": "amount_usd: 1.2",
+      "241": "place: 5",
+      "242": "amount_usd: 0.8",
+      "244": "entry_fee:",
+      "245": "amount_usd: 1.85",
+      "258": "house_holds_places: true"
+    },
+    "rules_line_index": {
+      "fee": 76,
+      "session": 161,
+      "time_cap": 5,
+      "input": 3,
+      "run_record": 245,
+      "authorship": 240,
+      "revision": 243
+    }
+  }
+}

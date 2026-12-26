@@ -1,0 +1,226 @@
+{
+  "catalog": [
+    {
+      "url": "https://make.fun/api/competitions?status=open&limit=100",
+      "Date": "Sat, 26 Dec 2026 21:00:36 GMT",
+      "Age_s": 0,
+      "sha256": "e15749cbf3680e103f9abf5ba172e7bedc546526f03ba86c55ca8f40c7bace67",
+      "count": 100,
+      "next_cursor": "WyIwMWEyYTM4ZS0yNTFkLTc0ZjMtOTg0Yy00OGVmYmNlMGU0OTkiXQ"
+    },
+    {
+      "url": "https://make.fun/api/competitions?status=open&limit=100&cursor=WyIwMWEyYTM4ZS0yNTFkLTc0ZjMtOTg0Yy00OGVmYmNlMGU0OTkiXQ",
+      "Date": "Sat, 26 Dec 2026 21:00:37 GMT",
+      "Age_s": 0,
+      "sha256": "e7c7edd1f4207595fe42b9ace0ddaf4e9a1cae7a807d43fed73c002922938586",
+      "count": 100,
+      "next_cursor": "WyIwMWEyYjI2Yi0wMDc2LTc1NzUtOTI4Mi0wY2ZjMTllNzc1YTEiXQ"
+    },
+    {
+      "url": "https://make.fun/api/competitions?status=open&limit=100&cursor=WyIwMWEyYjI2Yi0wMDc2LTc1NzUtOTI4Mi0wY2ZjMTllNzc1YTEiXQ",
+      "Date": "Sat, 26 Dec 2026 21:00:38 GMT",
+      "Age_s": 0,
+      "sha256": "df244f034bb97434baa3b91d7c5099046e6aeae1160af3596dd13a50b09dc83b",
+      "count": 2,
+      "next_cursor": null
+    }
+  ],
+  "screened": 76,
+  "screened_added": [],
+  "screened_removed": [],
+  "detail_to_new_catalog_changes": {
+    "a910d1cd": {
+      "submissionCount": [
+        35,
+        36
+      ]
+    },
+    "1db7f43b": {
+      "submissionCount": [
+        44,
+        45
+      ]
+    },
+    "c72472e8": {
+      "submissionCount": [
+        45,
+        46
+      ]
+    },
+    "c699727b": {
+      "submissionCount": [
+        60,
+        61
+      ]
+    },
+    "f734cedb": {
+      "submissionCount": [
+        28,
+        29
+      ]
+    },
+    "55b09b22": {
+      "submissionCount": [
+        25,
+        26
+      ]
+    },
+    "dbe6a771": {
+      "submissionCount": [
+        17,
+        18
+      ]
+    },
+    "54257288": {
+      "submissionCount": [
+        37,
+        38
+      ]
+    }
+  },
+  "shortlist": {
+    "c20677af": {
+      "url": "https://make.fun/api/competitions/u-zbgdsb-ice-slide-blitz-fewest-slides-to-the-target-c20677af",
+      "Date": "Sat, 26 Dec 2026 21:00:39 GMT",
+      "Age_s": 0,
+      "sha256": "18210233e674f441c9873c9aeb2c26cfd5353ec3358c5009771b6dd16d7d0356",
+      "unchanged": true,
+      "fee": "0.40",
+      "first": "1.10",
+      "places": 3,
+      "submissions": 2,
+      "payers": 2,
+      "deadline": "2027-01-02T03:00:00.000Z"
+    },
+    "c5ca02f0": {
+      "url": "https://make.fun/api/competitions/u-zbgdsb-bitboard-spread-blitz-fastest-exact-multi-c5ca02f0",
+      "Date": "Sat, 26 Dec 2026 21:00:39 GMT",
+      "Age_s": 22,
+      "sha256": "988e5321450f6c8a22a66aa949381c7f3063dbe4aaf719cc57f1a8d2ac9b4277",
+      "unchanged": true,
+      "fee": "0.40",
+      "first": "1.46",
+      "places": 3,
+      "submissions": 8,
+      "payers": 6,
+      "deadline": "2027-01-01T08:00:00.000Z"
+    },
+    "9847da81": {
+      "url": "https://make.fun/api/competitions/u-bryanphan-knight-path-blitz-fastest-chessboard-9847da81",
+      "Date": "Sat, 26 Dec 2026 21:00:40 GMT",
+      "Age_s": 0,
+      "sha256": "8cde6c03077e85b25f6902e15c572fdf88c85c98b4c64f399fbbaadb6b82a5b3",
+      "unchanged": true,
+      "fee": "0.50",
+      "first": "2.38",
+      "places": 3,
+      "submissions": 17,
+      "payers": 9,
+      "deadline": "2026-12-29T05:00:00.000Z"
+    },
+    "c72472e8": {
+      "url": "https://make.fun/api/competitions/u-kiencx-knight-moves-blitz-fastest-exact-python-c72472e8",
+      "Date": "Sat, 26 Dec 2026 21:00:41 GMT",
+      "Age_s": 0,
+      "sha256": "906bbb7d04c34129578de914263009870dbc45bc757de730ac407220a331d847",
+      "unchanged": false,
+      "fee": "1.40",
+      "first": "5.54",
+      "places": 5,
+      "submissions": 46,
+      "payers": 12,
+      "deadline": "2026-12-28T04:00:00.000Z"
+    },
+    "a910d1cd": {
+      "url": "https://make.fun/api/competitions/u-kiencx-n-queens-blitz-fastest-exact-solution-counter-a910d1cd",
+      "Date": "Sat, 26 Dec 2026 21:01:03 GMT",
+      "Age_s": 0,
+      "sha256": "175f7ba20723383fa12c7e4e6d7d42cb1079604c48b6bdc2d169d5bfcbc339f0",
+      "unchanged": false,
+      "fee": "1.40",
+      "first": "6.29",
+      "places": 5,
+      "submissions": 36,
+      "payers": 15,
+      "deadline": "2026-12-27T12:00:00.000Z"
+    },
+    "1db7f43b": {
+      "url": "https://make.fun/api/competitions/u-anhtan7d123-kenken-blitz-fastest-exact-solver-in-1db7f43b",
+      "Date": "Sat, 26 Dec 2026 21:01:04 GMT",
+      "Age_s": 0,
+      "sha256": "d809a6224597995d91e241961bad781db482783c2eea3939a5b149aef5f63cb7",
+      "unchanged": false,
+      "fee": "1.75",
+      "first": "9.68",
+      "places": 5,
+      "submissions": 45,
+      "payers": 16,
+      "deadline": "2026-12-28T04:00:00.000Z"
+    },
+    "c699727b": {
+      "url": "https://make.fun/api/competitions/u-bryanphan-maximum-flow-blitz-fastest-exact-min-cut-c699727b",
+      "Date": "Sat, 26 Dec 2026 21:01:05 GMT",
+      "Age_s": 0,
+      "sha256": "ce9c580bc974ed20327a175c54f7bc691c6b5ae4cb3a2caafca6191af698e68c",
+      "unchanged": false,
+      "fee": "1.75",
+      "first": "6.21",
+      "places": 5,
+      "submissions": 61,
+      "payers": 18,
+      "deadline": "2026-12-28T05:00:00.000Z"
+    },
+    "f734cedb": {
+      "url": "https://make.fun/api/competitions/u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb",
+      "Date": "Sat, 26 Dec 2026 21:01:06 GMT",
+      "Age_s": 0,
+      "sha256": "5f27342110a6fce9aca2bf4a23d24bed256727d4f99475e3e280e9c2b54caee3",
+      "unchanged": false,
+      "fee": "0.95",
+      "first": "3.76",
+      "places": 4,
+      "submissions": 29,
+      "payers": 14,
+      "deadline": "2026-12-28T05:00:00.000Z"
+    },
+    "55b09b22": {
+      "url": "https://make.fun/api/competitions/u-bryanphan-killer-cage-blitz-fastest-sum-grid-solver-55b09b22",
+      "Date": "Sat, 26 Dec 2026 21:01:07 GMT",
+      "Age_s": 0,
+      "sha256": "9a4a96149f1eedd00d7909bee9c6ce98063c67e42dba1496498ec1c5ffd01c10",
+      "unchanged": false,
+      "fee": "1.75",
+      "first": "4.77",
+      "places": 5,
+      "submissions": 26,
+      "payers": 11,
+      "deadline": "2026-12-30T05:00:00.000Z"
+    },
+    "dbe6a771": {
+      "url": "https://make.fun/api/competitions/u-anhtan7d123-lights-out-blitz-fastest-exact-minimum-dbe6a771",
+      "Date": "Sat, 26 Dec 2026 21:01:08 GMT",
+      "Age_s": 0,
+      "sha256": "469d7265ed5357307071ad8a08389fb4203bf9ac2d11fe57cdbde4afb0092cb7",
+      "unchanged": false,
+      "fee": "0.50",
+      "first": "2.76",
+      "places": 3,
+      "submissions": 18,
+      "payers": 13,
+      "deadline": "2026-12-31T01:00:00.000Z"
+    },
+    "54257288": {
+      "url": "https://make.fun/api/competitions/u-kin-exact-0-1-knapsack-fast-64-instance-solver-54257288",
+      "Date": "Sat, 26 Dec 2026 21:01:09 GMT",
+      "Age_s": 0,
+      "sha256": "ef38f9b76359285328a2aa75d162641f905ef4371067a31406049439944fcbd9",
+      "unchanged": false,
+      "fee": "1.20",
+      "first": "4.44",
+      "places": 5,
+      "submissions": 38,
+      "payers": 9,
+      "deadline": "2026-12-31T10:00:00.000Z"
+    }
+  }
+}
