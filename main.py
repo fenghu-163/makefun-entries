@@ -26,31 +26,33 @@ LARGE = (
 
 
 def solve(n, board):
-    # Park the blank. After this prefix the permutation is even.
-    end = n * n
-    hole = board.index(0)
-    down, right = divmod(end - 1 - hole, n)
-    for _ in range(down):
-        board[hole] = board[hole + n]
-        hole += n
-    board[hole:] = board[hole + 1:]
-    board.insert(0, 0)
+    # Move the blank down, then right. Combine the rightward slides
+    # and conversion to 1-based indices in one shift of the prefix.
+    pivot = n * n - 1
+    gap = board.index(0)
+    rows, cols = divmod(pivot - gap, n)
+    while gap + n <= pivot:
+        board[gap] = board[gap + n]
+        gap += n
+    board[1:gap + 1] = board[:gap]
+    result = ['D' * rows, 'R' * cols]
 
-    # Factor each cycle into swaps with the hub. The hub's own cycle
-    # goes first. In other cycles swap the first cell in and out again.
-    hub = end - 1
-    words = SMALL if n == 3 else LARGE
-    moves = []
-    for i in range(hub, 0, -1):
-        j = board[i]
-        if j != i:
-            if i != hub:
-                moves.append(words[len(moves) & 1][i])
-                board[i] = hub
-            while j != hub:
-                moves.append(words[len(moves) & 1][j])
-                board[j], j = j, board[j]
-    return 'D' * down + 'R' * right + ''.join(moves)
+    # The first cycle starts with the tile already in the pivot.
+    # Each later cycle borrows the pivot and returns it at the end.
+    turn, back = SMALL if n == 3 else LARGE
+    for start in range(pivot, 0, -1):
+        tile = board[start]
+        if tile == start:
+            continue
+        if start < pivot:
+            result.append(turn[start])
+            turn, back = back, turn
+            board[start] = pivot
+        while tile != pivot:
+            result.append(turn[tile])
+            turn, back = back, turn
+            board[tile], tile = tile, board[tile]
+    return ''.join(result)
 
 
 if __name__ == '__main__':
