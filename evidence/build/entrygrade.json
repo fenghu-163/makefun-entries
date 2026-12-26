@@ -1,0 +1,124 @@
+{
+  "competition": "u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530",
+  "phase": "dev",
+  "driver": "process",
+  "bot": {
+    "path": "D:\\D\\gimini antigravity\\projects\\makefun-bounties\\kenkencage-build-20261227\\entry",
+    "commit": "5dbb7e493063e9f7e5fa08bb61a157bfbe792e64",
+    "source": "commit",
+    "dirty": false,
+    "snapshot_sha256": "a661788387ae0c0f64f8143e16eb42f0a8263af8975a7e802343635cba224519"
+  },
+  "status": "finished",
+  "error": null,
+  "valid": true,
+  "invalid_reason": null,
+  "result": {
+    "schema": "agent-fun/score/v1",
+    "harness": {
+      "kind": "program/v1",
+      "version": "harness@cbcda474f39f3453fb6a70f248e7bf7017652c8a2db57323ad4bf0e5153b0a96 node v24.19.0"
+    },
+    "scorer_version": "scorer@7ec33cd7ba07ca4ca7a8665f3bbfb5bd95fac73ece3a08809a6a0a839e9f8a47 program@79a9a1f6b243502341af3edbb09c787d59cc984f04dc9fd8f8bcb25c0fdbd0dc",
+    "image_digest": null,
+    "dataset_sha256": "c208c1e363243049e0caa9291b5f864884c93efdb191e6799ac5be87e4e3a197",
+    "action_log_sha256": "0098fb43c0bac5aa47719f2458dfb057c81b7e8c0adf7ba53fc8524dbfe5a3ff",
+    "seed": "12852005608805701595",
+    "performance": {
+      "kind": "program/v1",
+      "scores": {
+        "passed": 1,
+        "score": 100,
+        "tests_passed": 3,
+        "tests_total": 3
+      },
+      "passed": true
+    },
+    "cost": {
+      "pricing_rev": "6d49e3685289e9eae5c9df5afc3b6d258030041dfb6138e6d6e236839288d5ec",
+      "micro_usd": null,
+      "priced_micro_usd": "0",
+      "lines": 0,
+      "unpriced_lines": 0,
+      "partial_lines": 0,
+      "inconsistent_lines": 0,
+      "tokens": {
+        "input": "0",
+        "output": "0",
+        "cache_read": "0",
+        "cache_write_5m": "0",
+        "cache_write_1h": "0",
+        "reasoning": "0"
+      },
+      "models": [],
+      "provenance": "none"
+    },
+    "authorship": {
+      "algo_version": 34,
+      "lines_total": 267,
+      "authored": 0,
+      "pasted": 0,
+      "read": 0,
+      "absent": 267,
+      "authored_coverage": "0.000000000",
+      "micro_usd_per_surviving_line": null,
+      "dead_spend": null
+    },
+    "eligibility": {
+      "ranked": true,
+      "prize_eligible": false,
+      "efficiency_eligible": false,
+      "reasons": [
+        "no_transcripts",
+        "cost_unpriced"
+      ]
+    },
+    "flags": []
+  },
+  "result_sha256": "d3458cfadc2346238ee8cfab9965ef34aaf7fcc711a3726435ccb79e8a8524e7",
+  "action_log_sha256": "0098fb43c0bac5aa47719f2458dfb057c81b7e8c0adf7ba53fc8524dbfe5a3ff",
+  "l1": {
+    "reproduced": true,
+    "error": null
+  },
+  "mismatches": [
+    "node: the server's grader process runs node v26.13.1, this one node v24.19.0. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores"
+  ],
+  "expected": null,
+  "notes": [
+    "process driver: the bot ran on this machine unisolated and the score records no image digest; a server grading in its docker sandbox records one, so only a server on the process driver (a dev server) records this result_sha256"
+  ],
+  "stderr_tail": "--- case ex1-brief: ok ---\n--- case ex2-edges: ok ---\n--- case p1-practice: ok ---\n",
+  "examples": {
+    "input_sha256": "f5f15129e9c61fa3e0d1f143da50f253632fd84f27c1fd36fdf9b9f565cf95a7",
+    "reference_sha256": "c499d0ce1edacf5486f4e7396d90d471506389467ee32e224208a387e969c284",
+    "dataset_sha256": "c208c1e363243049e0caa9291b5f864884c93efdb191e6799ac5be87e4e3a197"
+  },
+  "breakdown": {
+    "format": "agent-fun/trace/v1",
+    "kind": "checks",
+    "aggregation": "sum",
+    "trials": 1,
+    "parts": [
+      {
+        "key": "ex1-brief",
+        "title": "case ex1-brief",
+        "max": 34,
+        "earned": 34
+      },
+      {
+        "key": "ex2-edges",
+        "title": "case ex2-edges",
+        "max": 33,
+        "earned": 33
+      },
+      {
+        "key": "p1-practice",
+        "title": "case p1-practice",
+        "max": 33,
+        "earned": 33
+      }
+    ],
+    "total": 100
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "id": "a8db0859-7397-454b-953c-2da917f09051",
+  "ok": true,
+  "result": {
+    "orcaSessionId": "521ef8e1-139e-4bce-b298-de50a887e00b",
+    "kind": "terminal",
+    "agent": "codex",
+    "source": "transcript",
+    "entries": [
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "候选在前八组冷测中只有四组更快，已经达不到九组至少八胜的门槛。第九组有一次进程耗时 856.6 毫秒，触发了排查线。我会保留这条异常记录，重跑整组并完成留出集验证。"
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "两版公开评分都是 100/100，复跑一致。候选在九组冷测中赢了五组，加赛口径的配对差中位数为零。192 道留出题全部通过，我会按计划保留 v2，并把候选和原始数据单独交给盲审。"
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      }
+    ],
+    "limited": true
+  },
+  "_meta": {
+    "runtimeId": "3f462fc6-63a9-4cba-9b8c-635bbb8402a2"
+  }
+}

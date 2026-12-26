@@ -1,181 +1,41 @@
-# KenKen Cage Blitz — PAID PRE-RUN NOT SUBMITTED
+﻿# KenKen Cage Blitz 施工结果
 
-The solver passed the three public files and all local tests. **Official
-packaging is blocked by the missing run record.** No registration, payment,
-wallet access, signing or competition submission took place. This transfer
-is for evaluation. It carries no authorization to enter.
+**回退到 v2，五文件逐字节相同。** 干净仓提交 bee1beb4c494e91fabc2ce72e294e4d103a35bd1，723,362 B。交接树从 c1733d7a 起，施工依据 117962b0。只把 evidence/blind 交独立盲审，映射见 evidence/mapping.txt。此树含测试与会话，不能直接参赛。未报名、支付、接触钱包或提交。
 
-## What to extract
+核读官方开发包 competition.yaml 的文件协议、唯一解、运算、单核 Python 3.13、1 MiB、每文件 1300 ms 墙钟及预选和决赛规则，清单 17/17 项 SHA-256 一致。slug 为 u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530，包内截止 2026-12-28 05:00 UTC。未查询实时状态。
 
-The solver-only commit is `bee1beb4c494e91fabc2ce72e294e4d103a35bd1`.
-It contains `main.py`, `build.py`, `domains.txt`, `LICENSE` and
-`.gitattributes` (723,362 bytes in all). The separate transfer commit adds
-this report, the test evidence and a redacted worker archive. Exclude all
-three from any entry. The dedicated local solver repository has no
-transcript files in its working tree or its history.
+## 验证
 
-## Official requirements checked on 26 December 2026
+v2 与 BN 干净提交分别运行官方 grade-local process，均 valid=true、dirty=false、passed=1、3/3、100/100、L1 reproduced=true。见 evidence/build/{v2,entry}grade.json。开发机 Windows 11 CPython 3.13.16，Node 24.19.0，非官方容器。每次新进程关闭 stdin，改名 arbitrary.in，在两个工作目录核对输出目录唯一文件及字节。
 
-The [competition](https://make.fun/bounty/u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530)
-was open. The [official listing](https://make.fun/api/competitions/u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530)
-and [requirements](https://make.fun/api/competitions/u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530/requirements)
-give a 0.95 USDC entry fee and a deadline of 28 December 2026 at
-05:00 UTC (13:00 Shanghai). The 17 files in the
-[development kit](https://make.fun/c/u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530/kit)
-matched the SHA-256 values in its
-[manifest](https://make.fun/api/competitions/u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530/kit).
-The competition bundle digest is
-`248720ce33f9aa3adbb8aad6d0b62b7968059051e8877a3646d81bb565379ffa`.
+重建 domains.txt 与 v2 一致，键无重复，穷举 2166 组 144247 元组。17 文件输入散列与 paired.json 一致。每版 59 公开、256 压力、534 模拟共 849 题逐字节正确，独立 Algorithm X 上限 20000 节点逐题唯一，最高 389。每版另通过 708 次公开重排。v2 和 BN 另验 83 题边界与 192 题留出均唯一、直接算术及字节一致。边界含八个单题、64 次转置反序、11 个小 K 和指定算术用例。留出种子 20261228，pairs 102 提案剔除 38 多解，large 241 剔除 177 多解，loose 519 剔除 124 多解及 166 给定过多，从 229 单解中取全部 64 个 v2 分支题，累计 182 次失败尝试。留出最高 662 节点。输入答案在 blind/cases，散列及筛选见 build 下 held、edges、freeze 和 selection 文件。
 
-* The detailed file protocol takes precedence over the sample pipe.
-  Python 3.13 with `-P -s` runs `/bot/main.py` from a separate directory.
-  It reads the only `/input/<id>.in` and writes `/output/<id>.out`.
-  The local process driver can set MAKEFUN_INPUT_DIR and MAKEFUN_OUTPUT_DIR.
-  Each file has 1–64 uniquely solvable boards, side 3–8. Coordinates are
-  zero-based and the output is one row-major digit string per board.
-* Cells partition into cages in any order. Addition and multiplication
-  cover 2–5 cells. Binary subtraction is absolute and division is exact
-  with the larger value on top. Equality fixes one cell. Cells can be
-  separated. A digit may recur in a cage across distinct rows and columns.
-* The limits are 1.3 seconds per file including startup, one CPU, 1,024 MB,
-  standard library only, offline and 1 MiB of repository content. Two
-  executions must agree. All hidden cases must pass. The 12 fastest
-  qualifiers plus ties advance to repeated CPU timing with a null control,
-  a trimmed mean of five rounds after warmup and a one-round playoff.
-  The rules use a one-sided 95% threshold to displace an earlier entry.
-  The actual hidden inputs and server timings were unavailable.
+调试副本重算 A 入口互斥与必占位，B/BN 停止后重放原扫描，C 对照有序列表，十文件均 42 选点 73 尝试，批量掩码 48238。批量阈值 30 个合成检查中，两个故意全部拒绝的长域触发原版零步长 ValueError，未把它们算成有效解。唯一解保证真实路径至少留一个元组，未加异常处理。见 filter.log。调试与计时分开。
 
-## Versions and correctness
+## 逐项试验
 
-V1 commit `6b7f8738119b25e22517ee0854cbe73686c0888a` was built, graded
-and measured first. It caches Cartesian products grouped by arithmetic
-target and branches on the cage with the fewest compatible assignments.
-Its original timing run started at 2026-12-26T14:11:57.299203Z and is
-saved in `evidence/baseline.json`. The initial practice medians were
-51.72 ms in process and 67.19 ms with startup.
+毫秒，正差表示 v2 用时较长。各版从 v2 文本构造，只有 BN 叠加 B 的必选位简化，ABC 用原 need。各次提交保留于本地 entry，交接树另存源文件、提交号、哈希和原始结果。热测每臂先热身，九对交替，每块 18 次完整十文件，自行开表。冷筛选每版一个块，BN 用首块。单块筛选其余四版在最终测量之后补跑，仅供对照，未据此重新挑选。
 
-V2 first landed at `bd35b4a`. It moves arithmetic enumeration to a
-reproducible, puzzle-independent text index, propagates global row and
-column constraints and uses bit operations on whole candidate lists.
-Later revisions filter long lists in bulk, apply compulsory claims while
-building subsequent cages and cache binary expansions. Regenerating the
-index with `python3.13 -P -s build.py` in the solver directory gave identical
-bytes. No build step is needed at runtime.
+|改动|提交|行数/字节|热 CPU 配对差中位数及范围|热墙钟差中位数|冷筛选主轮差|
+|---|---|---|---|---|---|
+|A 传必占位|42c651f|182/7982|0 [-10.417,7.813]|-0.803|0|
+|B 唯一支持停止|c30c841|184/7965|0 [-13.889,17.361]|-0.213|20.833|
+|BN 简化必选位|5dbb7e4|184/7942|0.868 [-12.153,10.417]|0.632|10.417|
+|C 省相交检查|8916421|191/8223|-2.604 [-6.944,9.549]|-2.076|-26.042|
+|ABC 组合|de872b5|183/8018|0.868 [-9.549,10.417]|1.519|0|
 
-1. Each position and digit pair claims one bit for the row and one for
-   the column. A tuple of length m must set 2m distinct bits. This test
-   allows repeated digits precisely when they occupy different lines.
-   For long domains, a byte per tuple flags any clash with occupied
-   digits. The same flagged entries are removed from every position.
-2. The intersection of a cage's masks gives its compulsory claims. Its
-   union gives all possible claims. A bit missing globally rules out the
-   branch. A bit supported by only one cage must be taken by that cage.
-   Compulsory bits exclude all other cages. These operations can only
-   remove choices that cannot contribute to a completion.
-3. At a fixed point the search tries the surviving alternatives of a
-   smallest domain. Cages with identical claim masks for every remaining
-   tuple can use any such witness because other cages see only those
-   claims. A full set of disjoint choices covers every cell and every
-   line-digit exactly once. The search is exhaustive and can still be
-   exponential in the worst case.
+A、B 热跑无稳定信号，C 负向故未触发 D。ABC 未超过 BN 的热 CPU 配对中位收益，选更小且无额外批量分支的 BN 做最终比较。BN 最终未过门槛，全部撤回。v2 为 187 行 8076 B。
 
-## Test evidence
+## 最终数据
 
-Both commits scored 100/100 on all three official public files under
-`grade-local --driver process`. The final clean commit passed both
-executions and the kit's L1 regrade reproduced the result. Local result
-SHA-256 is `1f02255b147cd7b84775c023f8584b0a312c1f17acd6073bf156348dbd63eff2`.
+下列均按 v2 / BN 排列。绑逻辑核 3，GetProcessTimes 取子进程内核及用户 CPU，保留零读数，台阶约 15.625 ms。热 CPU 各自中位 88.542 / 83.333，配对差见上表。空循环 CPU 约 0.00087。旧 bench.py 的十文件墙钟逐文件中位数之和，热 89.955 / 89.466，冷 369.556 / 384.455。另做两轮 AB、BA 预选 Q 为 359.742 / 357.152。
 
-* A separate verifier checked all 144,247 ordered tuples in 2,166 groups.
-  An independent Algorithm X implementation counts solutions up to two
-  with candidate row IDs, using direct arithmetic, cell coordinates and
-  sets of remaining constraints. It proved all 59 public puzzles unique.
-  Another 708 checks shuffled cage and cell order.
-* Seed 20261226 gave 256 additional unique boards in four batches, with
-  278 ambiguous candidates discarded. These included eight boards without
-  givens, 479 cages with repeats, 240 five-cell cages and 19 exact ratios
-  of one. The loose stress batch also includes arbitrary disconnected
-  shapes beyond those described in the hidden pack.
-* Seed 20261227 gave ten synthetic files containing 534 unique boards.
-  For side lengths 3 through 8 the respective counts were 14, 25, 54, 91,
-  107 and 243, as in the published histogram. These files have their own
-  cage and difficulty distributions. There were 764 ambiguous candidates
-  discarded. Both generators checked the planted solution directly and
-  retained only boards proven unique.
+三臂每块一轮热身、五轮主赛、再一轮加赛。各轮十文件，按种子 20261228 洗牌，减控制中位数后截去两端。九块主赛净 CPU 各自中位 119.792 / 125.000，配对差中位 +5.208（4.35%），仅 5/9 严格为正，未达 8/9。六轮重算 113.281 / 121.094，差中位 0，4/9 为正。无须平移。五倍新进程灵敏度主赛 111.458 / 110.417，加赛 112.500 / 109.375。控制、墙钟比和逐块明细见 build/stats.json，原始数据见 blind/block*.json。无法判断服务器 1.15 规则或隐藏排名。
 
-## Paired local timing
+第九块首次尝试在 856.6236 ms 触发 650 ms 排查断言，当时尚未写盘且异常未记录臂名，无法归因。可用内存约 3 GiB，后续检查 CPU 负载 42%。保留前八块，按原顺序重跑整块并继续五倍试验，完整块两版最大 76.362 ms，未复现，未发现超 1300 ms 样本。该异常未解释，亦不支持提名。
 
-The table gives wall-clock milliseconds. Each file and mode had one
-untimed warmup, then nine in-process or five fresh-process samples per
-version in alternating order. In-process timing includes reading the
-index, parsing and solving. Process timing includes interpreter startup
-and file I/O. Every measured answer matched its reference byte for byte.
-The last row sums ten per-file medians. It covers ten interpreter starts.
+五轮逐文件复测最大墙钟 71.778 / 57.613，峰值工作集 14180352 / 14184448 B。留出三文件总 CPU 中位 109.375 / 109.375，墙钟 126.271 / 127.328。四类压力各自冷 CPU 中位均 31.25 / 31.25。热 CPU 按 pairs、mixed、large、loose 分别 7.292 / 6.771、9.896 / 9.896、8.333 / 8.333、12.500 / 11.979。
 
-| Workload | V1 solve | V2 solve | V1 process | V2 process |
-|---|---:|---:|---:|---:|
-| Brief, 1 | 0.03 | 1.04 | 23.03 | 25.10 |
-| Edges, 12 | 26.49 | 2.38 | 53.06 | 28.74 |
-| Practice, 46 | 37.05 | 6.39 | 63.85 | 31.62 |
-| Generated pairs, 64 | 18.34 | 6.80 | 41.87 | 31.50 |
-| Generated mixed, 64 | 78.87 | 9.47 | 98.33 | 34.17 |
-| Generated large, 64 | 67.75 | 7.77 | 94.06 | 33.87 |
-| Generated loose, 64 | 69.69 | 11.20 | 91.87 | 36.63 |
-| Synthetic, 534 | 751.41 | 81.20 | 973.53 | 337.36 |
+## 交接限制
 
-The one-board sample is slower with V2 because of its fixed index cost.
-The largest measured V2 fresh-process sample over all 17 files was
-50.91 ms. Windows CPython 3.13.16 ran on one logical CPU with Node
-24.19.0 for local grading. The kit names CPython 3.13.17 and Node
-26.13.1 for the server. Local data cannot establish a final score,
-ranking or prize.
-
-To reproduce, put the three Python files from `evidence/` beside
-`kit/` (unpacked), `v1/` and `entry/` (the respective Git trees above).
-Run these commands in that working directory with a single CPU available.
-The generators create `extra/` and the benchmark creates `scratch/`.
-
-```text
-python3.13 -P -s verify.py 64
-python3.13 -P -s distribution.py
-python3.13 -P -s bench.py paired 9 5 v1 entry
-node kit/cli/makefun.mjs grade-local --kit kit --bot entry --driver process --json
-```
-
-## Provenance and limitations
-
-Codex session `01a2b2af-3ae2-74f3-ad35-ae20b93fa925` began
-2026-12-26T14:09:18.203Z (22:09:18.203 Shanghai).
-Configured model=gpt-6.3-astra effort=ultra. The run used route=astra,
-direct work by one worker with no subagents. Antigravity, Gemini, agy
-and swarm remained off. Independent review is deferred until that
-channel returns or a separate blind Astra review is arranged. The test
-oracle was written by this worker.
-
-The transfer-only `transcripts.tar.gz` contains a privacy-filtered
-snapshot of this actual worker's session. It preserves the order,
-event types, identifiers for source edits and original timestamps of
-593 records through 2026-12-26T14:33:06.064Z. It excludes private
-setup and reasoning, account and routing data, personal identifiers,
-machine paths, unrelated output and environment commands. The source
-log was left in place. Available RAM was 1.549 GiB immediately before
-this lightweight archive. Archive SHA-256 is
-`c75c63697decd54c0b5958a689a4f83b5cb2dcfdcd17f84f5845f04540c9b25e`.
-
-The kit's local `check` examined the solver-only commit with the loose
-JSONL from this exact archive. It passed the size, license, entrypoint,
-source, authorship and revision checks. The checker credited 210 of 270
-counted lines (77.7%), including 181 in main.py from eight messages. All
-78 usage records were unpriced, a warning. Its only reported failure was
-`transcripts_run_record`. Submission-only checks remain unevaluated. The
-entry, evidence, report and decompressed worker snapshot were scanned for
-credentials and private identifiers before transfer.
-
-The official bundle command stopped at the missing verbatim initiating
-prompt for a handed-off run. This worker received a dispatch. It cannot
-provide the original person's words or the complete parent session chain.
-No prompt, run record, parent session, timestamp or signature was invented.
-The archive is unsuitable for submission. An eligible run would need
-complete, authorized provenance and shareable setup, potentially a new
-build. Any future entry would need a separate repository and a fresh
-check of the site's requirements.
+首次可用 3434 MiB，重建前 3241，记录最低 2528，导出前 3055。逐次记录见 build/ram.log。无子代理。脚本在施工目录运行，复现需同级原开发包及独立 v1、v2、entry 克隆。旧 transcripts.tar.gz 原封继承。Codex 01a2b3f9-08a5-7270-8757-693c3f48c3e4，Orca 521ef8e1-139e-4bce-b298-de50a887e00b。build/orca.json 为 orca agent read --limit 100 --json 未改标准输出，source=transcript，limited=true，26 条，SHA-256 622aa6d94d3c9df79383bc482849a09b4206eb9cc55dffc6e5c5e11fc714674a。此视图不含完整工具历史。正式 run record、Martin 原始逐字提示与来源链仍缺，开发评分 prize_eligible=false，no_transcripts、cost_unpriced。只由主会话核实原话、真实启动途径和完整父链后使用官方 bundle，未手工封包。
