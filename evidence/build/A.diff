@@ -1,0 +1,14 @@
+--- V
++++ A
+@@ -44,8 +44,9 @@
+         # must be set for a birth, while a survivor accepts either value.
+         ab = a ^ b
+         carry = (a & b) | (side & ab)
+-        candidate = (c ^ d ^ carry ^ double) & ((side ^ ab) | x) & mask
+-        x = candidate ^ (candidate & ((c & d) | (carry & double)))
++        # Odd parity in exactly one nonempty pair means one high bit.
++        one = ((c | d) ^ (carry | double)) & (c ^ d ^ carry ^ double)
++        x = one & ((side ^ ab) | x) & mask
+     return x
+ 
+ 

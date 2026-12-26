@@ -1,0 +1,1 @@
+A = A trial, B = V2. Cold indices 0 B, 1 A, 2 empty.

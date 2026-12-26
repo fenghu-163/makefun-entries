@@ -1,0 +1,16 @@
+--- V
++++ B
+@@ -71,10 +71,9 @@
+         mid = hi ^ carry
+         twos = pq ^ mid
+         fours = (p & q) ^ (hi & carry) ^ (pq & mid)
+-        # 8 and 9 have neither a two nor a four in their binary sum.
+-        fill = ones & twos & (mask ^ (fours & mask))
+-        keep = fours & (mask ^ ((ones | twos) & mask))
+-        lo, hi = fill | (lo & keep), fill | (hi & keep)
++        # Only totals 3 and 4 have both low bits opposite bit two.
++        valid = (ones ^ fours) & (twos ^ fours) & mask
++        lo, hi = (lo | ones) & valid, (hi | ones) & valid
+         g -= 1
+     if g:
+         # Only full or empty columns remain. Exactly one of three must be full.

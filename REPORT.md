@@ -1,3 +1,81 @@
+## Construction evidence, 2026-12-27 CST
+
+Local only. No registration, payment, submission, wallet operations or official packaging. The handoff tree contains evidence and is unsuitable as an entry. The pre-run report follows below. The plan commit is c6f1af5529115fcbfb4a7b7ea0f7c6cadae9d80e, parent f8cfadd. See PLAN.md for the exact acceptance gates. Deadline 2026-12-28 13:00 Beijing time. Funding that evening would arrive too late.
+
+I checked competition.yaml and RULES.txt directly. One standard-library Python process per case, one input, matching output filename, B3/S23, modulo 2^64, 1500 ms including startup, 1024 MB, deterministic bytes. The local kit manifest identifies c60d5427caa8b813cf55fa0de973504d3a85a76810f65f6a40ed2047dffff4ed. Windows CPython 3.13.16 and Node 24.19.0 process driver differ from the official isolated runtime. These measurements establish neither hidden performance nor official confidence.
+
+### Correctness
+
+The independent V2, A, B, C and AB files and diffs are in evidence/build. Each passed 2548 small, 78 boundary and 10 large checked_reference tests (LIFE_REPS=3), concatenated input SHA256 bafccdf8991b5e75afd9478ab6fcd9545d5f0bd0a6240b6d6afb724cfd33a110. Each also passed 62802 extra checks including all 4096 3x4 boards at generations 0 through 5 under both boundaries. The coordinate oracle checks exact packed states for small boards including separators, high bits, band recovery and cycle remainders. Large threshold and split tests compare output bytes. All five passed 33 held-out inputs with seeds 72168 and 72169, nearby sizes and rotated translated patterns. No tuning followed.
+
+### Screening
+
+A simplifies the high-bit predicate. B shares the band mask. C extends the torus by a row. AB combines only the two predicate simplifications. Six alternating pairs per affected case gave A a 5.20% paired wall gain on soup381, B 10.78% on soup3, C 5.24% on soup299. C also lost 2.91% on soup381. Raw samples include all slow runs. Warm blocks used logical CPU 0, one full warmup per program, then eight alternating pairs of eight full suites. CPU and wall are milliseconds per suite. The machine showed substantial scheduling noise. Later held and cold measurements use logical CPU 6 to avoid contention, always one core at a time.
+
+
+|Change|V2 CPU|Trial CPU|V2 wall|Trial wall|Paired gain|Wins|
+|---|---:|---:|---:|---:|---:|---:|
+|A|233.398|228.516|256.116|247.676|3.017%|7/8|
+|B|245.117|245.117|334.285|389.171|2.157%|4/8|
+|C|248.047|245.117|282.569|290.596|3.810%|5/8|
+|AB|253.906|248.047|265.895|270.204|1.935%|5/8|
+
+Only A cleared both 7 wins and 2% median gain. Reject B, C and AB. On the held suite A won 6/6 wall comparisons, median gain 2.424%, including one very noisy pair. No priority group median regressed over 5%.
+
+### Cold decision
+
+**Keep V2 at 418984a9338689f64f93752d1ae0a12ef27a5adf.** The first original-suite heat tied at 255208 us after eight rounds and A lost the five-round comparison by 5208 us. A tie fails the requirement for a gain in both eight-round heats even if the reverse-order retest improves. Reverse heat gained 2.604 ms. Average eight-round saving 1.302 ms is below 15.625 ms and five-round savings average zero. All 84 route checks passed per solver. No extra mechanisms retained. A is available for blind review only. Root main.py SHA256 939c10252d96aecb125dc56c881faeca41b7530c3f505e50fc3197f4d7a754df.
+
+Below, 0 is V2, 1 is A, 2 is empty. CPU arrays in ms start with warmup, followed by eight timed suites. Qualification is the mean of two separate total walls in ms. Peak is working set bytes. Worst records are round, case, index, wall ms, CPU ms, bytes. Subtract the empty median from suite totals before trimming one high and low. Ratio uses raw CPU and wall adjusted by empty startup overhead. CPU resolution 15.625 ms. Each file ran in a fresh process, with stdin closed, independent expected bytes and a fresh output directory. orig1 reverses the schedule. held0 uses all 33 cases.
+
+```
+coldorig0.json
+0 qual 603.29205 peak 26292224 worst [-1, 'soup381', 0, 113.9004, 93.75, 13615104] cpu [500.0, 453.125, 484.375, 453.125, 468.75, 500.0, 468.75, 468.75, 453.125]
+1 qual 541.4918 peak 26316800 worst [5, 'soup299', 1, 135.6318, 109.375, 13680640] cpu [484.375, 453.125, 437.5, 500.0, 468.75, 531.25, 468.75, 468.75, 437.5]
+2 qual 0 peak 11374592 worst [4, 'soup51', 2, 49.6746, 15.625, 11329536] cpu [187.5, 203.125, 203.125, 218.75, 203.125, 234.375, 218.75, 171.875, 218.75]
+5 net us [265625, 270833] diff ms -5.208333333333314 wall/cpu [1.0585968551724139, 0.9994973866666665] wall median [537.3074, 525.5337]
+8 net us [255208, 255208] diff ms 0.0 wall/cpu [1.0641252413793105, 1.0328136533333332] wall median [535.81735, 527.40775]
+coldorig1.json
+0 qual 529.5299500000001 peak 26288128 worst [2, 'soup299', 0, 117.3155, 78.125, 13602816] cpu [453.125, 500.0, 484.375, 437.5, 453.125, 453.125, 421.875, 500.0, 453.125]
+1 qual 530.0747 peak 26296320 worst [2, 'soup299', 1, 112.2412, 78.125, 13582336] cpu [437.5, 484.375, 421.875, 484.375, 468.75, 421.875, 531.25, 453.125, 453.125]
+2 qual 0 peak 11382784 worst [4, 'soup897', 2, 51.215, 15.625, 11321344] cpu [203.125, 203.125, 187.5, 218.75, 187.5, 187.5, 203.125, 218.75, 203.125]
+5 net us [276042, 270833] diff ms 5.208333333333371 wall/cpu [0.9774813714285714, 1.004454812903226] wall median [534.3659, 522.6662]
+8 net us [260417, 257812] diff ms 2.6041666666666856 wall/cpu [1.035072433497537, 1.0612585098039216] wall median [542.6605999999999, 554.95]
+coldheld0.json
+0 qual 1824.5499 peak 26296320 worst [8, '72169soup299', 0, 133.5854, 93.75, 13574144] cpu [1609.375, 1703.125, 1687.5, 1703.125, 1781.25, 1718.75, 1671.875, 1656.25, 1750.0]
+1 qual 1846.0785500000002 peak 26320896 worst [5, '72168soup173', 1, 124.0259, 46.875, 13443072] cpu [1546.875, 1625.0, 1593.75, 1578.125, 1562.5, 1640.625, 1671.875, 1515.625, 1593.75]
+2 qual 0 peak 11370496 worst [4, '72168soup3', 2, 82.7199, 15.625, 11321344] cpu [609.375, 671.875, 640.625, 687.5, 671.875, 703.125, 703.125, 640.625, 593.75]
+5 net us [1036458, 927083] diff ms 109.37499999999989 wall/cpu [1.0296301211009173, 0.9774367683168318] wall median [1996.2931, 1811.159]
+8 net us [1033854, 927083] diff ms 106.77083333333337 wall/cpu [1.0293663983537682, 0.9848754750533877] wall median [1964.84055, 1827.55565]
+```
+
+### Local grades and provenance
+
+All 15 kit files matched SHA256 and size. Both clean commits scored 100/100, 2/2, valid, passed, reproduced, no timeout. Public examples also passed under original and opaque names. V2 result_sha256 74b43a435d21012bf928c0e945fecebd7e7a7d6cec0e8de8190e0ae7aae65150. A local commit a848ed3759b77f7ecfebc288e9125a6c9f8abf3a, result_sha256 838f118e69dfa5995c0789c261a49ddffe6c25ced3882d3bf8ae95de98d167d5. The local entry has only LICENSE, main.py and verify.py. No prize eligibility established.
+
+Initial available RAM 3642 MiB. Minimum recorded phase reading 2605 MiB. Export 2925 MiB. Remaining phase readings in evidence/build/ram.txt (MiB). Single-core serial runs. Windows checkout CRLF was normalized back to the original Git bytes before testing. Reproduction commands from the local construction directory, using python3.13 for each script, project scratch for TMP and TEMP, and the pre-run bin on PATH:
+
+```
+make.py
+-P -s verify.py V.py A.py B.py C.py AB.py
+check.py
+hold.py
+warm.py
+series.py
+heldbench.py A
+grade.py
+cold.py orig
+cold.py held
+cold.py orig reverse
+routes.py
+```
+
+Warm screening and series used affinity mask 1 before changing warm.py to mask 64 for later tests. The local base and entry directories used for timing were separate clean clones containing V2 and A respectively. Scripts and samples are external to the solver. Blind reviewers should receive only evidence/blind. No self-review performed.
+
+The unedited Orca JSON view (session a65ff8d3-6433-460b-b5f2-4b96480ee6e5, source transcript, limited true, SHA256 23381b7023e81b2c89b7d92df22bb7bb04e0d89abcad74e875321ff862f3247a) was captured before completion. It is partial and cannot establish full provenance. Inherited transcripts.tar.gz is untouched. Missing run record, original Martin prompt and parent chain remain unresolved. Only the main chat may resolve these and handle an official bundle with real prompt origin other and verbatim source. No official bundle created here.
+
+---
+
 # PAID PRE-RUN NOT SUBMITTED
 
 ## Game of Life Sprint

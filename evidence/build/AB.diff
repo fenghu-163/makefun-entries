@@ -1,0 +1,28 @@
+--- V
++++ AB
+@@ -44,8 +44,9 @@
+         # must be set for a birth, while a survivor accepts either value.
+         ab = a ^ b
+         carry = (a & b) | (side & ab)
+-        candidate = (c ^ d ^ carry ^ double) & ((side ^ ab) | x) & mask
+-        x = candidate ^ (candidate & ((c & d) | (carry & double)))
++        # Odd parity in exactly one nonempty pair means one high bit.
++        one = ((c | d) ^ (carry | double)) & (c ^ d ^ carry ^ double)
++        x = one & ((side ^ ab) | x) & mask
+     return x
+ 
+ 
+@@ -71,10 +72,9 @@
+         mid = hi ^ carry
+         twos = pq ^ mid
+         fours = (p & q) ^ (hi & carry) ^ (pq & mid)
+-        # 8 and 9 have neither a two nor a four in their binary sum.
+-        fill = ones & twos & (mask ^ (fours & mask))
+-        keep = fours & (mask ^ ((ones | twos) & mask))
+-        lo, hi = fill | (lo & keep), fill | (hi & keep)
++        # Only totals 3 and 4 have both low bits opposite bit two.
++        valid = (ones ^ fours) & (twos ^ fours) & mask
++        lo, hi = (lo | ones) & valid, (hi | ones) & valid
+         g -= 1
+     if g:
+         # Only full or empty columns remain. Exactly one of three must be full.

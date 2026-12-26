@@ -1,0 +1,41 @@
+--- V
++++ C
+@@ -11,6 +11,8 @@
+     rows = int((b"0" * w + b"1") * h, 2)
+     mask = (rows << w) - rows
+     if wrap:
++        total = h * stride
++        rows |= 1 << total
+         shift = (h - 1) * stride
+     seen = {} if g > 1500 else None
+ 
+@@ -22,22 +24,22 @@
+             if len(seen) < 1024:
+                 seen[x] = i
+ 
+-        left, right = x << 1, x >> 1
++        # Duplicate row zero so downward reads include the seam.
++        z = x | ((x & unit) << total) if wrap else x
++        left, right = z << 1, z >> 1
+         if wrap:
+-            left |= (x >> (w - 1)) & rows
+-            right |= (x & rows) << (w - 1)
++            left |= (z >> (w - 1)) & rows
++            right |= (z & rows) << (w - 1)
+ 
+         # Horizontal pairs at the centre and triples above and below.
+         side = left ^ right
+         double = left & right
+-        low = side ^ x
+-        high = double | (side & x)
++        low = side ^ z
++        high = double | (side & z)
+         a, b = low >> stride, low << stride
+         c, d = high >> stride, high << stride
+         if wrap:
+-            a |= (low & unit) << shift
+             b |= low >> shift
+-            c |= (high & unit) << shift
+             d |= high >> shift
+ 
+         # The eight neighbours must supply exactly one 2. The low bit
