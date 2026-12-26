@@ -51,7 +51,7 @@ The unmodified kit ran `check --kit <kit> --repo entry --transcripts <extracted 
 the upload carries no run record (a bundle's manifest.run, or makefun-run.json beside loose transcripts), which an entry received from 17 November 2026 (00:00 UTC) must
 ```
 
-The evidence accounted for 58 of 60 counted lines, all 58 authored and none pasted. The checker recognized three distinct writes to the entrypoint. The model pricing warning leaves the recorded build cost unknown. The local repository has no remote, so the README check is deferred. Use `4954f28` for the tested code-only tree.
+For the tested code-only tree at `4954f28`, the evidence accounted for 58 of 60 counted lines, all 58 authored and none pasted. Rechecking with the handoff report included gave the same single failure. The checker recognized three distinct writes to the entrypoint. The model pricing warning leaves the recorded build cost unknown. The local repository has no remote, so the README check is deferred.
 
 ## Privacy self-check
 
