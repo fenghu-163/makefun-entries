@@ -69,7 +69,16 @@ def solve(data):
         pairs = iter(stream.read().split())
         table = dict(zip(pairs, pairs))
     weights = [(1 << (8*r)) | (1 << (64+8*c)) for r in range(8) for c in range(8)]
-    digits = bytes.maketrans(b'12345678', bytes([1, 2, 4, 8, 16, 32, 64, 128]))
+    claims = [(0,) * 49 + tuple(w << j for j in range(8)) for w in weights]
+    # Delete impossible assignments before making their 128-bit masks. The
+    # byte translation maps a blocked digit to zero, leaving others intact.
+    allow = []
+    for blocked in range(256):
+        row = bytearray(256)
+        for j in range(8):
+            if not (1 << j) & blocked:
+                row[49+j] = 49+j
+        allow.append(bytes(row))
     lines = iter(data.splitlines())
     results = []
     for _ in range(int(next(lines))):
@@ -97,22 +106,29 @@ def solve(data):
         lookup = []
         for _, cells, raw in cages:
             m = len(cells)
-            cols = raw.translate(digits)
-            a, b, *rest = (weights[cell] for cell in cells)
             if m == 2:
-                masks = [a*x | b*y for x, y in zip(cols[::2], cols[1::2])]
+                a, b = claims[cells[0]], claims[cells[1]]
+                masks = [a[x] | b[y] for x, y in zip(raw[::2], raw[1::2])]
             elif m == 3:
-                c, = rest
-                masks = [a*x | b*y | c*z for x, y, z in zip(cols[::3], cols[1::3], cols[2::3])]
-            elif m == 4:
-                c, d = rest
-                masks = [a*x | b*y | c*z | d*w for x, y, z, w in
-                         zip(cols[::4], cols[1::4], cols[2::4], cols[3::4])]
+                a, b, c = claims[cells[0]], claims[cells[1]], claims[cells[2]]
+                masks = [a[x] | b[y] | c[z] for x, y, z in zip(raw[::3], raw[1::3], raw[2::3])]
             else:
-                c, d, e = rest
-                masks = [a*x | b*y | c*z | d*w | e*v for x, y, z, w, v in
-                         zip(cols[::5], cols[1::5], cols[2::5], cols[3::5], cols[4::5])]
-            valid = [x for x in masks if not used & x and x.bit_count() == 2*m]
+                columns = [raw[j::m].translate(allow[
+                    ((used >> (cell & 56)) | (used >> (64 + (cell & 7)*8))) & 255])
+                    for j, cell in enumerate(cells)]
+                if m == 4:
+                    a, b, c, d = [claims[cell] for cell in cells]
+                    masks = [a[x] | b[y] | c[z] | d[w] if x and y and z and w else 0
+                             for x, y, z, w in zip(*columns)]
+                else:
+                    a, b, c, d, e = [claims[cell] for cell in cells]
+                    masks = [a[x] | b[y] | c[z] | d[w] | e[v] if x and y and z and w and v else 0
+                             for x, y, z, w, v in zip(*columns)]
+            width = 2*m
+            if m < 4:
+                valid = [x for x in masks if not used & x and x.bit_count() == width]
+            else:
+                valid = [x for x in masks if x and x.bit_count() == width]
             if len(valid) == 1:
                 used |= valid[0]
                 pos = masks.index(valid[0]) * m
