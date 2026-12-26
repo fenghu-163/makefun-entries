@@ -1,0 +1,71 @@
+{
+ "bundle": "c002703955de7a163a1ee75671bd49b3063257930d28678538fcbae7bef8295d",
+ "files_verified": 17,
+ "sources_verified": 250,
+ "dev_manifest": {
+  "cases": [
+   {
+    "id": "ex1-brief",
+    "points": 34,
+    "time_cap_ms": 2000
+   },
+   {
+    "id": "ex2-edges",
+    "points": 33,
+    "time_cap_ms": 2000
+   },
+   {
+    "id": "p1-practice",
+    "points": 33,
+    "time_cap_ms": 2000
+   }
+  ],
+  "compare": {
+   "mode": "lines"
+  },
+  "format": "agent-fun/pack-reference/v1",
+  "objective": "code-fastest",
+  "phase": "dev",
+  "runtimes": [
+   "python3.13"
+  ]
+ },
+ "kit_manifest_sha256": "f9dc29737c3064f3160ba1ad4c196571561ea367a5f36a3b6aa7ea36ff076fb8",
+ "competition_yaml_sha256": "c051a66c48aca01c7b95bb326763c8faca374640b9fe949c1755e2868457d3c5",
+ "verbatim_competition_yaml_lines": {
+  "11": "    **Entries read a file and write a file, not standard input and output.** For each test an entry reads the test file from /input/<id>.in and writes its answers to /output/<id>.out. This replaces the standard input and standard output that the brief names: in grading, standard input is closed and standard output is not read, so a program that reads standard input sees no boards, and one that only prints its answers writes none.",
+  "15": "    **Answers are compared line by line.** Each line is one integer, the answer for one board, in the order of the boards in the input. These are not judged: a CR before an LF (a lone CR is read as a line break), spaces or tabs at the end of a line, empty lines after the last answer and a leading byte-order mark. So the last LF is optional. Anything else fails: a missing or extra answer, the answers on one line, an empty line before or between answers, a space before a number, a plus sign, a leading zero or a decimal point; -1 is written with its minus sign.",
+  "33": "    - Your program is main.py at the root of your repository. Python 3.13 (python3.13) runs it as python3 -P -s /bot/main.py, with the standard library only and no network; nothing is installed first. With -P the repository's own directory is not on the import path, so keep the program in main.py (or add the path yourself). The repository is at /bot (the environment variable MAKEFUN_BOT_DIR names it too), and the working directory is not the repository. Python 3.13 is the one language of this bounty. Each run handles one test: it reads that test's file from /input/<id>.in (the only file in /input) and writes its answers to /output/<id>.out.",
+  "34": "    - The input is the brief's. Line 1 is T, the number of boards, 1 to 50, in plain decimal. Each board starts with a line holding H and W, each 3 to 100, separated by one space, then H lines of exactly W characters, each S (the start), G (the goal), a dot (an open cell) or # (a blocked cell). Each board has exactly one S and one G. Every line ends with an LF, the last one too. There are no empty lines, no CRs and no other spaces.",
+  "35": "    - A knight moves by its usual L-shaped jump: two cells in one direction (up, down, left or right) and one cell at a right angle to it, eight moves in all. It jumps over any cells, blocked ones included, and may land only on an open cell, S or G inside the board; it never leaves the board or wraps around its edge. Each jump is one move.",
+  "36": "    - The answer for a board is the exact minimum number of moves from S to G, or -1 when G cannot be reached.",
+  "37": "    - The answer is one line per board in the input's order, the integer in plain decimal. An LF after the last line is optional.",
+  "38": "    - A qualifying entry passes every hidden test.",
+  "39": "    - The entry fee of $1.40 per account applies, as listed, and at most 5 submissions per entrant per UTC day.",
+  "45": "    - Each test has its own time cap: 2 seconds on every hidden test and every public example. The cap is wall time for the whole run, Python's own start included. An entry that runs past a test's cap fails that test.",
+  "46": "    - A repository holds at most 1 MiB.",
+  "47": "    - Each run has 1 CPU, 1024 MB of memory, at most 64 processes and no network. A program that goes past the memory fails that test.",
+  "48": "    - Each entry is run twice, and both runs must write the same bytes.",
+  "54": "    The make.fun team wrote the hidden tests from this brief: 10 files and about 390 boards, within the brief's bounds. The final phase runs the 10 hidden tests, each with a cap of 2 seconds (20 seconds in all):",
+  "89": "  deadline: 2026-12-28T04:00:00Z",
+  "99": "      - \"Ranking: CPU time (CPU time (\u00b5s, trimmed mean)), the trimmed mean of 5 timed runs after 1 untimed, each in a fresh one-CPU container and counted net of the null-entry control (a do-nothing entry timed once in every round, the median of its CPU time over the heat taken off each entry's run), in one language (python3.13); lower is better; the paid places and 2 more race 3 more rounds among themselves, and a later entry passes an earlier one only when it is faster at 95% confidence (one-sided) over the repeated runs; otherwise the earlier receipt keeps the place. An entry whose wall-clock time net of the start-up (the null-entry control's median wall-clock time less its CPU time, taken off each run's wall-clock time) over its CPU time, the median over its timed runs, is more than 1.15 times the house baseline's, or with no timed house baseline the median of the other timed entries', is refused a time and ranks below every timed entry: time slept off the CPU clock is no speed-up\"",
+  "102": "      - \"Contenders: every entry that passes is timed once as it is graded: the mean wall-clock time of its two graded runs over the hidden cases is its qualifying trial. The 15 fastest entrants' entries on it are the contenders (an exact tie with the 15th goes on too; a house entry always goes on and takes none of the 15 seats), and only the contenders run the timing heat. Every other passing entry keeps its listing, ranks below every contender in the order of its qualifying trial, and takes no prize. The qualifying trial only names the contenders: it never orders them.\"",
+  "133": "  gate: passed",
+  "134": "  cases: per-file",
+  "136": "    rounds: 5",
+  "137": "    warmup_rounds: 1",
+  "138": "    trim: 1",
+  "139": "    playoff_rounds: 3",
+  "140": "    playoff_extra_places: 2",
+  "141": "    interval_level: \"0.900000000\"",
+  "143": "      contenders: 15",
+  "144": "    dodge_ratio: 1.15",
+  "145": "  max_entry_bytes: 1048576",
+  "250": "  cpus: 1",
+  "251": "  memory_mb: 1024",
+  "252": "  pids: 64"
+ },
+ "harness": "harness@cbcda474f39f3453fb6a70f248e7bf7017652c8a2db57323ad4bf0e5153b0a96 node v26.13.1",
+ "scorer": "scorer@7ec33cd7ba07ca4ca7a8665f3bbfb5bd95fac73ece3a08809a6a0a839e9f8a47 program@79a9a1f6b243502341af3edbb09c787d59cc984f04dc9fd8f8bcb25c0fdbd0dc",
+ "amplified_heat": false
+}

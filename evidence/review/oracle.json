@@ -1,0 +1,241 @@
+{
+ "meta": {
+  "python": "3.13.16",
+  "system": "Windows-11-10.0.26200-SP0",
+  "cpu": 26,
+  "lowest_available_MiB": 2129,
+  "gates": 121,
+  "sources": {
+   "A": "7215325381b8ff7f1a3f7437601f2b85a1a93a7cff2e37be99a9a0fcc51bde8d",
+   "B": "c7dc5b012acd180c5e66d675ce66336babcfa2b016916f8b685f831266310af2",
+   "null": "6a4e9caa42673f22ea9f64d4796bddc67ecadc5be103596970c2590090573478"
+  },
+  "corpus": {
+   "cases.json": "b9446d36e329990609e7986ffabb529f56be5909eefbb96b8223250aa2263ec4",
+   "answers.json": "f7e4fc3d5017791172fed85b33e388dfac4786dfa61a9bb879385a018bd14aa2",
+   "locked.json": "86907dc75702eab63565620668c6f61afa56e97712295167f639e2afe167092c"
+  }
+ },
+ "files": {
+  "blocked": {
+   "boards": 40,
+   "unreachable": 1,
+   "max_distance": 56,
+   "cells": 338520,
+   "input_sha256": "bdb49da6181a8a3e59481d447c65baeed6e9e72a848cfa0660f739a0aaf119b1",
+   "oracle_sha256": "02dd2ede88c6bf509d61f9686bbdbbfc84620bc6cdcdb05cdc1cf76a83f19a42"
+  },
+  "density": {
+   "boards": 36,
+   "unreachable": 5,
+   "max_distance": 62,
+   "cells": 291600,
+   "input_sha256": "9ba6005b9b5ed48d02aaa7fb714a0804e2d0f647a3477eff13c99b15953bd3b7",
+   "oracle_sha256": "64f85585576873b10008368951e2a6ed49256e3d4807fc7801c208542ed0c5c2"
+  },
+  "ex1-brief": {
+   "boards": 3,
+   "unreachable": 1,
+   "max_distance": 4,
+   "cells": 34,
+   "input_sha256": "70432a196153001af05897a3151c53126125b3b0d98bfa50db053651b353a695",
+   "oracle_sha256": "c597dca8f8d25d4b9578355d2b54a38c6bfa82c5e1c48b2974d01c4f3e0bca84"
+  },
+  "ex2-edges": {
+   "boards": 40,
+   "unreachable": 15,
+   "max_distance": 66,
+   "cells": 32523,
+   "input_sha256": "daf8746ce81d8d6fa16fdb22a73380d77f6006b909b5568accd8f8b5836d5683",
+   "oracle_sha256": "d5e448b7d62e19b84605f1d4d03da96088557822eefb9275a4a26d9952d79c96"
+  },
+  "junction": {
+   "boards": 36,
+   "unreachable": 18,
+   "max_distance": 1621,
+   "cells": 291060,
+   "input_sha256": "0fa0841d6bdea52f7ecb799b2eb6ed0f4e7123ae3ef75a73a7df43952a40788e",
+   "oracle_sha256": "295c5fa268d09d535b2776d0ee51517c02782acd3c6a458345672fd662fd87d8"
+  },
+  "long": {
+   "boards": 32,
+   "unreachable": 0,
+   "max_distance": 1938,
+   "cells": 308800,
+   "input_sha256": "d2fe9164d36419f94626d748d3b20d52f6b6fdc22e32bc49d6496ae6c63de8d4",
+   "oracle_sha256": "87435085c7043b71445f7fbd5fc7718b0f1293a184411aafe5a713c559409102"
+  },
+  "max": {
+   "boards": 50,
+   "unreachable": 2,
+   "max_distance": 68,
+   "cells": 500000,
+   "input_sha256": "9c8594877f0a8a6ed365d8a9caa8fab793c721ea9c3c59d107630751715af573",
+   "oracle_sha256": "dd2a573298a8263565daa6c214b68ab1c156b9c6140b649ee7c5f3e2917dd4de"
+  },
+  "mixed": {
+   "boards": 20,
+   "unreachable": 5,
+   "max_distance": 1938,
+   "cells": 200000,
+   "input_sha256": "2c1fb58d52f3d2abb20bf901eee09c35d8f6c5ca82767077d9715572378dfcda",
+   "oracle_sha256": "8de0c772c631e15e0e4283e56e14bbb535e5910d6c4ed9bf6eda173c9c642e7b"
+  },
+  "open": {
+   "boards": 34,
+   "unreachable": 0,
+   "max_distance": 66,
+   "cells": 340000,
+   "input_sha256": "c18c4207269d89ed6e028bba4d89940e02ab9004bdaa9379346b701a8c9c6f5e",
+   "oracle_sha256": "8a3f32e9bedf3a27b90758d1b43c45d67e80d80d4abb82a13df1404bb4aaa556"
+  },
+  "p1-practice": {
+   "boards": 38,
+   "unreachable": 3,
+   "max_distance": 199,
+   "cells": 221992,
+   "input_sha256": "6001f03b82314eed4e4c1051678789d9ad34d588cfeda4c3f862f062121afd30",
+   "oracle_sha256": "dce957e6eba5fe2b96b6accf95ceb122eb424d0bfb5d2b0fb363370bfbf0abb9"
+  },
+  "short": {
+   "boards": 50,
+   "unreachable": 0,
+   "max_distance": 34,
+   "cells": 280000,
+   "input_sha256": "05bdbe4346d8192516275501d2168d9025d4dd300ab6a3e52e94e3c80d9c4a8c",
+   "oracle_sha256": "33375bcfd014664a045330772e83da1e57dc4ff1d6294cd33c3ad76a3467dc4d"
+  },
+  "single": {
+   "boards": 1,
+   "unreachable": 1,
+   "max_distance": -1,
+   "cells": 9,
+   "input_sha256": "91964c71c98c916950586f852bb812ed7f070f99cb4586ac40247eff65881ed5",
+   "oracle_sha256": "ee3aa64bb94a50845d5024cd4bd20202a4567aed5cd5328c0d97e9920775fc28"
+  },
+  "sparse": {
+   "boards": 42,
+   "unreachable": 36,
+   "max_distance": 95,
+   "cells": 312480,
+   "input_sha256": "f49af9a5b884146995426ca383711c3a8643288652c22361a1cd41b94a165a23",
+   "oracle_sha256": "14ee2964d57aa8f8e6db36197f0e521ee8ffcdd85912a6350f8ba06edaf5a622"
+  },
+  "target0": {
+   "boards": 40,
+   "unreachable": 12,
+   "max_distance": 1,
+   "cells": 37700,
+   "input_sha256": "a17328f1828dcfc2c87f42f76730a40f8b6ccd9dfefc510cf25a6442a7f0b9ed",
+   "oracle_sha256": "c05fa5d10c927359eff261b05ce1eb08090fe140525713e448439eeb69e6e22d"
+  },
+  "target10": {
+   "boards": 40,
+   "unreachable": 16,
+   "max_distance": 38,
+   "cells": 41656,
+   "input_sha256": "9b4d0356086961b3472e093a24c097916ad0981abd6a2fca96822fc737ea37b2",
+   "oracle_sha256": "fe8d05e846aa45d1f5cd5438052a8200aba51437561c8144855559fa644affdb"
+  },
+  "target20": {
+   "boards": 40,
+   "unreachable": 24,
+   "max_distance": 51,
+   "cells": 61504,
+   "input_sha256": "d047cece2270ead4dc5f97e22ecd90db0c5ec074d705dc12291dc3c2129426cd",
+   "oracle_sha256": "2400c77985f1d6d351440aaf49ee5b9e1f59acda12324f48fe217a5343114a9d"
+  },
+  "target30": {
+   "boards": 40,
+   "unreachable": 16,
+   "max_distance": 68,
+   "cells": 184288,
+   "input_sha256": "7d41ba4b66ec412afb0fd111315a6215c48f57719341110bb60542cb2e32f65a",
+   "oracle_sha256": "68278e78e920c7110f547a546e7b91e1d5b743ba245a085448cf71a7fbca7c51"
+  },
+  "target40": {
+   "boards": 40,
+   "unreachable": 20,
+   "max_distance": 1938,
+   "cells": 212800,
+   "input_sha256": "d89d59e4540ba0953b5f84b847613bbaffd6616667f9e4e7eced4b58c1e35dc0",
+   "oracle_sha256": "3c7a1a11825008057e1f9eff537ba4b9e0cc250817a7a04a79102a0a0b1d3a1f"
+  },
+  "target50": {
+   "boards": 40,
+   "unreachable": 20,
+   "max_distance": 1,
+   "cells": 73600,
+   "input_sha256": "33a8069943feba364caea48da9c46f8cc9152a009275354e874f32f61625b19a",
+   "oracle_sha256": "f9ea9be4fec8a3baeb88a7971c1f08ef6b24d4883e9bd0bcb3fe464b309d1765"
+  },
+  "target60": {
+   "boards": 16,
+   "unreachable": 16,
+   "max_distance": -1,
+   "cells": 25600,
+   "input_sha256": "ac4d036c4a8b7cd0e4e44d9770bcae05ba9ee5e346369df7943f36f76a1716fc",
+   "oracle_sha256": "a0098d27fda455b52d87282030211841e2a429d4b33185c0c8ded53776198d73"
+  },
+  "thin": {
+   "boards": 50,
+   "unreachable": 9,
+   "max_distance": 59,
+   "cells": 17500,
+   "input_sha256": "63a60a77c89f1cd500ebcc5582cbadae57512e26f2873734074ab7f4e6d8a32f",
+   "oracle_sha256": "57b33d537a190c04e8c179e70a6bff9b426d47e1e7c63a072c4a29dca8d801dc"
+  },
+  "tree": {
+   "boards": 40,
+   "unreachable": 0,
+   "max_distance": 1672,
+   "cells": 322118,
+   "input_sha256": "3a8697478357ee8f8bd4a6eac45c0e805d6ee18f4db479808e60430c0ec3272c",
+   "oracle_sha256": "6f3f46d7e5081c1d8e4ebeaa46896355db95f1cbe957e27cbf5ff03a6a90c1a9"
+  },
+  "unreachable": {
+   "boards": 39,
+   "unreachable": 30,
+   "max_distance": 62,
+   "cells": 329745,
+   "input_sha256": "b2072c567bfda29031eab03c0c260c1960d14c497fddfc4825882a88e644b9aa",
+   "oracle_sha256": "0bc75a6e01f973d6abd7cf7598a0295e331cd9a301a467ef1157c02aa14a56f9"
+  }
+ },
+ "direct_per_solver": {
+  "corpus": 807,
+  "all3x3": 9216,
+  "boundary": 700,
+  "reversed_boundary": 700
+ },
+ "additional_forced_calls_per_solver": {
+  "corpus": 3228,
+  "all3x3": 0,
+  "boundary": 2800,
+  "reversed_boundary": 2800
+ },
+ "historical_replay": {
+  "A": {
+   "lines": [
+    "Counter({'exhaustive 3x3': 9216, 'strips': 4704, 'random small': 4200, 'random large': 1350, 'flipped': 1350, 'corridors': 356, 'stress': 323, 'kit\\\\examples': 81}) Total 21580",
+    "Counter({'reachable': 7224, 'unreachable': 6396}) 13620 boards 68100 forced calls"
+   ],
+   "original_verify": 21580,
+   "forced_boards": 13620,
+   "forced_calls": 68100,
+   "verify_sha256": "aadb822971a40521bbf9055efdf3cbba5543e92f52c9c9f7fb59bb3c93dee46a",
+   "cross_sha256": "145dc516303970e27cd835ddc1a79cdad213b33a1c7555ebb26f1c786dd612d0"
+  },
+  "B": {
+   "lines": [
+    "Counter({'exhaustive 3x3': 9216, 'strips': 4704, 'random small': 4200, 'random large': 1350, 'flipped': 1350, 'corridors': 356, 'stress': 323, 'kit\\\\examples': 81}) Total 21580",
+    "Counter({'reachable': 7224, 'unreachable': 6396}) 13620 boards 68100 forced calls"
+   ],
+   "original_verify": 21580,
+   "forced_boards": 13620,
+   "forced_calls": 68100,
+   "verify_sha256": "aadb822971a40521bbf9055efdf3cbba5543e92f52c9c9f7fb59bb3c93dee46a",
+   "cross_sha256": "145dc516303970e27cd835ddc1a79cdad213b33a1c7555ebb26f1c786dd612d0"
+  }
+ }
+}

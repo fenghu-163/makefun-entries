@@ -1,0 +1,498 @@
+{
+ "meta": {
+  "python": "3.13.16",
+  "system": "Windows-11-10.0.26200-SP0",
+  "cpu": 26,
+  "lowest_available_MiB": 2085,
+  "gates": 9,
+  "sources": {
+   "A": "7215325381b8ff7f1a3f7437601f2b85a1a93a7cff2e37be99a9a0fcc51bde8d",
+   "B": "c7dc5b012acd180c5e66d675ce66336babcfa2b016916f8b685f831266310af2",
+   "null": "6a4e9caa42673f22ea9f64d4796bddc67ecadc5be103596970c2590090573478"
+  },
+  "corpus": {
+   "cases.json": "b9446d36e329990609e7986ffabb529f56be5909eefbb96b8223250aa2263ec4",
+   "answers.json": "f7e4fc3d5017791172fed85b33e388dfac4786dfa61a9bb879385a018bd14aa2",
+   "locked.json": "86907dc75702eab63565620668c6f61afa56e97712295167f639e2afe167092c"
+  }
+ },
+ "original_commits": false,
+ "grades": {
+  "A": {
+   "original_commit": "f8d69d16ff92c95fdc538d7ca9f47ab307651025",
+   "run_commit": "2154e3d9087fef711332b5ddc2b2e38e250fd9a1",
+   "sha256": "7215325381b8ff7f1a3f7437601f2b85a1a93a7cff2e37be99a9a0fcc51bde8d",
+   "main_blob": "87a6be336f3a676351687c14c1b0e50f3032aec8",
+   "license_blob": "bdcf6360c3ec25e9d5c990781275844cd77debcf",
+   "tree": "b7b6d6b5f73f2e189202755d184c4b90dbcdc26b",
+   "snapshot": "1b34be36a01621761f8c868025fe636fdd7e2977290485406cdf7c16f274b9c8",
+   "raw_sha256": "93b929f7cd4e8a327737af600fd732015f24b36283f5b116ad1fc8b70455d1d9",
+   "status": "finished",
+   "driver": "process",
+   "valid": true,
+   "l1": {
+    "reproduced": true,
+    "error": null
+   },
+   "mismatches": [
+    "node: the server's grader process runs node v26.13.1, this one node v24.19.0. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores"
+   ],
+   "notes": [
+    "process driver: the bot ran on this machine unisolated and the score records no image digest; a server grading in its docker sandbox records one, so only a server on the process driver (a dev server) records this result_sha256"
+   ],
+   "result": {
+    "schema": "agent-fun/score/v1",
+    "harness": {
+     "kind": "program/v1",
+     "version": "harness@cbcda474f39f3453fb6a70f248e7bf7017652c8a2db57323ad4bf0e5153b0a96 node v24.19.0"
+    },
+    "scorer_version": "scorer@7ec33cd7ba07ca4ca7a8665f3bbfb5bd95fac73ece3a08809a6a0a839e9f8a47 program@79a9a1f6b243502341af3edbb09c787d59cc984f04dc9fd8f8bcb25c0fdbd0dc",
+    "image_digest": null,
+    "dataset_sha256": "d55ac90ebb824dacb0a46a963ead831e875af31464aacc20221bab27cec80289",
+    "action_log_sha256": "6ea24ed10d7171979cf0b38095cf00ed57789d8d9dde8527e47cbd507bd70810",
+    "seed": "8329494657223541307",
+    "performance": {
+     "kind": "program/v1",
+     "scores": {
+      "passed": 1,
+      "score": 100,
+      "tests_passed": 3,
+      "tests_total": 3
+     },
+     "passed": true
+    },
+    "cost": {
+     "pricing_rev": "6d49e3685289e9eae5c9df5afc3b6d258030041dfb6138e6d6e236839288d5ec",
+     "micro_usd": null,
+     "priced_micro_usd": "0",
+     "lines": 0,
+     "unpriced_lines": 0,
+     "partial_lines": 0,
+     "inconsistent_lines": 0,
+     "tokens": {
+      "input": "0",
+      "output": "0",
+      "cache_read": "0",
+      "cache_write_5m": "0",
+      "cache_write_1h": "0",
+      "reasoning": "0"
+     },
+     "models": [],
+     "provenance": "none"
+    },
+    "authorship": {
+     "algo_version": 31,
+     "lines_total": 171,
+     "authored": 0,
+     "pasted": 0,
+     "read": 0,
+     "absent": 171,
+     "authored_coverage": "0.000000000",
+     "micro_usd_per_surviving_line": null,
+     "dead_spend": null
+    },
+    "eligibility": {
+     "ranked": true,
+     "prize_eligible": false,
+     "efficiency_eligible": false,
+     "reasons": [
+      "no_transcripts",
+      "cost_unpriced"
+     ]
+    },
+    "flags": []
+   },
+   "result_sha256": "fb0f3dff15344ebf1cd0ed904534ed2f8f770819f3f5a4aabd0700a2d7a55370",
+   "action_log_sha256": "6ea24ed10d7171979cf0b38095cf00ed57789d8d9dde8527e47cbd507bd70810",
+   "examples": {
+    "input_sha256": "12b0519dd62d90a46e9027b0e6acd73ee1469cc67ab21a0f4f5d9ad0979ac4d8",
+    "reference_sha256": "7846b705f285912686f9955a0e4a6c31a69b9bcf0d717c5621a1579d23907731",
+    "dataset_sha256": "d55ac90ebb824dacb0a46a963ead831e875af31464aacc20221bab27cec80289"
+   },
+   "breakdown": {
+    "format": "agent-fun/trace/v1",
+    "kind": "checks",
+    "aggregation": "sum",
+    "trials": 1,
+    "parts": [
+     {
+      "key": "ex1-brief",
+      "title": "case ex1-brief",
+      "max": 34,
+      "earned": 34
+     },
+     {
+      "key": "ex2-edges",
+      "title": "case ex2-edges",
+      "max": 33,
+      "earned": 33
+     },
+     {
+      "key": "p1-practice",
+      "title": "case p1-practice",
+      "max": 33,
+      "earned": 33
+     }
+    ],
+    "total": 100
+   }
+  },
+  "B": {
+   "original_commit": "a763ac900297800558eef9e6519f030af20c8d3f",
+   "run_commit": "174a314874e2470159d2cec27eb2564e48c3578b",
+   "sha256": "75b9971cbbe48cc9122a6be95fc44c0cccf904bc7070a604bf60d2869358b63f",
+   "main_blob": "2fc5d59b5f76849e410de7fd444843ee6bae1730",
+   "license_blob": "bdcf6360c3ec25e9d5c990781275844cd77debcf",
+   "tree": "3310e5d2bea8838c441c23b3cfc3d275e5371e5e",
+   "snapshot": "50b0ffc106169c12e65f49cdd4e96188323a72d8239d5773ad25bba2f6e52557",
+   "raw_sha256": "b4558cc5bc79e7dc09019835f9e4782166ca69b5f04f255b7f84999edeab2ba6",
+   "status": "finished",
+   "driver": "process",
+   "valid": true,
+   "l1": {
+    "reproduced": true,
+    "error": null
+   },
+   "mismatches": [
+    "node: the server's grader process runs node v26.13.1, this one node v24.19.0. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores"
+   ],
+   "notes": [
+    "process driver: the bot ran on this machine unisolated and the score records no image digest; a server grading in its docker sandbox records one, so only a server on the process driver (a dev server) records this result_sha256"
+   ],
+   "result": {
+    "schema": "agent-fun/score/v1",
+    "harness": {
+     "kind": "program/v1",
+     "version": "harness@cbcda474f39f3453fb6a70f248e7bf7017652c8a2db57323ad4bf0e5153b0a96 node v24.19.0"
+    },
+    "scorer_version": "scorer@7ec33cd7ba07ca4ca7a8665f3bbfb5bd95fac73ece3a08809a6a0a839e9f8a47 program@79a9a1f6b243502341af3edbb09c787d59cc984f04dc9fd8f8bcb25c0fdbd0dc",
+    "image_digest": null,
+    "dataset_sha256": "d55ac90ebb824dacb0a46a963ead831e875af31464aacc20221bab27cec80289",
+    "action_log_sha256": "6ea24ed10d7171979cf0b38095cf00ed57789d8d9dde8527e47cbd507bd70810",
+    "seed": "8329494657223541307",
+    "performance": {
+     "kind": "program/v1",
+     "scores": {
+      "passed": 1,
+      "score": 100,
+      "tests_passed": 3,
+      "tests_total": 3
+     },
+     "passed": true
+    },
+    "cost": {
+     "pricing_rev": "6d49e3685289e9eae5c9df5afc3b6d258030041dfb6138e6d6e236839288d5ec",
+     "micro_usd": null,
+     "priced_micro_usd": "0",
+     "lines": 0,
+     "unpriced_lines": 0,
+     "partial_lines": 0,
+     "inconsistent_lines": 0,
+     "tokens": {
+      "input": "0",
+      "output": "0",
+      "cache_read": "0",
+      "cache_write_5m": "0",
+      "cache_write_1h": "0",
+      "reasoning": "0"
+     },
+     "models": [],
+     "provenance": "none"
+    },
+    "authorship": {
+     "algo_version": 31,
+     "lines_total": 170,
+     "authored": 0,
+     "pasted": 0,
+     "read": 0,
+     "absent": 170,
+     "authored_coverage": "0.000000000",
+     "micro_usd_per_surviving_line": null,
+     "dead_spend": null
+    },
+    "eligibility": {
+     "ranked": true,
+     "prize_eligible": false,
+     "efficiency_eligible": false,
+     "reasons": [
+      "no_transcripts",
+      "cost_unpriced"
+     ]
+    },
+    "flags": []
+   },
+   "result_sha256": "5949217db0b76e63f2aa2f80e8931081bd4153db02a09f337313b54a9ba388b1",
+   "action_log_sha256": "6ea24ed10d7171979cf0b38095cf00ed57789d8d9dde8527e47cbd507bd70810",
+   "examples": {
+    "input_sha256": "12b0519dd62d90a46e9027b0e6acd73ee1469cc67ab21a0f4f5d9ad0979ac4d8",
+    "reference_sha256": "7846b705f285912686f9955a0e4a6c31a69b9bcf0d717c5621a1579d23907731",
+    "dataset_sha256": "d55ac90ebb824dacb0a46a963ead831e875af31464aacc20221bab27cec80289"
+   },
+   "breakdown": {
+    "format": "agent-fun/trace/v1",
+    "kind": "checks",
+    "aggregation": "sum",
+    "trials": 1,
+    "parts": [
+     {
+      "key": "ex1-brief",
+      "title": "case ex1-brief",
+      "max": 34,
+      "earned": 34
+     },
+     {
+      "key": "ex2-edges",
+      "title": "case ex2-edges",
+      "max": 33,
+      "earned": 33
+     },
+     {
+      "key": "p1-practice",
+      "title": "case p1-practice",
+      "max": 33,
+      "earned": 33
+     }
+    ],
+    "total": 100
+   }
+  },
+  "C": {
+   "original_commit": "82b3cd486a9fd93f188a8b8c36869fb695313143",
+   "run_commit": "a7ce41c02a059c3ae6c796a6f0c4fd945d2dff5f",
+   "sha256": "c7dc5b012acd180c5e66d675ce66336babcfa2b016916f8b685f831266310af2",
+   "main_blob": "5f5c1ffdfd60480a035eb38807b5943d1ffca471",
+   "license_blob": "bdcf6360c3ec25e9d5c990781275844cd77debcf",
+   "tree": "025cce7cddd94cd3a0b2898787f71f525e7056cd",
+   "snapshot": "4e016efe0d94bc14ae8b0dbb4192968bd6ed882ec48338b07f3d9229bf777ea4",
+   "raw_sha256": "aea8593ae0d6448cef010c39cdca48669b7aaea6748f5a10d302d2fd17dbabe5",
+   "status": "finished",
+   "driver": "process",
+   "valid": true,
+   "l1": {
+    "reproduced": true,
+    "error": null
+   },
+   "mismatches": [
+    "node: the server's grader process runs node v26.13.1, this one node v24.19.0. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores"
+   ],
+   "notes": [
+    "process driver: the bot ran on this machine unisolated and the score records no image digest; a server grading in its docker sandbox records one, so only a server on the process driver (a dev server) records this result_sha256"
+   ],
+   "result": {
+    "schema": "agent-fun/score/v1",
+    "harness": {
+     "kind": "program/v1",
+     "version": "harness@cbcda474f39f3453fb6a70f248e7bf7017652c8a2db57323ad4bf0e5153b0a96 node v24.19.0"
+    },
+    "scorer_version": "scorer@7ec33cd7ba07ca4ca7a8665f3bbfb5bd95fac73ece3a08809a6a0a839e9f8a47 program@79a9a1f6b243502341af3edbb09c787d59cc984f04dc9fd8f8bcb25c0fdbd0dc",
+    "image_digest": null,
+    "dataset_sha256": "d55ac90ebb824dacb0a46a963ead831e875af31464aacc20221bab27cec80289",
+    "action_log_sha256": "6ea24ed10d7171979cf0b38095cf00ed57789d8d9dde8527e47cbd507bd70810",
+    "seed": "8329494657223541307",
+    "performance": {
+     "kind": "program/v1",
+     "scores": {
+      "passed": 1,
+      "score": 100,
+      "tests_passed": 3,
+      "tests_total": 3
+     },
+     "passed": true
+    },
+    "cost": {
+     "pricing_rev": "6d49e3685289e9eae5c9df5afc3b6d258030041dfb6138e6d6e236839288d5ec",
+     "micro_usd": null,
+     "priced_micro_usd": "0",
+     "lines": 0,
+     "unpriced_lines": 0,
+     "partial_lines": 0,
+     "inconsistent_lines": 0,
+     "tokens": {
+      "input": "0",
+      "output": "0",
+      "cache_read": "0",
+      "cache_write_5m": "0",
+      "cache_write_1h": "0",
+      "reasoning": "0"
+     },
+     "models": [],
+     "provenance": "none"
+    },
+    "authorship": {
+     "algo_version": 31,
+     "lines_total": 171,
+     "authored": 0,
+     "pasted": 0,
+     "read": 0,
+     "absent": 171,
+     "authored_coverage": "0.000000000",
+     "micro_usd_per_surviving_line": null,
+     "dead_spend": null
+    },
+    "eligibility": {
+     "ranked": true,
+     "prize_eligible": false,
+     "efficiency_eligible": false,
+     "reasons": [
+      "no_transcripts",
+      "cost_unpriced"
+     ]
+    },
+    "flags": []
+   },
+   "result_sha256": "fb0f3dff15344ebf1cd0ed904534ed2f8f770819f3f5a4aabd0700a2d7a55370",
+   "action_log_sha256": "6ea24ed10d7171979cf0b38095cf00ed57789d8d9dde8527e47cbd507bd70810",
+   "examples": {
+    "input_sha256": "12b0519dd62d90a46e9027b0e6acd73ee1469cc67ab21a0f4f5d9ad0979ac4d8",
+    "reference_sha256": "7846b705f285912686f9955a0e4a6c31a69b9bcf0d717c5621a1579d23907731",
+    "dataset_sha256": "d55ac90ebb824dacb0a46a963ead831e875af31464aacc20221bab27cec80289"
+   },
+   "breakdown": {
+    "format": "agent-fun/trace/v1",
+    "kind": "checks",
+    "aggregation": "sum",
+    "trials": 1,
+    "parts": [
+     {
+      "key": "ex1-brief",
+      "title": "case ex1-brief",
+      "max": 34,
+      "earned": 34
+     },
+     {
+      "key": "ex2-edges",
+      "title": "case ex2-edges",
+      "max": 33,
+      "earned": 33
+     },
+     {
+      "key": "p1-practice",
+      "title": "case p1-practice",
+      "max": 33,
+      "earned": 33
+     }
+    ],
+    "total": 100
+   }
+  },
+  "D": {
+   "original_commit": "c27815d564be47dbadbfb5d2cbe77ea7744e03d4",
+   "run_commit": "df8f354962891a6ff848f6e5913988828bac06e1",
+   "sha256": "8ca649e3de2c7f21b8ad3b4dcaf7ecba2d21a40ed9532934d3186bc95a310bc2",
+   "main_blob": "8a9eb775a0ac22a7b8f8fa2d684b85284dabc839",
+   "license_blob": "bdcf6360c3ec25e9d5c990781275844cd77debcf",
+   "tree": "eed0d37af3c10e2d75963de36720cf1700403c8a",
+   "snapshot": "ede03e577f742fee3d12b789664b63a5756cf7f95e0395802b1b2b2230135cf3",
+   "raw_sha256": "fb0a36a6c184a6d23ba8006a345ec682797675f7044017a44ac2e1b51771026a",
+   "status": "finished",
+   "driver": "process",
+   "valid": true,
+   "l1": {
+    "reproduced": true,
+    "error": null
+   },
+   "mismatches": [
+    "node: the server's grader process runs node v26.13.1, this one node v24.19.0. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores"
+   ],
+   "notes": [
+    "process driver: the bot ran on this machine unisolated and the score records no image digest; a server grading in its docker sandbox records one, so only a server on the process driver (a dev server) records this result_sha256"
+   ],
+   "result": {
+    "schema": "agent-fun/score/v1",
+    "harness": {
+     "kind": "program/v1",
+     "version": "harness@cbcda474f39f3453fb6a70f248e7bf7017652c8a2db57323ad4bf0e5153b0a96 node v24.19.0"
+    },
+    "scorer_version": "scorer@7ec33cd7ba07ca4ca7a8665f3bbfb5bd95fac73ece3a08809a6a0a839e9f8a47 program@79a9a1f6b243502341af3edbb09c787d59cc984f04dc9fd8f8bcb25c0fdbd0dc",
+    "image_digest": null,
+    "dataset_sha256": "d55ac90ebb824dacb0a46a963ead831e875af31464aacc20221bab27cec80289",
+    "action_log_sha256": "6ea24ed10d7171979cf0b38095cf00ed57789d8d9dde8527e47cbd507bd70810",
+    "seed": "8329494657223541307",
+    "performance": {
+     "kind": "program/v1",
+     "scores": {
+      "passed": 1,
+      "score": 100,
+      "tests_passed": 3,
+      "tests_total": 3
+     },
+     "passed": true
+    },
+    "cost": {
+     "pricing_rev": "6d49e3685289e9eae5c9df5afc3b6d258030041dfb6138e6d6e236839288d5ec",
+     "micro_usd": null,
+     "priced_micro_usd": "0",
+     "lines": 0,
+     "unpriced_lines": 0,
+     "partial_lines": 0,
+     "inconsistent_lines": 0,
+     "tokens": {
+      "input": "0",
+      "output": "0",
+      "cache_read": "0",
+      "cache_write_5m": "0",
+      "cache_write_1h": "0",
+      "reasoning": "0"
+     },
+     "models": [],
+     "provenance": "none"
+    },
+    "authorship": {
+     "algo_version": 31,
+     "lines_total": 171,
+     "authored": 0,
+     "pasted": 0,
+     "read": 0,
+     "absent": 171,
+     "authored_coverage": "0.000000000",
+     "micro_usd_per_surviving_line": null,
+     "dead_spend": null
+    },
+    "eligibility": {
+     "ranked": true,
+     "prize_eligible": false,
+     "efficiency_eligible": false,
+     "reasons": [
+      "no_transcripts",
+      "cost_unpriced"
+     ]
+    },
+    "flags": []
+   },
+   "result_sha256": "fb0f3dff15344ebf1cd0ed904534ed2f8f770819f3f5a4aabd0700a2d7a55370",
+   "action_log_sha256": "6ea24ed10d7171979cf0b38095cf00ed57789d8d9dde8527e47cbd507bd70810",
+   "examples": {
+    "input_sha256": "12b0519dd62d90a46e9027b0e6acd73ee1469cc67ab21a0f4f5d9ad0979ac4d8",
+    "reference_sha256": "7846b705f285912686f9955a0e4a6c31a69b9bcf0d717c5621a1579d23907731",
+    "dataset_sha256": "d55ac90ebb824dacb0a46a963ead831e875af31464aacc20221bab27cec80289"
+   },
+   "breakdown": {
+    "format": "agent-fun/trace/v1",
+    "kind": "checks",
+    "aggregation": "sum",
+    "trials": 1,
+    "parts": [
+     {
+      "key": "ex1-brief",
+      "title": "case ex1-brief",
+      "max": 34,
+      "earned": 34
+     },
+     {
+      "key": "ex2-edges",
+      "title": "case ex2-edges",
+      "max": 33,
+      "earned": 33
+     },
+     {
+      "key": "p1-practice",
+      "title": "case p1-practice",
+      "max": 33,
+      "earned": 33
+     }
+    ],
+    "total": 100
+   }
+  }
+ }
+}
