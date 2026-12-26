@@ -1,0 +1,3 @@
+exit 1
+kit u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b dev: verified 15 files
+makefun check: --transcripts <work>\weightedtile-prov2\transcripts.tar.gz: no such file or directory
