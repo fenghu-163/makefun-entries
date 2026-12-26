@@ -1,0 +1,47 @@
+  deadline: 2026-12-28T05:00:00Z
+      - "Ranking: CPU time (CPU time (µs, trimmed mean)), the trimmed mean of 5 timed runs after 1 untimed, each in a fresh one-CPU container and counted net of the null-entry control (a do-nothing entry timed once in every round, the median of its CPU time over the heat taken off each entry's run), in one language (python3.13); lower is better; the paid places and 2 more race 3 more rounds among themselves, and a later entry passes an earlier one only when it is faster at 95% confidence (one-sided) over the repeated runs; otherwise the earlier receipt keeps the place. An entry whose wall-clock time net of the start-up (the null-entry control's median wall-clock time less its CPU time, taken off each run's wall-clock time) over its CPU time, the median over its timed runs, is more than 1.15 times the house baseline's, or with no timed house baseline the median of the other timed entries', is refused a time and ranks below every timed entry: time slept off the CPU clock is no speed-up"
+harness:
+  kind: program/v1
+  runtimes:
+    - python3.13
+  input_data: null
+  scorer:
+    runtime: node22
+    entrypoint: scorer/main.ts
+    reference_data: null
+  scorer_sha256: 79a9a1f6b243502341af3edbb09c787d59cc984f04dc9fd8f8bcb25c0fdbd0dc
+  pack:
+    dev:
+      input_sha256: 28ae59edef03efe65a6b28c25823af6b992c06fc0c283f02af391933767804b3
+      reference_sha256: e57eeae9331b08c378073675418a26b5c198de0d4e8fcb1e03344b56614fcf3b
+    final:
+      input_sha256: 806a4e1a5b0a68dd789c81f60e72bf3c6dc698bf88a35717cc66af4faf0017e1
+      reference_sha256: c61e18a806d7c7947e3427db5080351216db5cd654b494170e954170f9bce673
+    oracle_sha256: faf8dab08196948dca79f22a7cad060431c932177ba3e4e4b88a7ec3a696ba29
+  gate: passed
+  cases: per-file
+  timing:
+    rounds: 5
+    warmup_rounds: 1
+    trim: 1
+    playoff_rounds: 3
+    playoff_extra_places: 2
+    interval_level: "0.900000000"
+    staged:
+      contenders: 9
+    dodge_ratio: 1.15
+  max_entry_bytes: 1048576
+  source_only: true
+submission_rule:
+  rule: Force_Last
+  max_per_day: 5
+  max_total: null
+  transcripts_required: true
+  strategy_note_required: false
+  license: osi
+  repo_created_after_open: true
+  house_only: false
+limits:
+  cpus: 1
+  memory_mb: 1024
+  pids: 64

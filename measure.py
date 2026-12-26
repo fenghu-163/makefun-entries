@@ -138,4 +138,3 @@ if __name__ == '__main__':
     epoch = str(time.time_ns())
     for mode in sys.argv[1:]:
         measure(mode, epoch)
-

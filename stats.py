@@ -150,5 +150,4 @@ if __name__=='__main__':
     for mode in ['cold','warm']:
         results[mode],allruns[mode]=report(mode)
     files(allruns)
-    (EV/'stats.json').write_text(json.dumps(results,indent=2)+'\n',encoding='utf8')
-
+    (EV/'stats.json').write_text(json.dumps(results,indent=2)+'\n',encoding='utf8',newline='\n')

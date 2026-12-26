@@ -38,4 +38,3 @@ shares = {t:100*sum(statistics.median(times[k][t]) for k in ['soup381','soup299'
 ratios={t:sums['V']/sums[t] for t in 'AB'}
 save('historical.json',dict(wall_ms=times,sum_medians_ms=sums,three_board_pct=shares,vs_v1=ratios))
 print(sums,shares,ratios)
-

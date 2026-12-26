@@ -105,4 +105,3 @@ if __name__ == '__main__':
                  cycle_boundary=4*2*6, band_states=4096*4+2*6, transitions=transitions())
     save('extra.json',stats)
     print(stats)
-

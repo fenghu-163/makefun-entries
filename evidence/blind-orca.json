@@ -1,0 +1,266 @@
+{
+  "id": "c8aa5e2c-2b37-4bc6-aad2-b2ba71e78beb",
+  "ok": true,
+  "result": {
+    "orcaSessionId": "c9df3ce2-5a36-4aad-be62-ceb91cf85574",
+    "kind": "terminal",
+    "agent": "codex",
+    "source": "transcript",
+    "entries": [
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "冷启动共跑完 2666 次进程。A 在全量 8 轮里省了 2.62% 净 CPU，两组分别省 1.22% 和 4.00%，原始 10 题反而慢了 2.87%。两组置信区间都跨过零，没达到稳定超过 3% 的要求。热启动还在跑。"
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "两边最慢的单次运行都低于 134 毫秒，峰值工作集约 25 MiB。我还会单独复测旧版对照，核实“约 3 倍”和“72.45%”各自对应的计时口径。Orca 的会话导出标记为不完整，我会保留原件并注明缺口。"
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "盲评结论是 **KEEP B**。A 热启动省了 3.26%，冷启动收益不稳定。锁定结论后，我核对了文件哈希，确认 B 和构建分支的 `main.py` 完全一致。旧版对照复测约 3.08 倍，三块重负载棋盘占 72.09% 的进程内耗时。"
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "评审报告已写好，列出了全部 43 个文件的测量结果和每个退步案例。我正核对原始计时表能否重算出报告中的数字，并检查会话导出和远端分支。"
+      },
+      {
+        "kind": "message",
+        "role": "assistant",
+        "text": "",
+        "tools": [
+          {
+            "name": "exec"
+          }
+        ]
+      }
+    ],
+    "limited": true
+  },
+  "_meta": {
+    "runtimeId": "3f462fc6-63a9-4cba-9b8c-635bbb8402a2"
+  }
+}

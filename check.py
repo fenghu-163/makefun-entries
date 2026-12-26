@@ -42,7 +42,7 @@ def digest(data):
 
 
 def save(name, value):
-    (EV / name).write_text(json.dumps(value, indent=2) + '\n', encoding='utf8')
+    (EV / name).write_text(json.dumps(value, indent=2) + '\n', encoding='utf8', newline='\n')
 
 
 def load(name):
@@ -83,7 +83,10 @@ def checkkit(kit):
     assert hashes['competition.yaml'] == '475a454ccf17a34ab302596d04214d0d9b11d82b34529d1bcc35ce887f1fea9c'
     rules = (kit / 'RULES.txt').read_bytes().splitlines(keepends=True)
     # Copy verbatim clauses with the task, checks, test descriptions, timing and stage.
-    (EV / 'rules-extract.txt').write_bytes(b''.join(rules[:64] + rules[88:107] + rules[113:116]))
+    (EV / 'rules-extract.txt').write_bytes(b''.join(rules[:63] + rules[88:107] + rules[113:115]))
+    spec = (kit / 'competition.yaml').read_bytes().splitlines(keepends=True)
+    clauses = spec[80:81] + spec[90:91] + spec[106:138] + spec[202:211] + spec[232:236]
+    (EV / 'competition-extract.txt').write_bytes(b''.join(clauses))
     save('kit.json', hashes)
     print(len(hashes)-1, 'manifest files checked', flush=True)
     return manifest
@@ -105,6 +108,8 @@ def grade(kit):
             print(proc.stderr[-900:])
         print(tag, proc.returncode, proc.stdout[:800], flush=True)
         proc.check_returncode()
+        assert b'"passed":1,"score":100,"tests_passed":2,"tests_total":2' in proc.stdout
+        assert b'reproduced byte for byte' in proc.stdout
 
 
 def held(v):
@@ -167,4 +172,3 @@ def check(kit):
 if __name__ == '__main__':
     action, target = sys.argv[1:]
     {'check': check, 'grade': grade}[action](Path(target).resolve())
-

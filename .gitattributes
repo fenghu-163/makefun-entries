@@ -1,0 +1,4 @@
+/blind/** -text
+/history/** -text
+/evidence/** -text
+*.md text eol=lf

@@ -61,7 +61,6 @@ The dev phase runs 2 public examples, each with a cap of 1.5 seconds:
 - a practice file: one 68 by 89 random grid that wraps, run for 151 generations. It shows the format and one kind of test only: the hidden tests also hold huge sparse grids, long runs and grids that do not wrap.
 
 None of the public examples is a hidden test.
-
 ## Grade locally
 This is a code bounty graded on a test pack. examples/input/ holds the public examples' inputs (<id>.in) and examples/reference/ their expected outputs (<id>.out) with manifest.json, the comparison and each case's points and time cap: the dev phase grades on exactly these. The server runs your entry once per case, with only that case mounted: it reads /input/<id>.in and writes /output/<id>.out, under the case's time cap (examples/reference/manifest.json names each case's cap and points); a crash or a timeout loses that case alone. Outside a container (--driver process) nothing is mounted at /input or /output: grade-local hands your entry those directories on this machine as MAKEFUN_INPUT_DIR and MAKEFUN_OUTPUT_DIR instead (a container sets them to /input and /output), so read each variable and fall back to /input or /output where it is unset; an entry that opens /input itself scores 0 on that driver. program/scorer/ is the house tests scorer, sealed in competition.yaml (scorer_sha256 79a9a1f6b243502341af3edbb09c787d59cc984f04dc9fd8f8bcb25c0fdbd0dc): with examples/reference/ mounted at /reference and your outputs at /output it writes the scores the server records. The gate is the passed column: an entry that does not pass every case keeps its listing, ranks below every entry that does and takes no prize. kit.json lists the sha256 and size of every file here. The final phase grades on hidden cases, which stay on the server: no kit carries them before the result.
 
@@ -83,4 +82,3 @@ The hidden cases are not the examples. The final phase grades on the pack's hidd
 
 ## The staged heat
 The heat is staged: every entry that passes is timed as it is graded (the qualifying trial); the 9 fastest, and anyone tied with the 9th, run the timing heat; the rest rank below them. The house's own entries and the baselines always run the timing heat and take none of the 9 seats; an entry whose qualifying trial has no time never goes on.
-
