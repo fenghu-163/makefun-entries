@@ -70,15 +70,12 @@ def solve(data):
         table = dict(zip(pairs, pairs))
     weights = [(1 << (8*r)) | (1 << (64+8*c)) for r in range(8) for c in range(8)]
     claims = [(0,) * 49 + tuple(w << j for j in range(8)) for w in weights]
-    # Delete impossible assignments before making their 128-bit masks. The
-    # byte translation maps a blocked digit to zero, leaving others intact.
-    allow = []
-    for blocked in range(256):
-        row = bytearray(256)
-        for j in range(8):
-            if not (1 << j) & blocked:
-                row[49+j] = 49+j
-        allow.append(bytes(row))
+    # For a long list of arithmetic choices, simultaneously mark each
+    # tuple with a clash in any position by setting its byte to 0xff.
+    patterns = [b'']
+    for _ in range(8):
+        patterns = [x + b'\0' for x in patterns] + [x + b'\xff' for x in patterns]
+    block = [bytes(49) + x + bytes(199) for x in patterns]
     lines = iter(data.splitlines())
     results = []
     for _ in range(int(next(lines))):
@@ -102,53 +99,62 @@ def solve(data):
             raw = table[key + line[i+1:i+2] + line[:1] + line[2:i]]
             cages.append((len(raw), cells, raw))
         cages.sort()
+        occupied = used
         domains = []
         lookup = []
         for _, cells, raw in cages:
             m = len(cells)
             if m == 2:
                 a, b = claims[cells[0]], claims[cells[1]]
-                masks = [a[x] | b[y] for x, y in zip(raw[::2], raw[1::2])]
+                columns = raw[::2], raw[1::2]
+                masks = [a[x] | b[y] for x, y in zip(*columns)]
             elif m == 3:
                 a, b, c = claims[cells[0]], claims[cells[1]], claims[cells[2]]
-                masks = [a[x] | b[y] | c[z] for x, y, z in zip(raw[::3], raw[1::3], raw[2::3])]
+                columns = raw[::3], raw[1::3], raw[2::3]
+                masks = [a[x] | b[y] | c[z] for x, y, z in zip(*columns)]
             else:
-                columns = [raw[j::m].translate(allow[
-                    ((used >> (cell & 56)) | (used >> (64 + (cell & 7)*8))) & 255])
-                    for j, cell in enumerate(cells)]
+                columns = [raw[j::m] for j in range(m)]
+                if len(raw) > 280:
+                    reject = 0
+                    for col, cell in zip(columns, cells):
+                        conflict = (occupied >> (cell & 56)) | (occupied >> (64 + (cell & 7)*8))
+                        reject |= int.from_bytes(col.translate(block[conflict & 255]))
+                    if reject:
+                        width = len(columns[0])
+                        marked = int.from_bytes(reject.to_bytes(width)*m)
+                        marked |= int.from_bytes(b''.join(columns))
+                        raw = marked.to_bytes(len(raw)).translate(None, b'\xff')
+                        stride = len(raw)//m
+                        columns = [raw[i:i+stride] for i in range(0, len(raw), stride)]
                 if m == 4:
                     a, b, c, d = [claims[cell] for cell in cells]
-                    masks = [a[x] | b[y] | c[z] | d[w] if x and y and z and w else 0
-                             for x, y, z, w in zip(*columns)]
+                    masks = [a[x] | b[y] | c[z] | d[w] for x, y, z, w in zip(*columns)]
                 else:
                     a, b, c, d, e = [claims[cell] for cell in cells]
-                    masks = [a[x] | b[y] | c[z] | d[w] | e[v] if x and y and z and w and v else 0
-                             for x, y, z, w, v in zip(*columns)]
+                    masks = [a[x] | b[y] | c[z] | d[w] | e[v] for x, y, z, w, v in zip(*columns)]
             width = 2*m
-            if m < 4:
-                valid = [x for x in masks if not used & x and x.bit_count() == width]
-            else:
-                valid = [x for x in masks if x and x.bit_count() == width]
+            valid = [x for x in masks if not occupied & x and x.bit_count() == width]
             if len(valid) == 1:
                 used |= valid[0]
-                pos = masks.index(valid[0]) * m
-                for cell, value in zip(cells, raw[pos:pos+m]):
-                    board[cell] = value
+                occupied |= valid[0]
+                pos = masks.index(valid[0])
+                for cell, col in zip(cells, columns):
+                    board[cell] = col[pos]
                 continue
             must = can = valid[0]
             for x in valid:
                 must &= x
                 can |= x
+            occupied |= must
             domains.append((len(lookup), valid, must, can))
-            lookup.append((cells, masks, raw))
+            lookup.append((cells, masks, columns))
         solution = [0] * len(domains)
         if not search(domains, used, complete, solution):
             raise ValueError("no solution")
-        for (cells, masks, raw), selected in zip(lookup, solution):
-            m = len(cells)
-            pos = masks.index(selected)*m
-            for cell, value in zip(cells, raw[pos:pos+m]):
-                board[cell] = value
+        for (cells, masks, columns), selected in zip(lookup, solution):
+            pos = masks.index(selected)
+            for cell, col in zip(cells, columns):
+                board[cell] = col[pos]
         results.append(b''.join(board[j:j+n] for j in range(0, 8*n, 8)))
     return b'\n'.join(results) + b'\n'
 
