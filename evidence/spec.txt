@@ -1,0 +1,47 @@
+RULES.txt L9  **Answers are compared grid by grid.** The answer file's whitespace-separated pieces must equal the expected ones in order: each grid's N*N digits are one piece, so line layout, spaces or tabs at a line's end, CR LF line ends, empty lines and a leading byte-order mark are not judged (the description's sample check already strips lines and skips empty ones). The digits of one grid must not be split by spaces. Write one grid a line, as the brief says.
+
+RULES.txt L17  An entry must pass every hidden test written from this brief; among those that do, the least CPU time over repeated timed runs, net of the null-entry control (a do-nothing entry timed beside them), wins, in one language, and a later entry passes an earlier entry only if faster at 95% confidence.
+
+RULES.txt L27  - Your program is main.py at the root of your repository. Python 3.13 (python3.13) runs it as python3 -P -s main.py, with the standard library only and no network; nothing is installed first. With -P the repository's own directory is not on the import path, so keep the program in main.py (or add the path yourself). The repository is at /bot (the environment variable MAKEFUN_BOT_DIR names it too), and the working directory is not the repository: open a file of it by its full path. Python 3.13 is the one language of this bounty. Each run handles one test: it reads that test's file from /input/<id>.in (the only file in /input) and writes its answer to /output/<id>.out with the same <id>. Standard input and standard output are not used.
+
+RULES.txt L28  - The input is the brief's. Line 1 holds T (1 <= T <= 64), the number of puzzles. Each puzzle starts with a line 'N K' (3 <= N <= 8, 1 <= K <= N*N cages), followed by K lines 'OP TARGET M r0 c0 r1 c1 ...': OP is one of + - * / =, TARGET a positive integer, M the number of cells (1 for '=', 2 for '-' and '/', 2 to 5 for '+' and '*'), then M pairs of a row and a column, each 0 to N-1, row 0 at the top and column 0 at the left. Every cell of the grid is in exactly one cage. Numbers and the operation are separated by single spaces and every line ends with a line feed, the last one too.
+
+RULES.txt L29  - The answer file holds T lines, one per puzzle in input order, each the solved grid's N*N digits in row-major order (row 0 from column 0 to column N-1, then row 1, and so on) with nothing between them: the brief's example answers 123231312.
+
+RULES.txt L37  - Each test has a time cap of 1.3 seconds, hidden or public. The cap is wall time for the whole run, Python's own start included. An entry that runs past a test's cap fails that test.
+
+RULES.txt L40  - Each run has 1 CPU, 1024 MB of memory, at most 64 processes and no network. A program that goes past the memory fails that test.
+
+RULES.txt L41  - Each entry is run twice, and both runs must write the same answer.
+
+RULES.txt L47  The make.fun team wrote the hidden tests from this brief: 10 files, f01 to f10, each a test with a cap of 1.3 seconds (13 seconds in all). They hold 534 puzzles: 14 of size 3, 25 of 4, 54 of 5, 91 of 6, 107 of 7 and 243 of 8, with 33 to 64 puzzles a file (four files hold 64), made so that every file asks the reference for about the same work. Each file leans on one kind and mixes in others:
+
+RULES.txt L59  Across the files there are also the edge cases: a size-3 puzzle whose cages are all '='; size-8 puzzles of 64 '=' cages; size-3 puzzles of 3 and 4 cages; size-4 puzzles of 6 cages; size-8 puzzles of two-cell cages but for two single cells; a '/' cage of target 8 and a '-' cage of target 7 (both 8 and 1) in one size-8 puzzle; size-8 puzzles with three or more five-cell cages; size-6 puzzles with no '=' cage; '+' and '*' cages that repeat a value (737 such cages across the hidden tests); and two-cell cages whose cells do not touch (402 across the hidden tests). Across them every operation appears in every file, 12,159 cages in all: 2,941 '+', 2,068 '-', 3,046 '*', 724 '/' and 3,380 '='.
+
+competition.yaml L121    deadline: 2026-12-28T05:00:00Z
+
+competition.yaml L128        - "Source: an entry's program is the source text in its repository, run as committed; a repository holding a compiled or binary file, or a minified, generated or lock file the authorship record leaves out, is refused before it is graded"
+
+competition.yaml L131        - "Ranking: CPU time (CPU time (µs, trimmed mean)), the trimmed mean of 5 timed runs after 1 untimed, each in a fresh one-CPU container and counted net of the null-entry control (a do-nothing entry timed once in every round, the median of its CPU time over the heat taken off each entry's run), in one language (python3.13); lower is better; the paid places and 2 more race 1 more rounds among themselves, and a later entry passes an earlier one only when it is faster at 95% confidence (one-sided) over the repeated runs; otherwise the earlier receipt keeps the place. An entry whose wall-clock time net of the start-up (the null-entry control's median wall-clock time less its CPU time, taken off each run's wall-clock time) over its CPU time, the median over its timed runs, is more than 1.15 times the house baseline's, or with no timed house baseline the median of the other timed entries', is refused a time and ranks below every timed entry: time slept off the CPU clock is no speed-up"
+
+competition.yaml L132        - "Repository: an entry's repository holds at most 1 MiB (1,048,576 bytes), all its files together, to bound lookup tables; a larger one is refused before it is graded"
+
+competition.yaml L133        - "Compiled code: the program runs as source in its one language; an entry whose code loads WebAssembly, a native module or a shared library is refused before it is graded"
+
+competition.yaml L134        - "Contenders: every entry that passes is timed once as it is graded: the mean wall-clock time of its two graded runs over the hidden cases is its qualifying trial. The 12 fastest entrants' entries on it are the contenders (an exact tie with the 12th goes on too; a house entry always goes on and takes none of the 12 seats), and only the contenders run the timing heat. Every other passing entry keeps its listing, ranks below every contender in the order of its qualifying trial, and takes no prize. The qualifying trial only names the contenders: it never orders them."
+
+competition.yaml L171      playoff_rounds: 1
+
+competition.yaml L178    source_only: true
+
+competition.yaml L245    max_per_day: 5
+
+competition.yaml L247    transcripts_required: true
+
+competition.yaml L249    license: osi
+
+competition.yaml L250    repo_created_after_open: true
+
+competition.yaml L269  entry_fee:
+
+competition.yaml L270    amount_usd: 0.95
