@@ -1,0 +1,480 @@
+{
+  "asOfUTCplus8": "2026-12-27T04:34:58+08:00",
+  "previousAudit": "https://github.com/fenghu-163/makefun-entries/blob/2ca01df71a5537073f13516e71e984f561824e10/READINESS.md",
+  "previousEvidence": "https://github.com/fenghu-163/makefun-entries/blob/2ca01df71a5537073f13516e71e984f561824e10/evidence/provenance.json",
+  "method": "File names and sizes only for native sessions. Orca ID matches use the agent_provider_id mapping from orca agent show <nativeId> --json vs the transferred limited view. No transcript content check. Pre-run IDs from previous audit. File hashes from git ls-tree -rl on the stated clean candidates and build transfer tips. History and evidence files are outside those candidates.",
+  "titles": {
+    "weightedtile": {
+      "cleanCandidate": "1ef7615ae10a02eae17c5dafa1261fd01428e729",
+      "localSourceFolder": "weightedtile-build-20261227/entry",
+      "selectedFiles": {
+        "LICENSE": {
+          "gitBlob": "e80f5593912959b7b8c28a42f2fab0cc0227b3e0",
+          "bytes": 1083
+        },
+        "main.py": {
+          "gitBlob": "ca94d5e9dfb47aa0100936d4b90f12ff725023b4",
+          "bytes": 4056
+        }
+      },
+      "selectedBytes": 5139,
+      "beforeReadmeHeadroom": 1043437,
+      "buildHandoffHasMatchingSelectedBlobs": true,
+      "constructorScratchHead": "47cad9d05266459307f7129f375402f398dbde55",
+      "constructorScratchMainEqualsSelected": false,
+      "buildReport": "https://github.com/fenghu-163/makefun-entries/blob/42b8214875cdc216fa8b87c55a76cf211d94de9f/REPORT.md",
+      "sessions": {
+        "preRun": {
+          "nativeId": "01a2b2c2-be13-7ca1-8955-9b3161d797b3",
+          "nativeFile": "rollout-2026-12-26T22-30-37-01a2b2c2-be13-7ca1-8955-9b3161d797b3.jsonl",
+          "bytesAtSnapshot": 1483768,
+          "transferSHA": "6c452e88be34a5d3204f1f087d4c5b6451000aca"
+        },
+        "plan": {
+          "nativeId": "01a2b31f-9093-7b22-942d-2171e4680a9f",
+          "nativeFile": "rollout-2026-12-27T00-12-00-01a2b31f-9093-7b22-942d-2171e4680a9f.jsonl",
+          "bytesAtSnapshot": 2082471,
+          "orcaId": "ee713430-01bb-48a0-8ecf-0fd7130e1499",
+          "mappedByOrca": true,
+          "transferSHA": "9a2659603c66035edca8e78f2afeef42842b4bfa",
+          "orcaView": "evidence/plan-orca.json",
+          "limited": true
+        },
+        "build": {
+          "nativeId": "01a2b378-19bf-7d00-aaf9-b4326e1d756c",
+          "nativeFile": "rollout-2026-12-27T01-48-42-01a2b378-19bf-7d00-aaf9-b4326e1d756c.jsonl",
+          "bytesAtSnapshot": 909189,
+          "orcaId": "19ead30a-da5b-4be9-b4df-ae825ef245d7",
+          "mappedByOrca": true,
+          "transferSHA": "42b8214875cdc216fa8b87c55a76cf211d94de9f",
+          "orcaView": "evidence/build-orca.json",
+          "limited": true
+        },
+        "blind": {
+          "nativeId": "01a2b3e6-fd34-7752-8f1f-c5490876b896",
+          "nativeFile": "rollout-2026-12-27T03-49-49-01a2b3e6-fd34-7752-8f1f-c5490876b896.jsonl",
+          "bytesAtSnapshot": 1304305,
+          "orcaId": "7bd62016-c96a-4c5b-b811-0fa0e551be01",
+          "mappedByOrca": true,
+          "transferSHA": "cc5492ac51fe69b6ef7da91e6ba5af22919f2985",
+          "orcaView": "evidence/blind-orca.json",
+          "limited": true
+        },
+        "plan2": {
+          "nativeId": "01a2b3fb-46be-76d2-aa6f-6150f3744423",
+          "nativeFile": "rollout-2026-12-27T04-11-59-01a2b3fb-46be-76d2-aa6f-6150f3744423.jsonl",
+          "bytesAtSnapshot": 1730211,
+          "orcaId": "fffecf24-c6b6-439e-a27a-0d7369a6f66c",
+          "mappedByOrca": true,
+          "transferSHA": "f55e6288e95519e010949558a741f826c1ddaa56",
+          "orcaView": "evidence/plan2-orca.json",
+          "limited": true
+        }
+      },
+      "legacyPreRunOnly": {
+        "prerunCheckFile": "archive-check.json",
+        "fileSHA256": "fe3807b430663d0bb0bef25f53344a3da43142f6039a13e7d12f38ca777f016a",
+        "sourceCommit": "47cad9d05266459307f7129f375402f398dbde55",
+        "failed": [
+          "transcripts_run_record"
+        ],
+        "selectedChecks": [
+          {
+            "check": "thinking_reproduces",
+            "status": "pass",
+            "reason": "the transcripts account for 90 of 98 counted lines (91.8%: 90 authored, 0 pasted), at least 30% required; the entrypoint main.py has 90 authored lines"
+          },
+          {
+            "check": "thinking_turns",
+            "status": "pass",
+            "reason": "12 assistant turns with text or thinking, at least 5 required"
+          },
+          {
+            "check": "thinking_revised",
+            "status": "pass",
+            "reason": "the entrypoint main.py takes its final content from 3 messages that write or edit it, at least 2 required"
+          },
+          {
+            "check": "transcripts_run_record",
+            "status": "fail",
+            "reason": "the upload carries no run record (a bundle's manifest.run, or makefun-run.json beside loose transcripts), which an entry received from 17 November 2026 (00:00 UTC) must"
+          }
+        ],
+        "bundleError": "bundle-try.err",
+        "bundleErrorSHA256": "a37633c33960c6fd05b924d735018eede80c3a580f0725b2962920faeef4ca80",
+        "legacyTransportScript": "transport.py",
+        "scriptSHA256": "e9d0f325352f28b5e165f704d21c8768d8a3a83ef50e4231c137a2f1d6d33cc7",
+        "archiveWriteLines": [
+          132
+        ],
+        "filteredArchiveSHA256": "08ac716bd853226dc881dbda834c24bf016b599b4780b71399ddd49e3f932c09"
+      }
+    },
+    "gameoflife": {
+      "cleanCandidate": "418984a9338689f64f93752d1ae0a12ef27a5adf",
+      "localSourceFolder": "gameoflife-astra-20261226/entry",
+      "selectedFiles": {
+        "LICENSE": {
+          "gitBlob": "e95760bd46f33a2b55654adc010985414955f8cd",
+          "bytes": 1081
+        },
+        "main.py": {
+          "gitBlob": "59fb5bd79ef7aaadf4316000368cc0e39449d418",
+          "bytes": 7584
+        },
+        "verify.py": {
+          "gitBlob": "ab41bc2340bbef67d3c33d8f721f9a066865f6de",
+          "bytes": 8676
+        }
+      },
+      "selectedBytes": 17341,
+      "beforeReadmeHeadroom": 1031235,
+      "buildHandoffHasMatchingSelectedBlobs": true,
+      "constructorScratchHead": "418984a9338689f64f93752d1ae0a12ef27a5adf",
+      "constructorScratchMainEqualsSelected": true,
+      "buildReport": "https://github.com/fenghu-163/makefun-entries/blob/f8791861e29df0f5053603669faf0da698cd3051/REPORT.md",
+      "sessions": {
+        "preRun": {
+          "nativeId": "01a2b2c2-f35d-7b32-9499-87527500f3c1",
+          "nativeFile": "rollout-2026-12-26T22-30-50-01a2b2c2-f35d-7b32-9499-87527500f3c1.jsonl",
+          "bytesAtSnapshot": 2168149,
+          "transferSHA": "f8cfadd409bfdd1a7b98f0c5b852d66403dd1640"
+        },
+        "plan": {
+          "nativeId": "01a2b3e5-cc9f-7582-8b14-7d706c8a2a20",
+          "nativeFile": "rollout-2026-12-27T03-48-31-01a2b3e5-cc9f-7582-8b14-7d706c8a2a20.jsonl",
+          "bytesAtSnapshot": 1346615,
+          "orcaId": "2ae858e0-73f0-466f-a9ed-975c75e79dc7",
+          "mappedByOrca": true,
+          "transferSHA": "c6f1af5529115fcbfb4a7b7ea0f7c6cadae9d80e",
+          "orcaView": "evidence/plan-orca.json",
+          "limited": true
+        },
+        "build": {
+          "nativeId": "01a2b3f8-dd2e-7483-8a8f-d85cb793dec6",
+          "nativeFile": "rollout-2026-12-27T04-09-21-01a2b3f8-dd2e-7483-8a8f-d85cb793dec6.jsonl",
+          "bytesAtSnapshot": 907088,
+          "orcaId": "a65ff8d3-6433-460b-b5f2-4b96480ee6e5",
+          "mappedByOrca": true,
+          "transferSHA": "f8791861e29df0f5053603669faf0da698cd3051",
+          "orcaView": "evidence/build-orca.json",
+          "limited": true
+        }
+      },
+      "legacyPreRunOnly": {
+        "prerunCheckFile": "check-final.json",
+        "fileSHA256": "c12350478add177b18dd40268b479dc6f822193190ec5e6a366720b4fd7a169c",
+        "sourceCommit": "418984a9338689f64f93752d1ae0a12ef27a5adf",
+        "failed": [
+          "transcripts_run_record"
+        ],
+        "selectedChecks": [
+          {
+            "check": "thinking_reproduces",
+            "status": "pass",
+            "reason": "the transcripts account for 126 of 392 counted lines (32.1%: 126 authored, 0 pasted), at least 30% required; the entrypoint main.py has 45 authored lines"
+          },
+          {
+            "check": "thinking_turns",
+            "status": "pass",
+            "reason": "22 assistant turns with text or thinking, at least 5 required"
+          },
+          {
+            "check": "thinking_revised",
+            "status": "pass",
+            "reason": "the entrypoint main.py takes its final content from 2 messages that write or edit it, at least 2 required"
+          },
+          {
+            "check": "transcripts_run_record",
+            "status": "fail",
+            "reason": "the upload carries no run record (a bundle's manifest.run, or makefun-run.json beside loose transcripts), which an entry received from 17 November 2026 (00:00 UTC) must"
+          }
+        ],
+        "bundleError": "bundle-final.err",
+        "bundleErrorSHA256": "85715bbf7a02206380771ad348615809b98a17629102e8cc532f4cfcbc331c56",
+        "legacyTransportScript": "privacy.py",
+        "scriptSHA256": "4d8d94ff84b76c09128eb1529ad8711c1becb8f9a999ac71dda2425b16a25474",
+        "archiveWriteLines": [
+          140
+        ],
+        "filteredArchiveSHA256": "9862f4749fccc346d09e85ae88a82feb1dbdc92f32075f31647f51d79692ecda"
+      }
+    },
+    "kenkencage": {
+      "cleanCandidate": "bee1beb4c494e91fabc2ce72e294e4d103a35bd1",
+      "localSourceFolder": "kenkencage-astra-20261226/entry",
+      "selectedFiles": {
+        ".gitattributes": {
+          "gitBlob": "6313b56c57848efce05faa7aa7e901ccfc2886ea",
+          "bytes": 19
+        },
+        "LICENSE": {
+          "gitBlob": "54a82ff6adccd54b01c43c05846d34f5a1583225",
+          "bytes": 1094
+        },
+        "build.py": {
+          "gitBlob": "2a624bc0691e123203172b459d34e9c71f14fecb",
+          "bytes": 1340
+        },
+        "domains.txt": {
+          "gitBlob": "8769d0ec3c4a8adf739b4407b2030b7fc281a3fb",
+          "bytes": 712833
+        },
+        "main.py": {
+          "gitBlob": "32d1e00e52ea7460ae2065a20b779deaea6d772e",
+          "bytes": 8076
+        }
+      },
+      "selectedBytes": 723362,
+      "beforeReadmeHeadroom": 325214,
+      "buildHandoffHasMatchingSelectedBlobs": true,
+      "constructorScratchHead": "5dbb7e493063e9f7e5fa08bb61a157bfbe792e64",
+      "constructorScratchMainEqualsSelected": false,
+      "buildReport": "https://github.com/fenghu-163/makefun-entries/blob/2fd41ef24e4e5f3953c9ac209fa950088f9f4f41/REPORT.md",
+      "sessions": {
+        "preRun": {
+          "nativeId": "01a2b2af-3ae2-74f3-ad35-ae20b93fa925",
+          "nativeFile": "rollout-2026-12-26T22-09-18-01a2b2af-3ae2-74f3-ad35-ae20b93fa925.jsonl",
+          "bytesAtSnapshot": 1707622,
+          "transferSHA": "c1733d7a5f5c62100f95dbbe4e30ebe78b2b1216"
+        },
+        "plan": {
+          "nativeId": "01a2b3e6-0663-7760-a321-d383de6e93d3",
+          "nativeFile": "rollout-2026-12-27T03-48-46-01a2b3e6-0663-7760-a321-d383de6e93d3.jsonl",
+          "bytesAtSnapshot": 1458404,
+          "orcaId": "0dfd492f-5853-49b2-a02d-378a5bd95a9d",
+          "mappedByOrca": true,
+          "transferSHA": "117962b022df8ded1ed1c0a85ba9b2ab84ffb009",
+          "orcaView": "evidence/plan-orca.json",
+          "limited": true
+        },
+        "build": {
+          "nativeId": "01a2b3f9-08a5-7270-8757-693c3f48c3e4",
+          "nativeFile": "rollout-2026-12-27T04-09-32-01a2b3f9-08a5-7270-8757-693c3f48c3e4.jsonl",
+          "bytesAtSnapshot": 915372,
+          "orcaId": "521ef8e1-139e-4bce-b298-de50a887e00b",
+          "mappedByOrca": true,
+          "transferSHA": "2fd41ef24e4e5f3953c9ac209fa950088f9f4f41",
+          "orcaView": "evidence/build/orca.json",
+          "limited": true
+        }
+      },
+      "legacyPreRunOnly": {
+        "prerunCheckFile": "check-latest.json",
+        "fileSHA256": "a764d98eaab3e0686fbfcf3c1e272aae9f640787233e8da3113440dad1d37b93",
+        "sourceCommit": "bee1beb4c494e91fabc2ce72e294e4d103a35bd1",
+        "failed": [
+          "transcripts_run_record"
+        ],
+        "selectedChecks": [
+          {
+            "check": "thinking_reproduces",
+            "status": "pass",
+            "reason": "the transcripts account for 210 of 270 counted lines (77.7%: 210 authored, 0 pasted), at least 30% required; the entrypoint main.py has 181 authored lines"
+          },
+          {
+            "check": "thinking_turns",
+            "status": "pass",
+            "reason": "11 assistant turns with text or thinking, at least 5 required"
+          },
+          {
+            "check": "thinking_revised",
+            "status": "pass",
+            "reason": "the entrypoint main.py takes its final content from 8 messages that write or edit it, at least 2 required"
+          },
+          {
+            "check": "transcripts_run_record",
+            "status": "fail",
+            "reason": "the upload carries no run record (a bundle's manifest.run, or makefun-run.json beside loose transcripts), which an entry received from 17 November 2026 (00:00 UTC) must"
+          }
+        ],
+        "bundleError": "bundle-result.err",
+        "bundleErrorSHA256": "9dbc11c39835ecccc9371a31e05a57c395d827103abb1a5abf860240a6c966ec",
+        "legacyTransportScript": "snapshot.py",
+        "scriptSHA256": "45e8b60511f424754de15bb74caafc98ecf8b0a9ec2402446e378dce59994452",
+        "archiveWriteLines": [
+          185
+        ],
+        "filteredArchiveSHA256": "c75c63697decd54c0b5958a689a4f83b5cb2dcfdcd17f84f5845f04540c9b25e"
+      }
+    },
+    "tsp": {
+      "cleanCandidate": "45df0aaee784ab8542f81ceca970091e01ba1212",
+      "localSourceFolder": "tsp-astra-20261226/entry",
+      "selectedFiles": {
+        "LICENSE": {
+          "gitBlob": "6887144147b55436bb60aa4a3d5b0eaa6b7a78de",
+          "bytes": 1080
+        },
+        "main.py": {
+          "gitBlob": "1399efcc9387c5fd178cc7596fa22232bdc1c3b4",
+          "bytes": 10547
+        },
+        "verify.py": {
+          "gitBlob": "01a4630dac669d5ba05ce92790f6860f6e5a7250",
+          "bytes": 4944
+        }
+      },
+      "selectedBytes": 16571,
+      "beforeReadmeHeadroom": 1032005,
+      "buildHandoffHasMatchingSelectedBlobs": true,
+      "constructorScratchHead": "45df0aaee784ab8542f81ceca970091e01ba1212",
+      "constructorScratchMainEqualsSelected": true,
+      "buildReport": "https://github.com/fenghu-163/makefun-entries/blob/2a2607ce55dcdc8e6c15cc9958ac96d8ccc5181c/REPORT.md",
+      "sessions": {
+        "preRun": {
+          "nativeId": "01a2b2af-b414-72a3-964f-775a2e1aeee4",
+          "nativeFile": "rollout-2026-12-26T22-09-49-01a2b2af-b414-72a3-964f-775a2e1aeee4.jsonl",
+          "bytesAtSnapshot": 1713537,
+          "transferSHA": "4ad7a61c814cb45c2f1ed20a06c22f9cae0d8702"
+        },
+        "plan": {
+          "nativeId": "01a2b3e6-377f-79d1-b648-3499b0547200",
+          "nativeFile": "rollout-2026-12-27T03-48-59-01a2b3e6-377f-79d1-b648-3499b0547200.jsonl",
+          "bytesAtSnapshot": 1215411,
+          "orcaId": "3bd3def5-5f2b-4a79-9ecc-e1e93a819ce9",
+          "mappedByOrca": true,
+          "transferSHA": "a9c4504fa5c342feb2e8e826b9dbd64dc8a0deff",
+          "orcaView": "evidence/plan-orca.json",
+          "limited": true
+        },
+        "build": {
+          "nativeId": "01a2b3f9-3672-7da1-b427-bb175b8467ea",
+          "nativeFile": "rollout-2026-12-27T04-09-43-01a2b3f9-3672-7da1-b427-bb175b8467ea.jsonl",
+          "bytesAtSnapshot": 699728,
+          "orcaId": "caa0a18d-679e-40ba-b2e4-52ec7fffa66a",
+          "mappedByOrca": true,
+          "transferSHA": "2a2607ce55dcdc8e6c15cc9958ac96d8ccc5181c",
+          "orcaView": "evidence/build/orca.json",
+          "limited": true
+        }
+      },
+      "legacyPreRunOnly": {
+        "prerunCheckFile": "check-worker.json",
+        "fileSHA256": "56e78a962a9bd8d452b8f5d5fc0149b0cd80fc08128d93861dacb7857f5ec8a0",
+        "sourceCommit": "45df0aaee784ab8542f81ceca970091e01ba1212",
+        "failed": [
+          "transcripts_run_record"
+        ],
+        "selectedChecks": [
+          {
+            "check": "thinking_reproduces",
+            "status": "pass",
+            "reason": "the transcripts account for 195 of 404 counted lines (48.2%: 195 authored, 0 pasted), at least 30% required; the entrypoint main.py has 193 authored lines"
+          },
+          {
+            "check": "thinking_turns",
+            "status": "pass",
+            "reason": "11 assistant turns with text or thinking, at least 5 required"
+          },
+          {
+            "check": "thinking_revised",
+            "status": "pass",
+            "reason": "the entrypoint main.py takes its final content from 3 messages that write or edit it, at least 2 required"
+          },
+          {
+            "check": "transcripts_run_record",
+            "status": "fail",
+            "reason": "the upload carries no run record (a bundle's manifest.run, or makefun-run.json beside loose transcripts), which an entry received from 17 November 2026 (00:00 UTC) must"
+          }
+        ],
+        "bundleError": "bundle-worker.err",
+        "bundleErrorSHA256": "d9a3959af53c194e2530569537916c7bb2fb2fe644bab926bb85e72a3c07ba8e",
+        "legacyTransportScript": "export.py",
+        "scriptSHA256": "d32cca3c34a05afb41cc1d081819bf9e12441f5dc2eca3057d9533d7dbb18ce0",
+        "archiveWriteLines": [
+          118
+        ],
+        "filteredArchiveSHA256": "39878ced4445710c8879e46ef9a077fae5e733e16a3e55ad68f7a86999f4fd96"
+      }
+    },
+    "knight": {
+      "cleanCandidate": "2cfb95d6cd6a8dddd9660b4050ac78ad23835ddc",
+      "localSourceFolder": "knight-astra-20261226/entry",
+      "selectedFiles": {
+        "LICENSE": {
+          "gitBlob": "8d1ae5b7bd5c40ab80a3387f3b44c23026f28045",
+          "bytes": 1117
+        },
+        "main.py": {
+          "gitBlob": "87a6be336f3a676351687c14c1b0e50f3032aec8",
+          "bytes": 7042
+        }
+      },
+      "selectedBytes": 8159,
+      "beforeReadmeHeadroom": 1040417,
+      "buildHandoffHasMatchingSelectedBlobs": true,
+      "constructorScratchHead": "f8d69d16ff92c95fdc538d7ca9f47ab307651025",
+      "constructorScratchMainEqualsSelected": true,
+      "buildReport": "https://github.com/fenghu-163/makefun-entries/blob/6cbc1273b1236cbc6dd375f96a8a23188b78e2e7/REPORT.md",
+      "sessions": {
+        "preRun": {
+          "nativeId": "01a2b29d-aa79-74b0-81cb-182eafdbade7",
+          "nativeFile": "rollout-2026-12-26T21-50-07-01a2b29d-aa79-74b0-81cb-182eafdbade7.jsonl",
+          "bytesAtSnapshot": 1734787,
+          "transferSHA": "ebf5a0e15a3e9acdb968e9115a47614ef5a7fc06"
+        },
+        "plan": {
+          "nativeId": "01a2b3e6-644b-7401-b2aa-c0df87c1ff5e",
+          "nativeFile": "rollout-2026-12-27T03-49-10-01a2b3e6-644b-7401-b2aa-c0df87c1ff5e.jsonl",
+          "bytesAtSnapshot": 1416334,
+          "orcaId": "4024489b-26ee-4dce-98b7-bfa6f989d5f9",
+          "mappedByOrca": true,
+          "transferSHA": "c4725e0caa26d2622200ca79c99b407e3cb90c86",
+          "orcaView": "evidence/plan-orca.json",
+          "limited": true
+        },
+        "build": {
+          "nativeId": "01a2b3f9-6209-7150-b7a8-14e4b29eace9",
+          "nativeFile": "rollout-2026-12-27T04-09-55-01a2b3f9-6209-7150-b7a8-14e4b29eace9.jsonl",
+          "bytesAtSnapshot": 898183,
+          "orcaId": "3bfa1c28-81e1-4fc5-8184-0490283bde3d",
+          "mappedByOrca": true,
+          "transferSHA": "6cbc1273b1236cbc6dd375f96a8a23188b78e2e7",
+          "orcaView": "evidence/build-orca.json",
+          "limited": true
+        }
+      },
+      "legacyPreRunOnly": {
+        "prerunCheckFile": "check-lf.json",
+        "fileSHA256": "1a88dfbd1d124ca06980c191ac336ea561141b372cac352bbadc7754e8a9e1d9",
+        "sourceCommit": "2cfb95d6cd6a8dddd9660b4050ac78ad23835ddc",
+        "failed": [
+          "thinking_reproduces",
+          "thinking_revised",
+          "transcripts_run_record"
+        ],
+        "selectedChecks": [
+          {
+            "check": "thinking_reproduces",
+            "status": "fail",
+            "reason": "the transcripts account for 0 of 171 counted lines (0.0%: 0 authored, 0 pasted), under the 30% required; the entrypoint main.py has no authored line (171 counted: 0 pasted, 25 read, 146 absent): its 25 read lines first appear in a tool result (a packer's, a generator's or a command's output, or a file read back) before any write of the agent's carries them, and a line's first appearance decides its class, so writing them again afterwards does not make them authored; if main.py is packed, pack it with the kit's node cli/makefun.mjs compress in the agent's session; bundle uploads the source beside the sessions and the check counts its lines in main.py's place"
+          },
+          {
+            "check": "thinking_turns",
+            "status": "pass",
+            "reason": "10 assistant turns with text or thinking, at least 5 required"
+          },
+          {
+            "check": "thinking_revised",
+            "status": "fail",
+            "reason": "no file takes its final content from 2 or more messages that write or edit it: no line of the snapshot first appears in a message that writes its file; next, in the same session, run the entry with the kit's local grader and have the agent improve the code through write or edit tool calls (code in a reply writes no file), then bundle again with node cli/makefun.mjs bundle --repo <your repository> --system-prompt <file> --effort <level> --out transcripts.tar.gz, run from inside the unpacked kit, and submit that bundle, not the same upload again"
+          },
+          {
+            "check": "transcripts_run_record",
+            "status": "fail",
+            "reason": "the upload carries no run record (a bundle's manifest.run, or makefun-run.json beside loose transcripts), which an entry received from 17 November 2026 (00:00 UTC) must"
+          }
+        ],
+        "bundleError": "bundle-lf.err",
+        "bundleErrorSHA256": "a37633c33960c6fd05b924d735018eede80c3a580f0725b2962920faeef4ca80",
+        "legacyTransportScript": "evidence.py",
+        "scriptSHA256": "e0fe2d07db79387edbf6ea60d9e83b070d5ebef158daba92346a0f4d57574a71",
+        "archiveWriteLines": [
+          92
+        ],
+        "filteredArchiveSHA256": "aad7a0bc27b695f36a1ceafc98e4d2afee0e4f2d088e044828f9c7498010da16"
+      }
+    }
+  }
+}
