@@ -14,7 +14,18 @@ def geometry(k):
         d = [abs(r - j // k) + abs(c - j % k) for j in cells]
         neighbors.append([j for j in cells if d[j] == 1])
         steps.append([0] + d[:-1])
-    target = sum((i + 1) << (4 * i) for i in range(k * k - 1))
+    # Keep the entire permutation above a reversible XOR of position tags.
+    piece = []
+    for i in cells:
+        row = [0]
+        for t in range(1, k * k):
+            u = 16 * i + t
+            tag = ((u * u * 2654435769) & 0xffffffff) >> 12
+            row.append((t << (20 + 4 * i)) | tag)
+        piece.append(row)
+    target = 0
+    for i in range(k * k - 1):
+        target ^= piece[i][i + 1]
     # Link directed edges once per width. A continuation carries its own
     # allowed next steps, excluding the strictly wasteful immediate undo.
     edges = {}
@@ -22,27 +33,27 @@ def geometry(k):
         for j in neighbors[z]:
             swaps = []
             for t in cells:
-                mask = t << (4 * z) | t << (4 * j)
+                mask = piece[j][t] ^ piece[z][t]
                 swaps.append((mask, t if steps[z][t] > steps[j][t] else 0))
-            edges[z, j] = (4 * j, swaps, [])
+            edges[z, j] = (20 + 4 * j, swaps, [])
     for (z, j), (_, _, following) in edges.items():
         following.extend(edges[j, d] for d in neighbors[j] if d != z)
     first = [[edges[z, j] for j in neighbors[z]] for z in cells]
-    return steps, target, first
+    return steps, target, first, piece
 
 
 grids = {k: geometry(k) for k in (3, 4)}
 
 
 def solve(k, tiles, cost):
-    steps, goal, first = grids[k]
+    steps, goal, first, piece = grids[k]
     blank = tiles.index(0)
     seen = parity = start = h = 0
     for i, t in enumerate(tiles):
         if t:
             parity ^= (seen >> t).bit_count()
             seen |= 1 << t
-            start |= t << (4 * i)
+            start ^= piece[i][t]
             h += steps[i][t] * cost[t]
     if (parity ^ (blank // k + 1 if k == 4 else 0)) & 1:
         return -1
