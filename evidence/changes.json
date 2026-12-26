@@ -1,0 +1,54 @@
+{
+  "previous_catalog_pages": [
+    {
+      "url": "https://make.fun/api/competitions?status=open&limit=100",
+      "http_date": "Sat, 26 Dec 2026 21:55:36 GMT",
+      "beijing": "2026-12-27T05:55:36+08:00",
+      "age_seconds": null,
+      "bytes": 1962997,
+      "sha256": "31599558ef8bf5a72af83507575e4cea6ca35d9fb3a73fc8d50a772609ebd9c6",
+      "count": 100,
+      "next_cursor": "WyIwMWEyYTM4ZS0yNTFkLTc0ZjMtOTg0Yy00OGVmYmNlMGU0OTkiXQ"
+    },
+    {
+      "url": "https://make.fun/api/competitions?status=open&limit=100&cursor=WyIwMWEyYTM4ZS0yNTFkLTc0ZjMtOTg0Yy00OGVmYmNlMGU0OTkiXQ",
+      "http_date": "Sat, 26 Dec 2026 21:55:37 GMT",
+      "beijing": "2026-12-27T05:55:37+08:00",
+      "age_seconds": null,
+      "bytes": 2048730,
+      "sha256": "4952399a8b1876e5fdee4b37e81b7ca6350da48d71755c43685e04fba205f432",
+      "count": 100,
+      "next_cursor": "WyIwMWEyYjIzNi0yODQ4LTczYzgtYjEwYS00NmMyYzljYmU0ZGQiXQ"
+    },
+    {
+      "url": "https://make.fun/api/competitions?status=open&limit=100&cursor=WyIwMWEyYjIzNi0yODQ4LTczYzgtYjEwYS00NmMyYzljYmU0ZGQiXQ",
+      "http_date": "Sat, 26 Dec 2026 21:55:38 GMT",
+      "beijing": "2026-12-27T05:55:38+08:00",
+      "age_seconds": null,
+      "bytes": 71011,
+      "sha256": "64924edb2cac3343b07434450a08f0f4c686c40dad704f1462c62e0a0d571b33",
+      "count": 3,
+      "next_cursor": null
+    }
+  ],
+  "previous_count": 17,
+  "current_count": 17,
+  "added": [],
+  "removed": [],
+  "changes": {
+    "u-cell-four-nonogram-blitz-fastest-exact-python-3-13-d71b59f7": {
+      "submissionCount": [
+        0,
+        1
+      ],
+      "entryFeePayers": [
+        0,
+        1
+      ],
+      "first": [
+        "0.79",
+        "0.89"
+      ]
+    }
+  }
+}
