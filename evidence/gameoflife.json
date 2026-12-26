@@ -1,0 +1,252 @@
+{
+  "asOf": "2026-12-27T05:03:32+08:00",
+  "fixplan": "1f89780b76f1581067cb539226b5b284541906c0",
+  "sourceURL": "https://make.fun/api/competitions/u-zbgdsb-game-of-life-sprint-fastest-sparse-and-dense-0965d356",
+  "snapshotHTTPDate": "Sat, 26 Dec 2026 20:33:21 GMT",
+  "slug": "u-zbgdsb-game-of-life-sprint-fastest-sparse-and-dense-0965d356",
+  "opensAt": "2026-12-21T22:16:31.000Z",
+  "entriesClose": "2026-12-28T05:00:00.000Z",
+  "entriesCloseShanghai": "2026-12-28T13:00:00+08:00",
+  "thresholds": {
+    "repo_created_after_open": {
+      "opens_at": "2026-12-21T22:16:31.000Z"
+    },
+    "entry_size": {
+      "max_entry_bytes": 1048576
+    },
+    "thinking_in_window": {
+      "clock_skew_sec": 60
+    },
+    "thinking_reproduces": {
+      "min_reproduced": 0.3,
+      "entrypoints": [
+        "main.py"
+      ]
+    },
+    "thinking_turns": {
+      "min_assistant_turns": 5
+    },
+    "thinking_revised": {
+      "min_file_writes": 2
+    },
+    "transcripts_run_record": {
+      "required_from": "2026-11-17T00:00:00Z"
+    },
+    "run_deterministic": {
+      "executions": 2
+    }
+  },
+  "handedOverPlaces": "none",
+  "requirements": {
+    "file": "five-readiness-20261227/gameoflife-requirements.json",
+    "sha256": "750c1607b079eaa648a39290be60e10d82a5edb3b31c650ef188c8fd11d3f9ab",
+    "homepage": "https://make.fun/bounty/u-zbgdsb-game-of-life-sprint-fastest-sparse-and-dense-0965d356"
+  },
+  "kit": {
+    "folder": "gameoflife-astra-20261226/kit",
+    "filesVerified": 15,
+    "bundleSHA256": "c60d5427caa8b813cf55fa0de973504d3a85a76810f65f6a40ed2047dffff4ed",
+    "fileChecks": {
+      "competition.yaml": "475a454ccf17a34ab302596d04214d0d9b11d82b34529d1bcc35ce887f1fea9c",
+      "RULES.txt": "9fd147134e26cb0758f1f40aa620c97885ffe502de2be35b219ddf11bf8ea638",
+      "cli/makefun.mjs": "b0e9847d25bc3468688dab722a896b111394a1b41986608e53505efe27d48d01"
+    },
+    "rulesLines": {
+      "sessions": 151,
+      "record": 157,
+      "check": 129,
+      "provenance": 230,
+      "edits": 233,
+      "validation": 235
+    }
+  },
+  "candidates": {
+    "fixplan": {
+      "folder": "gameoflife-astra-20261226/entry",
+      "commit": "418984a9338689f64f93752d1ae0a12ef27a5adf",
+      "files": {
+        "LICENSE": {
+          "gitBlob": "e95760bd46f33a2b55654adc010985414955f8cd",
+          "bytes": 1081,
+          "sha256": "0c78ee678fba94ba0324b652f5144f590842ffdf3dfab81e94b8b0251574db2f"
+        },
+        "main.py": {
+          "gitBlob": "59fb5bd79ef7aaadf4316000368cc0e39449d418",
+          "bytes": 7584,
+          "sha256": "939c10252d96aecb125dc56c881faeca41b7530c3f505e50fc3197f4d7a754df"
+        },
+        "verify.py": {
+          "gitBlob": "ab41bc2340bbef67d3c33d8f721f9a066865f6de",
+          "bytes": 8676,
+          "sha256": "0ebe9bd4751efa8b75a37dde448b97858c1e25404b94130e379a6fcb3c0a955b"
+        }
+      },
+      "treeBytes": 17341,
+      "remainingBytes": 1031235,
+      "root": "641a96cb9d674660359468024450de8c03df3677",
+      "rootFiles": [
+        "LICENSE",
+        "main.py"
+      ]
+    }
+  },
+  "buildCommit": "f8791861e29df0f5053603669faf0da698cd3051",
+  "anonymousFilesMatchingMain": {
+    "evidence/blind/B.py": "fixplan"
+  },
+  "reviewDoc": "BLIND.md",
+  "legacyPreRunOnly": {
+    "prerunCheckFile": "check-final.json",
+    "fileSHA256": "c12350478add177b18dd40268b479dc6f822193190ec5e6a366720b4fd7a169c",
+    "sourceCommit": "418984a9338689f64f93752d1ae0a12ef27a5adf",
+    "failed": [
+      "transcripts_run_record"
+    ],
+    "selectedChecks": [
+      {
+        "check": "thinking_reproduces",
+        "status": "pass",
+        "reason": "the transcripts account for 126 of 392 counted lines (32.1%: 126 authored, 0 pasted), at least 30% required; the entrypoint main.py has 45 authored lines"
+      },
+      {
+        "check": "thinking_turns",
+        "status": "pass",
+        "reason": "22 assistant turns with text or thinking, at least 5 required"
+      },
+      {
+        "check": "thinking_revised",
+        "status": "pass",
+        "reason": "the entrypoint main.py takes its final content from 2 messages that write or edit it, at least 2 required"
+      },
+      {
+        "check": "transcripts_run_record",
+        "status": "fail",
+        "reason": "the upload carries no run record (a bundle's manifest.run, or makefun-run.json beside loose transcripts), which an entry received from 17 November 2026 (00:00 UTC) must"
+      }
+    ],
+    "bundleError": "bundle-final.err",
+    "bundleErrorSHA256": "85715bbf7a02206380771ad348615809b98a17629102e8cc532f4cfcbc331c56",
+    "legacyTransportScript": "privacy.py",
+    "scriptSHA256": "4d8d94ff84b76c09128eb1529ad8711c1becb8f9a999ac71dda2425b16a25474",
+    "archiveWriteLines": [
+      140
+    ],
+    "filteredArchiveSHA256": "9862f4749fccc346d09e85ae88a82feb1dbdc92f32075f31647f51d79692ecda"
+  },
+  "nativeLocatorsOnly": {
+    "preRun": {
+      "nativeId": "01a2b2c2-f35d-7b32-9499-87527500f3c1",
+      "transferSHA": "f8cfadd409bfdd1a7b98f0c5b852d66403dd1640",
+      "nativeFile": "rollout-2026-12-26T22-30-50-01a2b2c2-f35d-7b32-9499-87527500f3c1.jsonl",
+      "bytes": 2168149,
+      "sha256": "788f5219df70b3922179e264af1e22a5e092d6901ec98bf99ae717c6b1e20624",
+      "firstRowUTC": "2026-12-26T14:30:55.138Z",
+      "lastRowUTC": "2026-12-26T15:58:24.871Z",
+      "sessionMetaRows": 1,
+      "turnContextRows": 1,
+      "nonemptyBaseInstructionsText": true,
+      "userAgentsMdMarker": true,
+      "codexParentThreadIdPresent": false,
+      "workerBriefDispatchIds": [
+        "ctx_b5c57c27c2f5"
+      ],
+      "userOrcaWorkerMarker": true,
+      "tokenCountRowsWithInfo": 153,
+      "orcaRun": "run_5706b591f0cc",
+      "dispatchState": "completed",
+      "creatorDispatchId": null
+    },
+    "plan": {
+      "nativeId": "01a2b3e5-cc9f-7582-8b14-7d706c8a2a20",
+      "transferSHA": "c6f1af5529115fcbfb4a7b7ea0f7c6cadae9d80e",
+      "orcaId": "2ae858e0-73f0-466f-a9ed-975c75e79dc7",
+      "nativeFile": "rollout-2026-12-27T03-48-31-01a2b3e5-cc9f-7582-8b14-7d706c8a2a20.jsonl",
+      "bytes": 1346615,
+      "sha256": "cd283fd4a9cf93ac749e741500620e8778752fcaa91c6ed73c6741b3f2a6df7d",
+      "firstRowUTC": "2026-12-26T19:48:35.297Z",
+      "lastRowUTC": "2026-12-26T20:02:40.585Z",
+      "sessionMetaRows": 1,
+      "turnContextRows": 1,
+      "nonemptyBaseInstructionsText": true,
+      "userAgentsMdMarker": true,
+      "codexParentThreadIdPresent": false,
+      "workerBriefDispatchIds": [
+        "ctx_ab9d0de02f6d"
+      ],
+      "userOrcaWorkerMarker": true,
+      "tokenCountRowsWithInfo": 42,
+      "orcaRun": "run_5706b591f0cc",
+      "dispatchState": "completed",
+      "creatorDispatchId": null
+    },
+    "build": {
+      "nativeId": "01a2b3f8-dd2e-7483-8a8f-d85cb793dec6",
+      "transferSHA": "f8791861e29df0f5053603669faf0da698cd3051",
+      "orcaId": "a65ff8d3-6433-460b-b5f2-4b96480ee6e5",
+      "nativeFile": "rollout-2026-12-27T04-09-21-01a2b3f8-dd2e-7483-8a8f-d85cb793dec6.jsonl",
+      "bytes": 907088,
+      "sha256": "c9ea0a89ddc035bdeb84cc4599bc1888be494095cca4d8f82990455f9d07c4cb",
+      "firstRowUTC": "2026-12-26T20:09:24.406Z",
+      "lastRowUTC": "2026-12-26T20:18:11.105Z",
+      "sessionMetaRows": 1,
+      "turnContextRows": 1,
+      "nonemptyBaseInstructionsText": true,
+      "userAgentsMdMarker": true,
+      "codexParentThreadIdPresent": false,
+      "workerBriefDispatchIds": [
+        "ctx_55d6eca17a47"
+      ],
+      "userOrcaWorkerMarker": true,
+      "tokenCountRowsWithInfo": 60,
+      "orcaRun": "run_5706b591f0cc",
+      "dispatchState": "completed",
+      "creatorDispatchId": null
+    },
+    "plan2": {
+      "nativeId": "01a2b41d-132e-7610-ae27-3b85d4529ec0",
+      "transferSHA": "c188ef58bf36c96d5981d2bb97b0f252f852c9e5",
+      "orcaId": "88234d7a-80ed-484c-bb55-68fec82c865d",
+      "nativeFile": "rollout-2026-12-27T04-48-54-01a2b41d-132e-7610-ae27-3b85d4529ec0.jsonl",
+      "bytes": 1288428,
+      "sha256": "87c91a24870bd2611a884c10bfa3ff74bc7f3413a8fcd1113e82b87f79ecdf8f",
+      "firstRowUTC": "2026-12-26T20:48:57.530Z",
+      "lastRowUTC": "2026-12-26T21:00:32.331Z",
+      "sessionMetaRows": 1,
+      "turnContextRows": 1,
+      "nonemptyBaseInstructionsText": true,
+      "userAgentsMdMarker": true,
+      "codexParentThreadIdPresent": false,
+      "workerBriefDispatchIds": [
+        "ctx_9cdaab258ced"
+      ],
+      "userOrcaWorkerMarker": true,
+      "tokenCountRowsWithInfo": 40,
+      "orcaRun": "run_5706b591f0cc",
+      "dispatchState": "completed",
+      "creatorDispatchId": null
+    },
+    "blind": {
+      "nativeId": "01a2b40b-05b9-7930-be1e-dfab431969c8",
+      "transferSHA": "350846ab66a831bbb97955237bd89ae42430d415",
+      "orcaId": "c9df3ce2-5a36-4aad-be62-ceb91cf85574",
+      "nativeFile": "rollout-2026-12-27T04-29-11-01a2b40b-05b9-7930-be1e-dfab431969c8.jsonl",
+      "bytes": 1435403,
+      "sha256": "87b74c1ac2d9542fe320859d5c6dc28e437eb6d7db64a63d21e38c4526d90f32",
+      "firstRowUTC": "2026-12-26T20:29:14.429Z",
+      "lastRowUTC": "2026-12-26T20:43:46.743Z",
+      "sessionMetaRows": 1,
+      "turnContextRows": 1,
+      "nonemptyBaseInstructionsText": true,
+      "userAgentsMdMarker": true,
+      "codexParentThreadIdPresent": false,
+      "workerBriefDispatchIds": [
+        "ctx_38204205a74a"
+      ],
+      "userOrcaWorkerMarker": true,
+      "tokenCountRowsWithInfo": 63,
+      "orcaRun": "run_5706b591f0cc",
+      "dispatchState": "completed",
+      "creatorDispatchId": null
+    }
+  }
+}

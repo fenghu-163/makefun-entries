@@ -1,0 +1,270 @@
+{
+  "asOf": "2026-12-27T05:03:32+08:00",
+  "fixplan": "1f89780b76f1581067cb539226b5b284541906c0",
+  "sourceURL": "https://make.fun/api/competitions/u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b",
+  "snapshotHTTPDate": "Sat, 26 Dec 2026 20:33:19 GMT",
+  "slug": "u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b",
+  "opensAt": "2026-12-21T21:50:12.000Z",
+  "entriesClose": "2026-12-28T05:00:00.000Z",
+  "entriesCloseShanghai": "2026-12-28T13:00:00+08:00",
+  "thresholds": {
+    "repo_created_after_open": {
+      "opens_at": "2026-12-21T21:50:12.000Z"
+    },
+    "entry_size": {
+      "max_entry_bytes": 1048576
+    },
+    "thinking_in_window": {
+      "clock_skew_sec": 60
+    },
+    "thinking_reproduces": {
+      "min_reproduced": 0.3,
+      "entrypoints": [
+        "main.py"
+      ]
+    },
+    "thinking_turns": {
+      "min_assistant_turns": 5
+    },
+    "thinking_revised": {
+      "min_file_writes": 2
+    },
+    "transcripts_run_record": {
+      "required_from": "2026-11-17T00:00:00Z"
+    },
+    "run_deterministic": {
+      "executions": 2
+    }
+  },
+  "handedOverPlaces": "none",
+  "requirements": {
+    "file": "five-readiness-20261227/weightedtile-requirements.json",
+    "sha256": "ce75ecd20f3096c536bf16bfd90b40aac36125f6db427aa528b73e14feb3b1cd",
+    "homepage": "https://make.fun/bounty/u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b"
+  },
+  "kit": {
+    "folder": "weightedtile-astra-20261226/kit",
+    "filesVerified": 15,
+    "bundleSHA256": "d9f1d37bc19f382f655b42f2967d3a4a30280aa8bb7c5f6828eb121d1123ad8d",
+    "fileChecks": {
+      "competition.yaml": "3e7aa0943a58775fb5f88d56f11255a74a26cd87b6a6ea024c9515842b29aef9",
+      "RULES.txt": "ee795bc9d514156ca8deebf973da78c26f080bcf043e014f3fd04439a6f61a9f",
+      "cli/makefun.mjs": "b0e9847d25bc3468688dab722a896b111394a1b41986608e53505efe27d48d01"
+    },
+    "rulesLines": {
+      "sessions": 145,
+      "record": 151,
+      "check": 123,
+      "provenance": 224,
+      "edits": 227,
+      "validation": 229
+    }
+  },
+  "candidates": {
+    "fixplan": {
+      "folder": "weightedtile-build-20261227/entry",
+      "commit": "1ef7615ae10a02eae17c5dafa1261fd01428e729",
+      "files": {
+        "LICENSE": {
+          "gitBlob": "e80f5593912959b7b8c28a42f2fab0cc0227b3e0",
+          "bytes": 1083,
+          "sha256": "dbc8339b17795a3a954acdd02e06049c6cd5497b3f9f8d95bd6d9fde8cdbcc76"
+        },
+        "main.py": {
+          "gitBlob": "ca94d5e9dfb47aa0100936d4b90f12ff725023b4",
+          "bytes": 4056,
+          "sha256": "987233beb03a3d57a09c825601f496fcf7d1025a7f9626bcc9171ec24de379f6"
+        }
+      },
+      "treeBytes": 5139,
+      "remainingBytes": 1043437,
+      "root": "8ea3a25104f852e7be4033a655738af2e8026c42",
+      "rootFiles": [
+        "LICENSE",
+        "main.py"
+      ]
+    }
+  },
+  "buildCommit": "42b8214875cdc216fa8b87c55a76cf211d94de9f",
+  "anonymousFilesMatchingMain": {
+    "evidence/blind/B.py": "fixplan"
+  },
+  "reviewDoc": "REVIEW.md",
+  "legacyPreRunOnly": {
+    "prerunCheckFile": "archive-check.json",
+    "fileSHA256": "fe3807b430663d0bb0bef25f53344a3da43142f6039a13e7d12f38ca777f016a",
+    "sourceCommit": "47cad9d05266459307f7129f375402f398dbde55",
+    "failed": [
+      "transcripts_run_record"
+    ],
+    "selectedChecks": [
+      {
+        "check": "thinking_reproduces",
+        "status": "pass",
+        "reason": "the transcripts account for 90 of 98 counted lines (91.8%: 90 authored, 0 pasted), at least 30% required; the entrypoint main.py has 90 authored lines"
+      },
+      {
+        "check": "thinking_turns",
+        "status": "pass",
+        "reason": "12 assistant turns with text or thinking, at least 5 required"
+      },
+      {
+        "check": "thinking_revised",
+        "status": "pass",
+        "reason": "the entrypoint main.py takes its final content from 3 messages that write or edit it, at least 2 required"
+      },
+      {
+        "check": "transcripts_run_record",
+        "status": "fail",
+        "reason": "the upload carries no run record (a bundle's manifest.run, or makefun-run.json beside loose transcripts), which an entry received from 17 November 2026 (00:00 UTC) must"
+      }
+    ],
+    "bundleError": "bundle-try.err",
+    "bundleErrorSHA256": "a37633c33960c6fd05b924d735018eede80c3a580f0725b2962920faeef4ca80",
+    "legacyTransportScript": "transport.py",
+    "scriptSHA256": "e9d0f325352f28b5e165f704d21c8768d8a3a83ef50e4231c137a2f1d6d33cc7",
+    "archiveWriteLines": [
+      132
+    ],
+    "filteredArchiveSHA256": "08ac716bd853226dc881dbda834c24bf016b599b4780b71399ddd49e3f932c09"
+  },
+  "nativeLocatorsOnly": {
+    "preRun": {
+      "nativeId": "01a2b2c2-be13-7ca1-8955-9b3161d797b3",
+      "transferSHA": "6c452e88be34a5d3204f1f087d4c5b6451000aca",
+      "nativeFile": "rollout-2026-12-26T22-30-37-01a2b2c2-be13-7ca1-8955-9b3161d797b3.jsonl",
+      "bytes": 1483768,
+      "sha256": "ca9b5909e20aef5e9104b42cef3deaa821debe72a0cf3344dc18319a0382d517",
+      "firstRowUTC": "2026-12-26T14:30:41.400Z",
+      "lastRowUTC": "2026-12-26T15:00:36.045Z",
+      "sessionMetaRows": 1,
+      "turnContextRows": 1,
+      "nonemptyBaseInstructionsText": true,
+      "userAgentsMdMarker": true,
+      "codexParentThreadIdPresent": false,
+      "workerBriefDispatchIds": [
+        "ctx_0e6f7b1cca52"
+      ],
+      "userOrcaWorkerMarker": true,
+      "tokenCountRowsWithInfo": 85,
+      "orcaRun": "run_5706b591f0cc",
+      "dispatchState": "completed",
+      "creatorDispatchId": null
+    },
+    "plan": {
+      "nativeId": "01a2b31f-9093-7b22-942d-2171e4680a9f",
+      "transferSHA": "9a2659603c66035edca8e78f2afeef42842b4bfa",
+      "orcaId": "ee713430-01bb-48a0-8ecf-0fd7130e1499",
+      "nativeFile": "rollout-2026-12-27T00-12-00-01a2b31f-9093-7b22-942d-2171e4680a9f.jsonl",
+      "bytes": 2082471,
+      "sha256": "ede5ac45bf92dd6fa4b0bb33d6b3b65e64e6039d7f8295da25ddb7f106a6020f",
+      "firstRowUTC": "2026-12-26T16:12:04.644Z",
+      "lastRowUTC": "2026-12-26T17:38:37.301Z",
+      "sessionMetaRows": 1,
+      "turnContextRows": 1,
+      "nonemptyBaseInstructionsText": true,
+      "userAgentsMdMarker": true,
+      "codexParentThreadIdPresent": false,
+      "workerBriefDispatchIds": [
+        "ctx_393a791c824b"
+      ],
+      "userOrcaWorkerMarker": true,
+      "tokenCountRowsWithInfo": 106,
+      "orcaRun": "run_5706b591f0cc",
+      "dispatchState": "completed",
+      "creatorDispatchId": null
+    },
+    "build": {
+      "nativeId": "01a2b378-19bf-7d00-aaf9-b4326e1d756c",
+      "transferSHA": "42b8214875cdc216fa8b87c55a76cf211d94de9f",
+      "orcaId": "19ead30a-da5b-4be9-b4df-ae825ef245d7",
+      "nativeFile": "rollout-2026-12-27T01-48-42-01a2b378-19bf-7d00-aaf9-b4326e1d756c.jsonl",
+      "bytes": 909189,
+      "sha256": "f25bb5086087a809fe60c34a8fcedadd1a8b747a5a3319acab0297aef9e9ab91",
+      "firstRowUTC": "2026-12-26T17:48:46.482Z",
+      "lastRowUTC": "2026-12-26T19:48:56.735Z",
+      "sessionMetaRows": 1,
+      "turnContextRows": 2,
+      "nonemptyBaseInstructionsText": true,
+      "userAgentsMdMarker": true,
+      "codexParentThreadIdPresent": false,
+      "workerBriefDispatchIds": [
+        "ctx_ed00fd8900b4"
+      ],
+      "userOrcaWorkerMarker": true,
+      "tokenCountRowsWithInfo": 91,
+      "orcaRun": "run_5706b591f0cc",
+      "dispatchState": "completed",
+      "creatorDispatchId": null
+    },
+    "blind": {
+      "nativeId": "01a2b3e6-fd34-7752-8f1f-c5490876b896",
+      "transferSHA": "cc5492ac51fe69b6ef7da91e6ba5af22919f2985",
+      "orcaId": "7bd62016-c96a-4c5b-b811-0fa0e551be01",
+      "nativeFile": "rollout-2026-12-27T03-49-49-01a2b3e6-fd34-7752-8f1f-c5490876b896.jsonl",
+      "bytes": 1304305,
+      "sha256": "8ad8cf9bca5b00832ef7f2d974b8744fc9a5ef9e10d73553e7d7a9789b1be240",
+      "firstRowUTC": "2026-12-26T19:49:52.941Z",
+      "lastRowUTC": "2026-12-26T20:03:02.141Z",
+      "sessionMetaRows": 1,
+      "turnContextRows": 1,
+      "nonemptyBaseInstructionsText": true,
+      "userAgentsMdMarker": true,
+      "codexParentThreadIdPresent": false,
+      "workerBriefDispatchIds": [
+        "ctx_3a34aa381a48"
+      ],
+      "userOrcaWorkerMarker": true,
+      "tokenCountRowsWithInfo": 57,
+      "orcaRun": "run_5706b591f0cc",
+      "dispatchState": "completed",
+      "creatorDispatchId": null
+    },
+    "plan2": {
+      "nativeId": "01a2b3fb-46be-76d2-aa6f-6150f3744423",
+      "transferSHA": "f55e6288e95519e010949558a741f826c1ddaa56",
+      "orcaId": "fffecf24-c6b6-439e-a27a-0d7369a6f66c",
+      "nativeFile": "rollout-2026-12-27T04-11-59-01a2b3fb-46be-76d2-aa6f-6150f3744423.jsonl",
+      "bytes": 1730211,
+      "sha256": "359e620dce82f20bcbd86f4830d8df9dcd94a4ab3384936d5fbb54a008cbca1a",
+      "firstRowUTC": "2026-12-26T20:12:02.470Z",
+      "lastRowUTC": "2026-12-26T20:31:31.233Z",
+      "sessionMetaRows": 1,
+      "turnContextRows": 1,
+      "nonemptyBaseInstructionsText": true,
+      "userAgentsMdMarker": true,
+      "codexParentThreadIdPresent": false,
+      "workerBriefDispatchIds": [
+        "ctx_a0340d2732f9"
+      ],
+      "userOrcaWorkerMarker": true,
+      "tokenCountRowsWithInfo": 74,
+      "orcaRun": "run_5706b591f0cc",
+      "dispatchState": "completed",
+      "creatorDispatchId": null
+    },
+    "build2": {
+      "nativeId": "01a2b41c-e95e-7232-b8e0-994d20a8e128",
+      "transferSHA": "885cc3005deac8377cbc0ade4d32cf097a5e1bcf",
+      "orcaId": "988207d5-4752-47ac-8259-e779c3b8f8ae",
+      "nativeFile": "rollout-2026-12-27T04-48-43-01a2b41c-e95e-7232-b8e0-994d20a8e128.jsonl",
+      "bytes": 606317,
+      "sha256": "21225eb2e96be5c82e67f7740d050154cdf3dafa1e4d053d902a08b809bd90b2",
+      "firstRowUTC": "2026-12-26T20:48:46.743Z",
+      "lastRowUTC": "2026-12-26T20:54:21.423Z",
+      "sessionMetaRows": 1,
+      "turnContextRows": 1,
+      "nonemptyBaseInstructionsText": true,
+      "userAgentsMdMarker": true,
+      "codexParentThreadIdPresent": false,
+      "workerBriefDispatchIds": [
+        "ctx_847a2980604a"
+      ],
+      "userOrcaWorkerMarker": true,
+      "tokenCountRowsWithInfo": 40,
+      "orcaRun": "run_5706b591f0cc",
+      "dispatchState": "completed",
+      "creatorDispatchId": null
+    }
+  }
+}

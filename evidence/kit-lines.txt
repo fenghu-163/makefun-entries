@@ -1,0 +1,146 @@
+cli/makefun.mjs   SHA-256 b0e9847d25bc3468688dab722a896b111394a1b41986608e53505efe27d48d01
+Exact source lines from the five local kits. Each bracket gives the inclusive range.
+
+[28520-28520]
+    RUN_PROMPT_MAX_CHARS = 1e5;
+
+[28527-28527]
+    RUN_PROMPT_ORIGINS = ["typed", "scheduled", "handed-off", "other"];
+
+[28735-28735]
+    MAX_CONTEXT_DEPTH = 4;
+
+[41516-41516]
+    KIT_LEVEL = 231;
+
+[143314-143320]
+function needsParentChain(run3, tops, wrapped = true, split3 = true, roots = tops, helpers = true, scheduler = true) {
+  if (run3.prompt.origin === "handed-off") return true;
+  if (helpers && helperOnlyUpload(roots)) return true;
+  const prompt = chainPromptOf(run3, scheduler, false);
+  if (tops.some(({ session: session3 }) => holdsPrompt(session3, prompt, wrapped, split3))) return false;
+  return tops.some(({ session: session3 }) => beganElsewhere(session3));
+}
+
+[143464-143475]
+function parentChainProblem(run3, tops, contextSessions, checkLinks = true, roots = tops, wrapped = true, split3 = true, helpers = true, scheduler = true, secrets = true) {
+  if (!needsParentChain(run3, tops, wrapped, split3, roots, helpers, scheduler) || parentChainOf(run3, chainTopsOf(tops, roots, helpers), contextSessions, checkLinks, roots, wrapped, split3, scheduler, secrets) !== null) return null;
+  const elsewhere = roots.filter(({ session: session3 }) => startedByAnotherSession(session3));
+  const helperOnly = run3.prompt.origin !== "handed-off" && helpers && helperOnlyUpload(roots);
+  const why3 = run3.prompt.origin === "handed-off" ? "its prompt is marked handed-off" : helperOnly ? helperOnlyWords(roots) : `no top-level session opens with its prompt, and ${firstFew2(
+    elsewhere.map(({ path: path97 }) => path97),
+    3
+  )} ${elsewhere.length === 1 ? "opens" : "open"} as a hand-off, a brief or a continuation of an earlier conversation`;
+  const carriedScheduler = contextSessions.some((c) => PARENT_CHAT_ROLES.includes(c.role) && startedByScheduler(c.session));
+  const scheduledChat = helpers && helperOnlyUpload(roots) && (run3.prompt.origin === "scheduled" || carriedScheduler) || run3.prompt.origin === "handed-off" && carriedScheduler;
+  const elsewhereWords = scheduledChat ? ` (${carriedScheduler ? HELPER_ONLY_SCHEDULED_PARENT_WORDS : HELPER_ONLY_SCHEDULED_PARENT_IF_WORDS})` : run3.prompt.origin === "handed-off" ? ` (${HANDED_OFF_FROM_OUTSIDE_WORDS})` : helperOnly ? ` (${HELPER_ONLY_PARENT_WORDS})` : "";
+  const need = `${why3}, so the upload must carry its parent chats, every session of the chain that started the run up to the one where the person typed the prompt, its opening or a later message of theirs in a chat they opened${elsewhereWords}`;
+
+[143832-143832]
+    HANDED_OFF_FROM_OUTSIDE_WORDS = "a prompt the person typed into no session the upload can carry, written in another app or handed over as a file, was handed off by no session: pass it with --prompt-file, --prompt-origin other and a --prompt-via line saying where it came from";
+
+[182187-182196]
+        const spawn15 = asRecord(asRecord(asRecord(payload.source)?.subagent)?.thread_spawn);
+        const parentId = str2(spawn15?.parent_thread_id) ?? str2(payload.parent_thread_id);
+        if (parentId !== id4) parentThread = parentId;
+        const metaAt = at2 ?? isoOrNull(payload.timestamp);
+        const base2 = typeof payload.base_instructions === "string" ? payload.base_instructions : str2(asRecord(payload.base_instructions)?.text);
+        if (base2?.trim()) {
+          close();
+          systemPrompt(lineNo, metaAt, `codex-base-instructions-${lineNo}`, base2, true);
+          baseText = base2;
+        }
+
+[368390-368415]
+  if (f.promptOrigin !== void 0) {
+    if (!RUN_PROMPT_ORIGINS.includes(f.promptOrigin)) throw new BundleCliError(`--prompt-origin takes ${RUN_PROMPT_ORIGINS.join(", ")}; ${JSON.stringify(f.promptOrigin)} is none of them`);
+    origin = f.promptOrigin;
+  }
+  let via2 = null;
+  if (f.promptVia !== void 0) {
+    const v = f.promptVia.trim();
+    if (v === "" || !oneLine7(v) || v.length > 300) throw new BundleCliError("--prompt-via takes one line of at most 300 characters saying what started the run (the schedule, the session that handed off, the automation)");
+    if (origin === null || origin === "typed") throw new BundleCliError("--prompt-via says what started a run the person did not type into: it goes with --prompt-origin scheduled, handed-off or other");
+    via2 = v;
+  }
+  if (origin !== null && origin !== "typed" && via2 === null) throw new BundleCliError(`--prompt-origin ${origin} names what started the run with --prompt-via "<what started it>"`);
+  let prompt = null;
+  if (f.promptFile !== void 0) {
+    let text10;
+    try {
+      text10 = readFileSync86(f.promptFile, "utf8");
+    } catch (err) {
+      throw new BundleCliError(`--prompt-file ${f.promptFile}: not readable (${err.message})`);
+    }
+    text10 = text10.replace(/^\uFEFF/, "").replace(/\r?\n$/, "");
+    if (text10.trim() === "") throw new BundleCliError(`--prompt-file ${f.promptFile}: the file is empty; it holds the opening prompt of the person you work for, word for word`);
+    if (text10.length > RUN_PROMPT_MAX_CHARS) throw new BundleCliError(`--prompt-file ${f.promptFile}: ${text10.length} characters, over the ${RUN_PROMPT_MAX_CHARS} a run record holds`);
+    prompt = { file: f.promptFile, text: text10 };
+  } else if (origin !== null && origin !== "typed") {
+    throw new BundleCliError(`--prompt-origin ${origin} takes the person's words with --prompt-file <file>: bundle fills the prompt only from a message they typed`);
+
+[368857-368875]
+  if (f?.prompt) {
+    const text10 = i.scrub(f.prompt.text);
+    const origin = f.origin ?? (typedPromptMatches(tops, text10).some((m) => !m.handoff) || flaggedGaps(f).some((g) => g.kind === "partial-export") && i.sessions.length > 0 && typedPromptMatches(tops, text10).length === 0 ? "typed" : null);
+    if (origin === null) {
+      const how2 = tops.length === 0 && i.sessions.length > 0 ? `the bundle holds none (every session is a subagent's), and ${SUBAGENT_BUILD_ROUTE_WORDS}` : "say how it reached you with --prompt-origin";
+      missing2.push({ part: "prompt", why: `--prompt-file ${f.prompt.file} is the first message of no root session, so it was not typed there: ${how2}${wrappedPromptWords(text10, tops)}`, fix: ASK.prompt });
+    } else {
+      prompt = { text: text10, origin, via: origin === "typed" ? null : i.scrub(f.via) };
+      promptFrom = f.prompt.file;
+    }
+  } else {
+    const earliest = earliestOpening(i.sessions);
+    const text10 = earliest === null ? null : earliest.text;
+    const chain = i.contextSessions?.length ? parentChainLinks(i.sessions, i.contextSessions, null) : null;
+    const top = chain === null ? null : chain.links[chain.links.length - 1];
+    if (chain !== null && top !== null && chain.prompt.length <= RUN_PROMPT_MAX_CHARS && !isHandoffPrompt(chain.prompt) && !isUnfilledTemplate(chain.prompt)) {
+      prompt = { text: chain.prompt, origin: "handed-off", via: handedOffVia(top.path) };
+      promptFrom = top.path;
+    } else if (earliest === null) {
+
+[369075-369075]
+  return { record: record7, prompt, prompt_from: promptFrom, system_prompt: systemPrompt, instructions, instruction_files: instructionFiles.length, mcp_servers: servers, mcp_used: used, missing: missing2, enforced: i.enforced, gaps: record7?.gaps ?? flaggedGaps(f) };
+
+[369548-369549]
+      ...run3.record === null ? {} : { run: run3.record },
+      ...contextSessions.length ? { context_sessions: contextSessions.map((c) => ({ ...c.entry, ...c.attachments.length ? { attachments: c.attachments.map((a) => a.entry) } : {} })) } : {},
+
+[369578-369591]
+    const report = {
+      out: null,
+      manifest: reportManifest(manifest2, contextSessionCarry(contextSessions.map((c) => c.staged))),
+      sessions,
+      context,
+      coverage,
+      redactions,
+      unmatched,
+      vanished_cwds: collected3.vanishedCwds,
+      bundle_sha256: null,
+      bundle_bytes: null,
+      warnings,
+      run: run3,
+      ...superbot === null ? {} : { superbot },
+
+[369606-369607]
+    if (opts.dryRun) return report;
+    if (run3.enforced && run3.missing.length) throw new RunRecordError(run3.missing, report);
+
+[370080-370080]
+    WORKER_BRIEF_ROUTE_WORDS = `the prompt is what the person wrote to the agent that sent the brief, so put that message, whole and word for word, in a file and pass --prompt-file <file> --prompt-origin handed-off --prompt-via "<what started this session>", with that agent's own chat as --parent-session <its session file> where bundle did not find it (any message the person typed in that chat counts, not only its first); if the person typed this very message themselves, put it in a file and pass --prompt-file <file> --prompt-origin typed`;
+
+[412368-412376]
+      // Always given, its flags or none: a run record with a part missing stops the bundle (./bundle.ts BundleOptions.run).
+      run: runRecordFlagsOf(v),
+      out: dryRun ? str13(v.out) : required3(v.out, "--out"),
+      dryRun,
+      env: io.env,
+      // Progress on stderr alone (stdout stays the report, or the JSON alone); --compress-source paths from the working directory.
+      progress: (line5) => io.err(line5),
+      ...io.cwd === void 0 ? {} : { cwd: io.cwd }
+    })
+
+[412380-412381]
+  io.out(v.json ? JSON.stringify(report, null, 2) : formatBundleReport(report, redacting));
+  return 0;

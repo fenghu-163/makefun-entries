@@ -1,0 +1,226 @@
+{
+  "asOf": "2026-12-27T05:03:32+08:00",
+  "fixplan": "1f89780b76f1581067cb539226b5b284541906c0",
+  "sourceURL": "https://make.fun/api/competitions/u-kiencx-knight-moves-blitz-fastest-exact-python-c72472e8",
+  "snapshotHTTPDate": "Sat, 26 Dec 2026 20:33:27 GMT",
+  "slug": "u-kiencx-knight-moves-blitz-fastest-exact-python-c72472e8",
+  "opensAt": "2026-12-18T12:29:22.000Z",
+  "entriesClose": "2026-12-28T04:00:00.000Z",
+  "entriesCloseShanghai": "2026-12-28T12:00:00+08:00",
+  "thresholds": {
+    "repo_created_after_open": {
+      "opens_at": "2026-12-18T12:29:22.000Z"
+    },
+    "entry_size": {
+      "max_entry_bytes": 1048576
+    },
+    "thinking_in_window": {
+      "clock_skew_sec": 60
+    },
+    "thinking_reproduces": {
+      "min_reproduced": 0.3,
+      "entrypoints": [
+        "main.py"
+      ]
+    },
+    "thinking_turns": {
+      "min_assistant_turns": 5
+    },
+    "thinking_revised": {
+      "min_file_writes": 2
+    },
+    "transcripts_run_record": {
+      "required_from": "2026-11-17T00:00:00Z"
+    },
+    "run_deterministic": {
+      "executions": 2
+    }
+  },
+  "handedOverPlaces": "none",
+  "requirements": {
+    "file": "five-readiness-20261227/knight-requirements.json",
+    "sha256": "ca1f64b5d6b017fb0eb3a2932783ac15745c975f4215e804fd6b060bd27410bd",
+    "homepage": "https://make.fun/bounty/u-kiencx-knight-moves-blitz-fastest-exact-python-c72472e8"
+  },
+  "kit": {
+    "folder": "knight-astra-20261226/kit",
+    "filesVerified": 17,
+    "bundleSHA256": "c002703955de7a163a1ee75671bd49b3063257930d28678538fcbae7bef8295d",
+    "fileChecks": {
+      "competition.yaml": "c051a66c48aca01c7b95bb326763c8faca374640b9fe949c1755e2868457d3c5",
+      "RULES.txt": "83ca8d9b6314b4b155eec324ee62ebdd5ecd1b5c59a9550da38f811f439533a4",
+      "cli/makefun.mjs": "b0e9847d25bc3468688dab722a896b111394a1b41986608e53505efe27d48d01"
+    },
+    "rulesLines": {
+      "sessions": 165,
+      "record": 171,
+      "check": 143,
+      "provenance": 244,
+      "edits": 247,
+      "validation": 249
+    }
+  },
+  "candidates": {
+    "fixplan": {
+      "folder": "knight-astra-20261226/entry",
+      "commit": "2cfb95d6cd6a8dddd9660b4050ac78ad23835ddc",
+      "files": {
+        "LICENSE": {
+          "gitBlob": "8d1ae5b7bd5c40ab80a3387f3b44c23026f28045",
+          "bytes": 1117,
+          "sha256": "12b98796cf60dacc2918212eb23bceadb6ff18868def82456f8422e392b510ed"
+        },
+        "main.py": {
+          "gitBlob": "87a6be336f3a676351687c14c1b0e50f3032aec8",
+          "bytes": 7042,
+          "sha256": "7215325381b8ff7f1a3f7437601f2b85a1a93a7cff2e37be99a9a0fcc51bde8d"
+        }
+      },
+      "treeBytes": 8159,
+      "remainingBytes": 1040417,
+      "root": "be3003aa6706c55617ecb4efae0ec0af66e658cd",
+      "rootFiles": [
+        "LICENSE",
+        "main.py"
+      ]
+    }
+  },
+  "buildCommit": "6cbc1273b1236cbc6dd375f96a8a23188b78e2e7",
+  "anonymousFilesMatchingMain": {
+    "evidence/blind/A.py": "fixplan"
+  },
+  "reviewDoc": "BLIND.md",
+  "legacyPreRunOnly": {
+    "prerunCheckFile": "check-lf.json",
+    "fileSHA256": "1a88dfbd1d124ca06980c191ac336ea561141b372cac352bbadc7754e8a9e1d9",
+    "sourceCommit": "2cfb95d6cd6a8dddd9660b4050ac78ad23835ddc",
+    "failed": [
+      "thinking_reproduces",
+      "thinking_revised",
+      "transcripts_run_record"
+    ],
+    "selectedChecks": [
+      {
+        "check": "thinking_reproduces",
+        "status": "fail",
+        "reason": "the transcripts account for 0 of 171 counted lines (0.0%: 0 authored, 0 pasted), under the 30% required; the entrypoint main.py has no authored line (171 counted: 0 pasted, 25 read, 146 absent): its 25 read lines first appear in a tool result (a packer's, a generator's or a command's output, or a file read back) before any write of the agent's carries them, and a line's first appearance decides its class, so writing them again afterwards does not make them authored; if main.py is packed, pack it with the kit's node cli/makefun.mjs compress in the agent's session; bundle uploads the source beside the sessions and the check counts its lines in main.py's place"
+      },
+      {
+        "check": "thinking_turns",
+        "status": "pass",
+        "reason": "10 assistant turns with text or thinking, at least 5 required"
+      },
+      {
+        "check": "thinking_revised",
+        "status": "fail",
+        "reason": "no file takes its final content from 2 or more messages that write or edit it: no line of the snapshot first appears in a message that writes its file; next, in the same session, run the entry with the kit's local grader and have the agent improve the code through write or edit tool calls (code in a reply writes no file), then bundle again with node cli/makefun.mjs bundle --repo <your repository> --system-prompt <file> --effort <level> --out transcripts.tar.gz, run from inside the unpacked kit, and submit that bundle, not the same upload again"
+      },
+      {
+        "check": "transcripts_run_record",
+        "status": "fail",
+        "reason": "the upload carries no run record (a bundle's manifest.run, or makefun-run.json beside loose transcripts), which an entry received from 17 November 2026 (00:00 UTC) must"
+      }
+    ],
+    "bundleError": "bundle-lf.err",
+    "bundleErrorSHA256": "a37633c33960c6fd05b924d735018eede80c3a580f0725b2962920faeef4ca80",
+    "legacyTransportScript": "evidence.py",
+    "scriptSHA256": "e0fe2d07db79387edbf6ea60d9e83b070d5ebef158daba92346a0f4d57574a71",
+    "archiveWriteLines": [
+      92
+    ],
+    "filteredArchiveSHA256": "aad7a0bc27b695f36a1ceafc98e4d2afee0e4f2d088e044828f9c7498010da16"
+  },
+  "nativeLocatorsOnly": {
+    "preRun": {
+      "nativeId": "01a2b29d-aa79-74b0-81cb-182eafdbade7",
+      "transferSHA": "ebf5a0e15a3e9acdb968e9115a47614ef5a7fc06",
+      "nativeFile": "rollout-2026-12-26T21-50-07-01a2b29d-aa79-74b0-81cb-182eafdbade7.jsonl",
+      "bytes": 1734787,
+      "sha256": "0792fbc6c52214401e29ec7c1e6db986bf51db6b8068010c8002f56c100ef09d",
+      "firstRowUTC": "2026-12-26T13:50:11.119Z",
+      "lastRowUTC": "2026-12-26T14:15:24.969Z",
+      "sessionMetaRows": 1,
+      "turnContextRows": 1,
+      "nonemptyBaseInstructionsText": true,
+      "userAgentsMdMarker": true,
+      "codexParentThreadIdPresent": false,
+      "workerBriefDispatchIds": [
+        "ctx_58c05dcda515"
+      ],
+      "userOrcaWorkerMarker": true,
+      "tokenCountRowsWithInfo": 79,
+      "orcaRun": "run_5706b591f0cc",
+      "dispatchState": "completed",
+      "creatorDispatchId": null
+    },
+    "plan": {
+      "nativeId": "01a2b3e6-644b-7401-b2aa-c0df87c1ff5e",
+      "transferSHA": "c4725e0caa26d2622200ca79c99b407e3cb90c86",
+      "orcaId": "4024489b-26ee-4dce-98b7-bfa6f989d5f9",
+      "nativeFile": "rollout-2026-12-27T03-49-10-01a2b3e6-644b-7401-b2aa-c0df87c1ff5e.jsonl",
+      "bytes": 1416334,
+      "sha256": "daeaec0b8df8de09bb744395ff839977da0d6b8db480663a344a308de20c2e9b",
+      "firstRowUTC": "2026-12-26T19:49:13.842Z",
+      "lastRowUTC": "2026-12-26T20:03:26.007Z",
+      "sessionMetaRows": 1,
+      "turnContextRows": 1,
+      "nonemptyBaseInstructionsText": true,
+      "userAgentsMdMarker": true,
+      "codexParentThreadIdPresent": false,
+      "workerBriefDispatchIds": [
+        "ctx_3eaf1c3887f2"
+      ],
+      "userOrcaWorkerMarker": true,
+      "tokenCountRowsWithInfo": 51,
+      "orcaRun": "run_5706b591f0cc",
+      "dispatchState": "completed",
+      "creatorDispatchId": null
+    },
+    "build": {
+      "nativeId": "01a2b3f9-6209-7150-b7a8-14e4b29eace9",
+      "transferSHA": "6cbc1273b1236cbc6dd375f96a8a23188b78e2e7",
+      "orcaId": "3bfa1c28-81e1-4fc5-8184-0490283bde3d",
+      "nativeFile": "rollout-2026-12-27T04-09-55-01a2b3f9-6209-7150-b7a8-14e4b29eace9.jsonl",
+      "bytes": 898183,
+      "sha256": "b82382d1d7b21a0316fc94706170293882f8194f5c492bc0eb782790b57e5f2b",
+      "firstRowUTC": "2026-12-26T20:09:58.672Z",
+      "lastRowUTC": "2026-12-26T20:19:19.903Z",
+      "sessionMetaRows": 1,
+      "turnContextRows": 1,
+      "nonemptyBaseInstructionsText": true,
+      "userAgentsMdMarker": true,
+      "codexParentThreadIdPresent": false,
+      "workerBriefDispatchIds": [
+        "ctx_bc3f84fb5798"
+      ],
+      "userOrcaWorkerMarker": true,
+      "tokenCountRowsWithInfo": 70,
+      "orcaRun": "run_5706b591f0cc",
+      "dispatchState": "completed",
+      "creatorDispatchId": null
+    },
+    "blind": {
+      "nativeId": "01a2b40b-8ba9-7f51-ac6f-080ff288d311",
+      "transferSHA": "999d50339e99e78b7eba66bef60054e7213a6f1d",
+      "orcaId": "2b1e61fc-7597-4400-8309-c5f5b233f67f",
+      "nativeFile": "rollout-2026-12-27T04-29-45-01a2b40b-8ba9-7f51-ac6f-080ff288d311.jsonl",
+      "bytes": 1404958,
+      "sha256": "cbb8e30adef1e6332cd3f3f917ed8ce7d39a12925b24916310c528a9d85ab305",
+      "firstRowUTC": "2026-12-26T20:29:48.742Z",
+      "lastRowUTC": "2026-12-26T20:44:52.143Z",
+      "sessionMetaRows": 1,
+      "turnContextRows": 1,
+      "nonemptyBaseInstructionsText": true,
+      "userAgentsMdMarker": true,
+      "codexParentThreadIdPresent": false,
+      "workerBriefDispatchIds": [
+        "ctx_cc0d8ee1f83b"
+      ],
+      "userOrcaWorkerMarker": true,
+      "tokenCountRowsWithInfo": 56,
+      "orcaRun": "run_5706b591f0cc",
+      "dispatchState": "completed",
+      "creatorDispatchId": null
+    }
+  }
+}
