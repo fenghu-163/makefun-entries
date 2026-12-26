@@ -11,11 +11,12 @@ def load_rules():
     by_order = {}
     filename = os.path.join(os.path.dirname(__file__), 'tuples.txt')
     with open(filename, 'rb') as stream:
-        # One line per block enables direct streaming without a full-size copy.
+        # A single read avoids repeated buffered scans of the long records.
+        blocks = iter(stream.read().split(b'\n'))
         for order in range(4, 7):
             index = [None, None]
             for arity in range(2, 7):
-                keys, data = stream.readline().rstrip(b'\r\n').split(b':', 1)
+                keys, data = next(blocks).split(b':', 1)
                 domains = dict(zip(keys.split(b'\t'), data.split(b'\t'), strict=True))
                 index.append(domains)
             by_order[order] = index
@@ -85,67 +86,74 @@ def candidates(cells, vals, occupied):
     return [(m,v) for v in vals if not (m := a[v[0]] | b[v[1]] | c[v[2]] | d[v[3]] | e[v[4]] | f[v[5]]) & occupied and m.bit_count() == 12]
 
 
-def search(todo, fixed, chosen, complete, reserved):
-    # reserved includes all fixed digits AND each remaining cage's mandatory
-    # claims. These sets are kept disjoint. unique means one supporting cage.
-    unique = 0
-    while todo:
-        pending = []
-        seen = fixed
-        twice = 0
-        best = 100000
-        for record in todo:
-            cells, opts, req, union = record
-            need = unique & union
-            forbidden = reserved ^ req
-            if union & forbidden or need & ~req:
-                if need & forbidden:
-                    return
-                if need:
-                    check = forbidden | need
-                    opts = [pair for pair in opts if pair[0] & check == need]
-                else:
-                    opts = [pair for pair in opts if not pair[0] & forbidden]
-                if not opts:
-                    return
-                if len(opts) == 1:
-                    m,v = opts[0]
-                    fixed |= m
-                    reserved |= m
-                    # Earlier undecided cages can still list a newly fixed bit.
-                    twice |= seen & m
-                    seen |= m
-                    chosen.append((cells,v))
+def solve(domains, placed, claimed, forced, universe, trail):
+    """Exact cover of all (line, digit) columns, with one choice per cage.
+
+    placed belongs to settled cages. claimed also includes the intersection
+    of each live domain. Bits in forced have a single possible owner but
+    have not yet been claimed. Domain records are shared read-only on descent.
+    """
+    while domains:
+        remaining = []
+        supported = placed
+        shared = 0
+        minimum = 1 << 16
+        for domain in domains:
+            loc, choices, mandatory, possible = domain
+            # A choice may retain its cage's own reservations. Restrict only
+            # if this cage touches a new obligation or someone else's claim.
+            blocked = claimed ^ mandatory
+            required = forced & possible
+            if required or blocked & possible:
+                test = blocked | required
+                keep = [pair for pair in choices if pair[0] & test == required]
+                if not keep:
+                    return None
+                if len(keep) == 1:
+                    bits, values = keep[0]
+                    trail.append((loc, values))
+                    placed |= bits
+                    claimed |= bits
+                    # Count overlap with earlier cages even for a choice
+                    # settled here. Those earlier cages may need another pass.
+                    shared |= supported & bits
+                    supported |= bits
                     continue
-                common = union = opts[0][0]
-                for m, v in opts:
-                    common &= m
-                    union |= m
-                reserved |= common
-                record = cells, opts, common, union
-            twice |= seen & union
-            seen |= union
-            if len(opts) < best:
-                take = len(pending)
-                best = len(opts)
-            pending.append(record)
-        if seen != complete:
-            return
-        if not pending:
-            break
-        todo = pending
-        unique = seen ^ twice
-        # At equality there are neither outstanding conflicts with a
-        # reservation nor newly forced claims. Branch on a smallest domain.
-        if reserved == unique:
-            tail = todo.copy()
-            cells, opts, req, union = tail.pop(take)
-            for m,v in opts:
-                result = search(tail, fixed | m, chosen + [(cells,v)], complete, reserved | m)
-                if result:
-                    return result
-            return
-    return chosen
+                choices = keep
+                mandatory = possible = choices[0][0]
+                for bits, _ in choices:
+                    mandatory &= bits
+                    possible |= bits
+                claimed |= mandatory
+                domain = loc, choices, mandatory, possible
+            shared |= supported & possible
+            supported |= possible
+            if len(choices) < minimum:
+                pivot = len(remaining)
+                minimum = len(choices)
+            remaining.append(domain)
+
+        if supported != universe:
+            return None
+        if not remaining:
+            return trail
+        single_owner = universe ^ shared
+        if single_owner != claimed:
+            # The next sweep can ignore already satisfied obligations.
+            forced = single_owner & ~claimed
+            domains = remaining
+            continue
+
+        # Every reservation has exactly one supporting cage at this point.
+        # No option of the pivot overlaps a different cage's reservation.
+        loc, options, _, _ = remaining.pop(pivot)
+        for bits, values in options:
+            attempt = solve(remaining, placed | bits, claimed | bits, 0,
+                            universe, trail + [(loc, values)])
+            if attempt is not None:
+                return attempt
+        return None
+    return trail
 
 
 def batch(data):
@@ -189,27 +197,33 @@ def batch(data):
                     choices = vals.split()
                     rule[key] = vals = (vals, choices) if k >= 4 and len(choices) >= 40 else choices
                 groups[k].append((cells, vals))
-        todo = []
-        reserved = fixed
+        active = []
+        reserved = covered = fixed
+        overlap = 0
         for group in groups[2:]:
             for cells, vals in group:
                 opts = candidates(cells, vals, reserved)
                 if len(opts) == 1:
-                    m,v = opts[0]
-                    for i,d in zip(cells,v):
-                        grid[out[i]] = d
-                    fixed |= m
-                    reserved |= m
+                    cover, answer = opts[0]
+                    for cell, digit in zip(cells, answer):
+                        grid[out[cell]] = digit
+                    fixed |= cover
+                    reserved |= cover
                 else:
                     common = cover = opts[0][0]
                     for m,v in opts:
                         common &= m
                         cover |= m
                     reserved |= common
-                    todo.append((cells, opts, common, cover))
-        for cells,v in search(todo, fixed, [], full[n], reserved):
-            for i,d in zip(cells,v):
-                grid[out[i]] = d
+                    active.append((cells, opts, common, cover))
+                overlap |= covered & cover
+                covered |= cover
+        # Collect unique supports while building domains, saving a sweep.
+        forced = covered & ~(overlap | reserved)
+        solved = solve(active, fixed, reserved, forced, full[n], [])
+        for loc, answer in solved:
+            for cell, digit in zip(loc, answer):
+                grid[out[cell]] = digit
         result.extend(grid)
     return result
 
