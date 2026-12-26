@@ -18,8 +18,8 @@ os.environ.update(TMP=str(work), TEMP=str(work), GIT_OPTIONAL_LOCKS="0", GIT_NO_
 kit = Path("weightedtile-astra-20261226/kit").resolve()
 os.environ["PATH"] = str(kit.parent / "bin") + os.pathsep + os.environ["PATH"]
 src = Path("weightedtile-build-20261227/entry")
-base = Path("weightedtile-build2-base")
-launch = Path("weightedtile-prov/entry")
+base = work / "base"
+launch = work / "launch"
 A = "47cad9d05266459307f7129f375402f398dbde55"
 B = "1ef7615ae10a02eae17c5dafa1261fd01428e729"
 R = "f3f79176e1054db55bf61be0a636e854e2595341"
@@ -56,7 +56,7 @@ def inspect(path, pin):
         assert git("hash-object", "--no-filters", name, repo=path) == oid
         files[name] = dict(gitBlob=oid, bytes=int(size), sha256=sha(p))
     assert set(files) == {p.name for p in path.iterdir() if p.name != ".git"}
-    return dict(path=path.as_posix(), commit=pin, tree=git("rev-parse", pin+"^{tree}"), files=files)
+    return dict(path=path.relative_to(Path.cwd()).as_posix() if path.is_absolute() else path.as_posix(), commit=pin, tree=git("rev-parse", pin+"^{tree}"), files=files)
 
 
 print("Memory MiB", gate(), flush=True)
@@ -113,3 +113,4 @@ for path, pin, prior in [(base, B, "base-grade.out"), (launch, R, "grade.out")]:
     print(scores, bot["snapshot_sha256"], flush=True)
 assert pins == [inspect(src, A), inspect(base, B), inspect(launch, R)]
 (out / "verification.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf8", newline="\n")
+
