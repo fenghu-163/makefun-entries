@@ -158,10 +158,12 @@ def tour(d):
     # Work in 32nds. All tours have degree two at every city, so any vertex
     # prices are valid. Center them near the second and third cheapest edges.
     prices = [sorted(row)[2]*16 for row in net]
-    rounds = 3 if n >= 10 else 1
+    rounds = 3 if n >= 12 else 1
     for _ in range(rounds):
         for i, row in enumerate(net):
-            opts = sorted(x*32 - prices[j] for j, x in enumerate(row) if j != i)
+            opts = [x*32 - y for x, y in zip(row, prices)]
+            opts[i] = 1 << 60
+            opts.sort()
             prices[i] = (opts[1] + opts[2] + 2*prices[i]) // 4
     cost = [[x*32 - prices[i] - prices[j] for j, x in enumerate(row)]
             for i, row in enumerate(d)]
@@ -172,8 +174,11 @@ def tour(d):
         cuts = [(part, toll*32) for part, toll in cuts]
     near = [sorted((w, bits[j], j) for j, w in enumerate(row) if i != j)
             for i, row in enumerate(reduced)]
-    start = min(cities, key=lambda i: near[i][0][0])
+    start = max(cities, key=lambda i: near[i][2][0] - near[i][0][0])
     best = 32*upper(d, start) if n >= 10 else 1 << 60
+    # The sum of the two cheapest incidences per vertex counts a tour twice.
+    if sum(row[0][0] + row[1][0] for row in near) + 4*sum(prices) >= 2*best:
+        return best // 32
 
     # Edge bit k is the k-th cheapest reduced edge. Prim can then select a
     # minimum crossing edge by isolating the low bit of a cut.
@@ -189,11 +194,22 @@ def tour(d):
     trees = {}
     seen = {}
     nodes = 0
+    limit = 2500 if n <= 14 else 10000
+    twins = [0]*n
+    # In tie-heavy graphs, identical off-pair distances make a pair
+    # interchangeable. Keep just its lowest-index unseen representative.
+    if len(set(first)) <= n // 2:
+        for i, row in enumerate(d):
+            for j in range(i):
+                if j and row[0] != first[j]:
+                    continue
+                if all(row[k] == d[j][k] for k in cities if k != i and k != j):
+                    twins[i] |= bits[j]
 
     def visit(a, b, mask, paid, allowed):
         nonlocal best, nodes
         nodes += 1
-        if nodes > 9000:
+        if nodes > limit:
             raise OverflowError
         if mask & (mask - 1) == 0:
             x = mask.bit_length() - 1
@@ -235,7 +251,9 @@ def tour(d):
         floor = paid + bound + 32
         if floor + ca + cb > best:
             return
-        key = (mask << 8) | (a << 4) | b
+        # Reversing the existing path leaves the completion problem unchanged.
+        ends = (a << 4) | b if a < b else (b << 4) | a
+        key = (mask << 8) | ends
         if seen.get(key, 1 << 60) <= paid:
             return
         seen[key] = paid
@@ -253,7 +271,7 @@ def tour(d):
         for w, bit, i in near[a]:
             if floor + w + cb > best:
                 break
-            if bit & mask and (bit != bb or floor + w + second_b <= best):
+            if bit & mask and not twins[i] & mask and (bit != bb or floor + w + second_b <= best):
                 visit(i, b, mask ^ bit, paid + cost[a][i], allowed & ~incident[i])
 
     remaining = ((1 << n) - 1) ^ bits[start]
