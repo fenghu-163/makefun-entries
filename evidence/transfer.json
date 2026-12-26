@@ -1,0 +1,16 @@
+{
+  "GET": {
+    "url": "https://api.github.com/repos/fenghu-163/makefun-entries",
+    "httpDate": "Sat, 26 Dec 2026 21:13:59 GMT",
+    "shanghai": "2026-12-27T05:13:59+08:00",
+    "sha256": "ef04934a4168ef7409b062cee59685a60dc4592ee03075aa6cccee31a961f2d9",
+    "bytes": 5877
+  },
+  "repository": {
+    "full_name": "fenghu-163/makefun-entries",
+    "visibility": "public",
+    "created_at": "2026-12-22T16:33:29Z",
+    "homepage": null,
+    "topics": []
+  }
+}

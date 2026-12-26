@@ -1,0 +1,430 @@
+{
+  "inputs": {
+    "five-provenance": {
+      "commit": "db55bd21c0b07433640c83b08d538f4656c9502d",
+      "url": "https://github.com/fenghu-163/makefun-entries/blob/db55bd21c0b07433640c83b08d538f4656c9502d/PROVENANCE.md",
+      "gitBlob": "ffac57a76147253c9dd294a012819b25d0984eba",
+      "sha256": "3df1f7684ae8ceb1219e697fca2b81c8cd04e63835ce6030b4cc71b242636ad4"
+    },
+    "knight-replace": {
+      "commit": "37edb5c529745f0c286100340456afdd32d348f6",
+      "url": "https://github.com/fenghu-163/makefun-entries/blob/37edb5c529745f0c286100340456afdd32d348f6/REPLACE.md",
+      "gitBlob": "cabbb935955519d8a9e10e7b9b1f2d9c55596a55",
+      "sha256": "65f8f8c0009e8308949da8d4272fe76851978b148efdcc59db3f9ded78dbc758"
+    },
+    "iceslide-plan": {
+      "commit": "03c469e85ed2cdecf671093cb45a6a8ca807491c",
+      "url": "https://github.com/fenghu-163/makefun-entries/blob/03c469e85ed2cdecf671093cb45a6a8ca807491c/PLAN.md",
+      "gitBlob": "9105fa62fba24f27cf9dc72ddcb591b6ef5fd572",
+      "sha256": "54aacb1fe89abe6b12e7364f54a9cbe111b2bb1ec94e485674618b61a222356b"
+    },
+    "five-fixplan": {
+      "commit": "1f89780b76f1581067cb539226b5b284541906c0",
+      "url": "https://github.com/fenghu-163/makefun-entries/blob/1f89780b76f1581067cb539226b5b284541906c0/FIXPLAN.md",
+      "gitBlob": "02870f934192093269883d72a11fe8542850cf77",
+      "sha256": "677a88699c95de52a1cd8f56dce05c0fed5303399edf71b851446f972d8b87b7"
+    },
+    "gameoflife-plan2": {
+      "commit": "c188ef58bf36c96d5981d2bb97b0f252f852c9e5",
+      "url": "https://github.com/fenghu-163/makefun-entries/blob/c188ef58bf36c96d5981d2bb97b0f252f852c9e5/PLAN2.md",
+      "gitBlob": "263e0808b8c94f73d2adbdb102549a3cc94ec20d",
+      "sha256": "a137d891622ad43001f327a8b997e5a68ac104ce3a17808a2f13c98d1d242632"
+    },
+    "kenkencage-plan2": {
+      "commit": "ecb13146340e609579109458c1950e58d297f403",
+      "url": "https://github.com/fenghu-163/makefun-entries/blob/ecb13146340e609579109458c1950e58d297f403/PLAN2.md",
+      "gitBlob": "41f1ada4171524f2108706633f252263990b308f",
+      "sha256": "34d7f955df60b2e2d4a8b1974a84ce3b6850bfb65546f0105fd5cd94fcdcfb6b"
+    },
+    "tsp-plan2": {
+      "commit": "e8bd0e4d382dcbd88538d2d175454d0a4187b513",
+      "url": "https://github.com/fenghu-163/makefun-entries/blob/e8bd0e4d382dcbd88538d2d175454d0a4187b513/PLAN2.md",
+      "gitBlob": "5a6a1535918dfe4155866d1ef0b9118ef648ba54",
+      "sha256": "4d6b9e26d95a8bb9c2bfad2fd0673a73b9cafabff451e0ab02627f6d1c946c83"
+    },
+    "weightedtile-build2": {
+      "commit": "885cc3005deac8377cbc0ade4d32cf097a5e1bcf",
+      "url": "https://github.com/fenghu-163/makefun-entries/blob/885cc3005deac8377cbc0ade4d32cf097a5e1bcf/REPORT.md",
+      "gitBlob": "0356629d88d41fb75e70752d2abe50d66adf1229",
+      "sha256": "358ed2f5f68551bcf9b7c9c0a1c980ec2e7f384df370ce359f2f407e8386896c"
+    },
+    "weightedtile-prov": {
+      "commit": "4cb07e4fbde618faaee4ce31a7404ffa6d492d96",
+      "url": "https://github.com/fenghu-163/makefun-entries/blob/4cb07e4fbde618faaee4ce31a7404ffa6d492d96/PROV-RUN.md",
+      "gitBlob": "6a55fbc6d0df9915183c464975b0710d1041a7d1",
+      "sha256": "5063891c93254bb3f797ba956147150dc9f341fc32410fb6338bfbd4becee320"
+    },
+    "gameoflife-prov": {
+      "commit": "629a3ab4442f917c4bb0968aa745ac43f5e649d4",
+      "url": "https://github.com/fenghu-163/makefun-entries/blob/629a3ab4442f917c4bb0968aa745ac43f5e649d4/PROV-RUN.md",
+      "gitBlob": "75245e03afee3af34837fdc00b71c8b437a09a1f",
+      "sha256": "4591e890b576f8200c18e55e723b70496a43172d49a0ca0acf8cdb17455e9682"
+    },
+    "kenken-tsp-prov": {
+      "commit": "992927a9b1c0384079d43a7a90fdd93f7bd42a8b",
+      "url": "https://github.com/fenghu-163/makefun-entries/blob/992927a9b1c0384079d43a7a90fdd93f7bd42a8b/PROV-RUN.md",
+      "gitBlob": "c5aaa2e4cfb32744f4419d5899fb19e145871d15",
+      "sha256": "1f3e36c5fec8d55eb6db97b3da89947d45dacae14e41dca5651f6a6e4d5b515e"
+    }
+  },
+  "cases": {
+    "knight": {
+      "index": "https://github.com/fenghu-163/makefun-entries/blob/db55bd21c0b07433640c83b08d538f4656c9502d/evidence/knight.json",
+      "referenceSessionCount": 4,
+      "baseline": "fixplan",
+      "candidates": {
+        "fixplan": {
+          "path": "knight-astra-20261226/entry",
+          "commit": "2cfb95d6cd6a8dddd9660b4050ac78ad23835ddc",
+          "treeBytes": 8159,
+          "files": {
+            "LICENSE": {
+              "gitBlob": "8d1ae5b7bd5c40ab80a3387f3b44c23026f28045",
+              "bytes": 1117,
+              "sha256": "12b98796cf60dacc2918212eb23bceadb6ff18868def82456f8422e392b510ed"
+            },
+            "main.py": {
+              "gitBlob": "87a6be336f3a676351687c14c1b0e50f3032aec8",
+              "bytes": 7042,
+              "sha256": "7215325381b8ff7f1a3f7437601f2b85a1a93a7cff2e37be99a9a0fcc51bde8d"
+            }
+          }
+        }
+      },
+      "legacyDiagnosticOnly": {
+        "sourceCommit": "2cfb95d6cd6a8dddd9660b4050ac78ad23835ddc",
+        "failed": [
+          "thinking_reproduces",
+          "thinking_revised",
+          "transcripts_run_record"
+        ],
+        "bundleError": "bundle-lf.err",
+        "prerunCheckFile": "check-lf.json"
+      }
+    },
+    "weightedtile": {
+      "index": "https://github.com/fenghu-163/makefun-entries/blob/db55bd21c0b07433640c83b08d538f4656c9502d/evidence/weightedtile.json",
+      "referenceSessionCount": 6,
+      "baseline": "fixplan",
+      "candidates": {
+        "fixplan": {
+          "path": "weightedtile-build-20261227/entry",
+          "commit": "1ef7615ae10a02eae17c5dafa1261fd01428e729",
+          "treeBytes": 5139,
+          "files": {
+            "LICENSE": {
+              "gitBlob": "e80f5593912959b7b8c28a42f2fab0cc0227b3e0",
+              "bytes": 1083,
+              "sha256": "dbc8339b17795a3a954acdd02e06049c6cd5497b3f9f8d95bd6d9fde8cdbcc76"
+            },
+            "main.py": {
+              "gitBlob": "ca94d5e9dfb47aa0100936d4b90f12ff725023b4",
+              "bytes": 4056,
+              "sha256": "987233beb03a3d57a09c825601f496fcf7d1025a7f9626bcc9171ec24de379f6"
+            }
+          }
+        }
+      },
+      "legacyDiagnosticOnly": {
+        "sourceCommit": "47cad9d05266459307f7129f375402f398dbde55",
+        "failed": [
+          "transcripts_run_record"
+        ],
+        "bundleError": "bundle-try.err",
+        "prerunCheckFile": "archive-check.json"
+      },
+      "readmeOnlyRevision": {
+        "path": "weightedtile-prov/entry",
+        "commit": "f3f79176e1054db55bf61be0a636e854e2595341",
+        "files": {
+          "LICENSE": {
+            "gitBlob": "e80f5593912959b7b8c28a42f2fab0cc0227b3e0",
+            "bytes": 1083,
+            "sha256": "dbc8339b17795a3a954acdd02e06049c6cd5497b3f9f8d95bd6d9fde8cdbcc76"
+          },
+          "README.md": {
+            "gitBlob": "bfd0e6af93a8fbd899591fd6b6822ef9c1983ae3",
+            "bytes": 1266,
+            "sha256": "6d683531e80b3d800fdd15520c54d0651d8926164ff5507d3ac9f71e509b03ee"
+          },
+          "main.py": {
+            "gitBlob": "ca94d5e9dfb47aa0100936d4b90f12ff725023b4",
+            "bytes": 4056,
+            "sha256": "987233beb03a3d57a09c825601f496fcf7d1025a7f9626bcc9171ec24de379f6"
+          }
+        },
+        "treeBytes": 6405,
+        "badgeRepo": "fenghu-163/makefun-entries"
+      },
+      "laterDiagnosticOnly": {
+        "report": "https://github.com/fenghu-163/makefun-entries/blob/4cb07e4fbde618faaee4ce31a7404ffa6d492d96/PROV-RUN.md",
+        "rawEvidence": {
+          "grade.out": {
+            "sha256": "1f61825ce5d9d13897edf3eee8158326c254dd49a5e448b93f493c37cd011da2",
+            "url": "https://github.com/fenghu-163/makefun-entries/blob/4cb07e4fbde618faaee4ce31a7404ffa6d492d96/evidence/grade.out"
+          },
+          "recheck.out": {
+            "sha256": "06211ff436c2b247cce8356b83eed7aa41d6402d3b52024512a2564933786817",
+            "url": "https://github.com/fenghu-163/makefun-entries/blob/4cb07e4fbde618faaee4ce31a7404ffa6d492d96/evidence/recheck.out"
+          },
+          "bundle.err": {
+            "sha256": "fc43aea23c3f24d682dfd94f826cc184b0ecf3bb88a90b95cd6c31ea792fad5f",
+            "url": "https://github.com/fenghu-163/makefun-entries/blob/4cb07e4fbde618faaee4ce31a7404ffa6d492d96/evidence/bundle.err"
+          }
+        },
+        "checkedCommit": "f3f79176e1054db55bf61be0a636e854e2595341",
+        "localPublicExamples": {
+          "passed": 1,
+          "score": 100,
+          "tests_passed": 2,
+          "tests_total": 2
+        },
+        "readme": "pass",
+        "checkInput": "no archive",
+        "checkFailed": [
+          "transcripts_present"
+        ],
+        "dryRunStoppedAt": "--prompt-file"
+      }
+    },
+    "gameoflife": {
+      "index": "https://github.com/fenghu-163/makefun-entries/blob/db55bd21c0b07433640c83b08d538f4656c9502d/evidence/gameoflife.json",
+      "referenceSessionCount": 5,
+      "baseline": "fixplan",
+      "candidates": {
+        "fixplan": {
+          "path": "gameoflife-astra-20261226/entry",
+          "commit": "418984a9338689f64f93752d1ae0a12ef27a5adf",
+          "treeBytes": 17341,
+          "files": {
+            "LICENSE": {
+              "gitBlob": "e95760bd46f33a2b55654adc010985414955f8cd",
+              "bytes": 1081,
+              "sha256": "0c78ee678fba94ba0324b652f5144f590842ffdf3dfab81e94b8b0251574db2f"
+            },
+            "main.py": {
+              "gitBlob": "59fb5bd79ef7aaadf4316000368cc0e39449d418",
+              "bytes": 7584,
+              "sha256": "939c10252d96aecb125dc56c881faeca41b7530c3f505e50fc3197f4d7a754df"
+            },
+            "verify.py": {
+              "gitBlob": "ab41bc2340bbef67d3c33d8f721f9a066865f6de",
+              "bytes": 8676,
+              "sha256": "0ebe9bd4751efa8b75a37dde448b97858c1e25404b94130e379a6fcb3c0a955b"
+            }
+          }
+        }
+      },
+      "legacyDiagnosticOnly": {
+        "sourceCommit": "418984a9338689f64f93752d1ae0a12ef27a5adf",
+        "failed": [
+          "transcripts_run_record"
+        ],
+        "bundleError": "bundle-final.err",
+        "prerunCheckFile": "check-final.json"
+      },
+      "laterDiagnosticOnly": {
+        "report": "https://github.com/fenghu-163/makefun-entries/blob/629a3ab4442f917c4bb0968aa745ac43f5e649d4/PROV-RUN.md",
+        "rawEvidence": {
+          "results.json": {
+            "sha256": "a18967c81cb56a2c65a1873521c9d6fefa24c454766aa88720c3b4d3503f6ff5",
+            "url": "https://github.com/fenghu-163/makefun-entries/blob/629a3ab4442f917c4bb0968aa745ac43f5e649d4/evidence/results.json"
+          },
+          "bundle.err": {
+            "sha256": "ce52e733aef06d9c572a08799de98cb756531cd66d9b74d69b1e2460aa7a0f92",
+            "url": "https://github.com/fenghu-163/makefun-entries/blob/629a3ab4442f917c4bb0968aa745ac43f5e649d4/evidence/bundle.err"
+          }
+        },
+        "checkedCommit": "418984a9338689f64f93752d1ae0a12ef27a5adf",
+        "localPublicExamples": {
+          "passed": 1,
+          "score": 100,
+          "tests_passed": 2,
+          "tests_total": 2
+        },
+        "readme": "skip",
+        "checkInput": "legacy archive only",
+        "checkFailed": [
+          "transcripts_run_record"
+        ],
+        "dryRunStoppedAt": "--prompt-via"
+      }
+    },
+    "kenkencage": {
+      "index": "https://github.com/fenghu-163/makefun-entries/blob/db55bd21c0b07433640c83b08d538f4656c9502d/evidence/kenkencage.json",
+      "referenceSessionCount": 5,
+      "baseline": "blindB",
+      "candidates": {
+        "fixplan": {
+          "path": "kenkencage-astra-20261226/entry",
+          "commit": "bee1beb4c494e91fabc2ce72e294e4d103a35bd1",
+          "treeBytes": 723362,
+          "files": {
+            ".gitattributes": {
+              "gitBlob": "6313b56c57848efce05faa7aa7e901ccfc2886ea",
+              "bytes": 19,
+              "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c"
+            },
+            "LICENSE": {
+              "gitBlob": "54a82ff6adccd54b01c43c05846d34f5a1583225",
+              "bytes": 1094,
+              "sha256": "0aa5c014bac00f2d19e1b4d12e6625bd51f96cae9f403dd6acb9df81bc30c16f"
+            },
+            "build.py": {
+              "gitBlob": "2a624bc0691e123203172b459d34e9c71f14fecb",
+              "bytes": 1340,
+              "sha256": "e895b018f2d3fd30d942b78d1439dc5a2c6a9732ae4e32901f2acde0129ee3cd"
+            },
+            "domains.txt": {
+              "gitBlob": "8769d0ec3c4a8adf739b4407b2030b7fc281a3fb",
+              "bytes": 712833,
+              "sha256": "4c7044a0f68332e67a33d48cd3afaeddaa306539dd595638182ebb6744beeb87"
+            },
+            "main.py": {
+              "gitBlob": "32d1e00e52ea7460ae2065a20b779deaea6d772e",
+              "bytes": 8076,
+              "sha256": "0ac8500b45303a4fa15a5f496f245bd86ae070de31bb111ee211b0e9eab9bed6"
+            }
+          }
+        },
+        "blindB": {
+          "path": "kenkencage-build-20261227/entry",
+          "commit": "5dbb7e493063e9f7e5fa08bb61a157bfbe792e64",
+          "treeBytes": 723228,
+          "files": {
+            ".gitattributes": {
+              "gitBlob": "6313b56c57848efce05faa7aa7e901ccfc2886ea",
+              "bytes": 19,
+              "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c"
+            },
+            "LICENSE": {
+              "gitBlob": "54a82ff6adccd54b01c43c05846d34f5a1583225",
+              "bytes": 1094,
+              "sha256": "0aa5c014bac00f2d19e1b4d12e6625bd51f96cae9f403dd6acb9df81bc30c16f"
+            },
+            "build.py": {
+              "gitBlob": "2a624bc0691e123203172b459d34e9c71f14fecb",
+              "bytes": 1340,
+              "sha256": "e895b018f2d3fd30d942b78d1439dc5a2c6a9732ae4e32901f2acde0129ee3cd"
+            },
+            "domains.txt": {
+              "gitBlob": "8769d0ec3c4a8adf739b4407b2030b7fc281a3fb",
+              "bytes": 712833,
+              "sha256": "4c7044a0f68332e67a33d48cd3afaeddaa306539dd595638182ebb6744beeb87"
+            },
+            "main.py": {
+              "gitBlob": "16838d122d081931a0b0d0f662965be581ac93fc",
+              "bytes": 7942,
+              "sha256": "01c25622fe69c139b9efde388e24e8e10f76f151fb1e9acf19f73f8e22a8f442"
+            }
+          }
+        }
+      },
+      "legacyDiagnosticOnly": {
+        "sourceCommit": "bee1beb4c494e91fabc2ce72e294e4d103a35bd1",
+        "failed": [
+          "transcripts_run_record"
+        ],
+        "bundleError": "bundle-result.err",
+        "prerunCheckFile": "check-latest.json"
+      },
+      "laterDiagnosticOnly": {
+        "report": "https://github.com/fenghu-163/makefun-entries/blob/992927a9b1c0384079d43a7a90fdd93f7bd42a8b/PROV-RUN.md",
+        "rawEvidence": {
+          "kenkencage-grade-local.out": {
+            "sha256": "7869855c748a1d101015c00bc0d462fc6e8393920b23dcae38b183cf5140e78b",
+            "url": "https://github.com/fenghu-163/makefun-entries/blob/992927a9b1c0384079d43a7a90fdd93f7bd42a8b/evidence/kenkencage-grade-local.out"
+          },
+          "kenkencage-check.out": {
+            "sha256": "7ae28f8b121bc950178cec89ca4b0f004ba89365a878540e08e1a4bf157326b7",
+            "url": "https://github.com/fenghu-163/makefun-entries/blob/992927a9b1c0384079d43a7a90fdd93f7bd42a8b/evidence/kenkencage-check.out"
+          },
+          "kenkencage-via.err": {
+            "sha256": "fc43aea23c3f24d682dfd94f826cc184b0ecf3bb88a90b95cd6c31ea792fad5f",
+            "url": "https://github.com/fenghu-163/makefun-entries/blob/992927a9b1c0384079d43a7a90fdd93f7bd42a8b/evidence/kenkencage-via.err"
+          }
+        },
+        "checkedCommit": "5dbb7e493063e9f7e5fa08bb61a157bfbe792e64",
+        "localPublicExamples": {
+          "passed": 1,
+          "score": 100,
+          "tests_passed": 3,
+          "tests_total": 3
+        },
+        "readme": "skip",
+        "checkInput": "no archive",
+        "checkFailed": [
+          "transcripts_present"
+        ],
+        "dryRunStoppedAt": "--prompt-file"
+      }
+    },
+    "tsp": {
+      "index": "https://github.com/fenghu-163/makefun-entries/blob/db55bd21c0b07433640c83b08d538f4656c9502d/evidence/tsp.json",
+      "referenceSessionCount": 5,
+      "baseline": "fixplan",
+      "candidates": {
+        "fixplan": {
+          "path": "tsp-astra-20261226/entry",
+          "commit": "45df0aaee784ab8542f81ceca970091e01ba1212",
+          "treeBytes": 16571,
+          "files": {
+            "LICENSE": {
+              "gitBlob": "6887144147b55436bb60aa4a3d5b0eaa6b7a78de",
+              "bytes": 1080,
+              "sha256": "6dd567d307bbc99da038e2a6e8951548aa7f17d2d0ffec2a6264e98db5dd4c50"
+            },
+            "main.py": {
+              "gitBlob": "1399efcc9387c5fd178cc7596fa22232bdc1c3b4",
+              "bytes": 10547,
+              "sha256": "71f13f00c2ba7c4ff3328b70e6883cc2e3a22fcb7b16f397ecd4bbe65112b10f"
+            },
+            "verify.py": {
+              "gitBlob": "01a4630dac669d5ba05ce92790f6860f6e5a7250",
+              "bytes": 4944,
+              "sha256": "bd9fdbf366fd8de0c685ada04d22c20b768a8db35aebc6b7ca3d42c466fc9623"
+            }
+          }
+        }
+      },
+      "legacyDiagnosticOnly": {
+        "sourceCommit": "45df0aaee784ab8542f81ceca970091e01ba1212",
+        "failed": [
+          "transcripts_run_record"
+        ],
+        "bundleError": "bundle-worker.err",
+        "prerunCheckFile": "check-worker.json"
+      },
+      "laterDiagnosticOnly": {
+        "report": "https://github.com/fenghu-163/makefun-entries/blob/992927a9b1c0384079d43a7a90fdd93f7bd42a8b/PROV-RUN.md",
+        "rawEvidence": {
+          "tsp-grade-local.out": {
+            "sha256": "0c373eeebef92c7f4c1f3578667683349deaac3b41ba1ae249c7e2b90dd34d57",
+            "url": "https://github.com/fenghu-163/makefun-entries/blob/992927a9b1c0384079d43a7a90fdd93f7bd42a8b/evidence/tsp-grade-local.out"
+          },
+          "tsp-check.out": {
+            "sha256": "97942222a6247b09a8f083a082fe59a897aa78206d197d70b7206f9a59e53a23",
+            "url": "https://github.com/fenghu-163/makefun-entries/blob/992927a9b1c0384079d43a7a90fdd93f7bd42a8b/evidence/tsp-check.out"
+          },
+          "tsp-via.err": {
+            "sha256": "fc43aea23c3f24d682dfd94f826cc184b0ecf3bb88a90b95cd6c31ea792fad5f",
+            "url": "https://github.com/fenghu-163/makefun-entries/blob/992927a9b1c0384079d43a7a90fdd93f7bd42a8b/evidence/tsp-via.err"
+          }
+        },
+        "checkedCommit": "45df0aaee784ab8542f81ceca970091e01ba1212",
+        "localPublicExamples": {
+          "passed": 1,
+          "score": 100,
+          "tests_passed": 2,
+          "tests_total": 2
+        },
+        "readme": "skip",
+        "checkInput": "no archive",
+        "checkFailed": [
+          "transcripts_present"
+        ],
+        "dryRunStoppedAt": "--prompt-file"
+      }
+    }
+  }
+}

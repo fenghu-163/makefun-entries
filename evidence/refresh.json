@@ -1,0 +1,62 @@
+{
+  "knight": {
+    "detailGET": {
+      "url": "https://make.fun/api/competitions/u-kiencx-knight-moves-blitz-fastest-exact-python-c72472e8",
+      "httpDate": "Sat, 26 Dec 2026 21:23:29 GMT",
+      "shanghai": "2026-12-27T05:23:29+08:00",
+      "sha256": "906bbb7d04c34129578de914263009870dbc45bc757de730ac407220a331d847",
+      "bytes": 60381
+    },
+    "changedDetailFields": {}
+  },
+  "weightedtile": {
+    "detailGET": {
+      "url": "https://make.fun/api/competitions/u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b",
+      "httpDate": "Sat, 26 Dec 2026 21:23:30 GMT",
+      "shanghai": "2026-12-27T05:23:30+08:00",
+      "sha256": "a40e5269433dc760123bf80f308646774152951f54541bdeaf4372a60e1e6604",
+      "bytes": 51122
+    },
+    "changedDetailFields": {}
+  },
+  "gameoflife": {
+    "detailGET": {
+      "url": "https://make.fun/api/competitions/u-zbgdsb-game-of-life-sprint-fastest-sparse-and-dense-0965d356",
+      "httpDate": "Sat, 26 Dec 2026 21:23:30 GMT",
+      "shanghai": "2026-12-27T05:23:30+08:00",
+      "sha256": "d4e5e492e0939d3231232bf015ef0a96463bae334cc39965eeba92558df5933b",
+      "bytes": 50102
+    },
+    "changedDetailFields": {}
+  },
+  "kenkencage": {
+    "detailGET": {
+      "url": "https://make.fun/api/competitions/u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530",
+      "httpDate": "Sat, 26 Dec 2026 21:23:31 GMT",
+      "shanghai": "2026-12-27T05:23:31+08:00",
+      "sha256": "2f9c2d03aebdff37ddff0b78927ddd01d84bc1c58dcc27bc8e71418e4b73fe3f",
+      "bytes": 56117
+    },
+    "changedDetailFields": {}
+  },
+  "tsp": {
+    "detailGET": {
+      "url": "https://make.fun/api/competitions/u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb",
+      "httpDate": "Sat, 26 Dec 2026 21:23:31 GMT",
+      "shanghai": "2026-12-27T05:23:31+08:00",
+      "sha256": "5f27342110a6fce9aca2bf4a23d24bed256727d4f99475e3e280e9c2b54caee3",
+      "bytes": 51547
+    },
+    "changedDetailFields": {}
+  },
+  "iceslide": {
+    "detailGET": {
+      "url": "https://make.fun/api/competitions/u-zbgdsb-ice-slide-blitz-fewest-slides-to-the-target-c20677af",
+      "httpDate": "Sat, 26 Dec 2026 21:23:32 GMT",
+      "shanghai": "2026-12-27T05:23:32+08:00",
+      "sha256": "18210233e674f441c9873c9aeb2c26cfd5353ec3358c5009771b6dd16d7d0356",
+      "bytes": 82110
+    },
+    "changedDetailFields": {}
+  }
+}
