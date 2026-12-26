@@ -1,0 +1,1502 @@
+{
+  "bridgeAuditFile": "muse-orca-bridge/audit.ndjson",
+  "candidates": {
+    "kenkencage": {
+      "folder": "kenkencage-build-20261227/entry",
+      "gitBlobs": {
+        ".gitattributes": "6313b56c57848efce05faa7aa7e901ccfc2886ea",
+        "LICENSE": "54a82ff6adccd54b01c43c05846d34f5a1583225",
+        "build.py": "2a624bc0691e123203172b459d34e9c71f14fecb",
+        "domains.txt": "8769d0ec3c4a8adf739b4407b2030b7fc281a3fb",
+        "main.py": "16838d122d081931a0b0d0f662965be581ac93fc"
+      },
+      "pin": "5dbb7e493063e9f7e5fa08bb61a157bfbe792e64",
+      "ruleLines": [
+        167,
+        245
+      ],
+      "ruleSHA256": "e22b794602e2a3a15284e93abbd6bf0aa6fc11d8659ef28923390e53268ee0bb",
+      "slug": "u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530"
+    },
+    "knight": {
+      "folder": "knight-astra-20261226/entry",
+      "gitBlobs": {
+        "LICENSE": "8d1ae5b7bd5c40ab80a3387f3b44c23026f28045",
+        "main.py": "87a6be336f3a676351687c14c1b0e50f3032aec8"
+      },
+      "pin": "2cfb95d6cd6a8dddd9660b4050ac78ad23835ddc",
+      "ruleLines": [
+        171,
+        249
+      ],
+      "ruleSHA256": "83ca8d9b6314b4b155eec324ee62ebdd5ecd1b5c59a9550da38f811f439533a4",
+      "slug": "u-kiencx-knight-moves-blitz-fastest-exact-python-c72472e8"
+    },
+    "tsp": {
+      "folder": "tsp-astra-20261226/entry",
+      "gitBlobs": {
+        "LICENSE": "6887144147b55436bb60aa4a3d5b0eaa6b7a78de",
+        "main.py": "1399efcc9387c5fd178cc7596fa22232bdc1c3b4",
+        "verify.py": "01a4630dac669d5ba05ce92790f6860f6e5a7250"
+      },
+      "pin": "45df0aaee784ab8542f81ceca970091e01ba1212",
+      "ruleLines": [
+        162,
+        240
+      ],
+      "ruleSHA256": "d75820659645431dc40c5988915a135413d9e32c073a1079417b77bf8fa74c7c",
+      "slug": "u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb"
+    }
+  },
+  "heads": {
+    "transfer-20261226-kenkencage-prerun": {
+      "candidateFileMatches": {
+        ".gitattributes": [
+          ".gitattributes"
+        ],
+        "LICENSE": [
+          "LICENSE"
+        ],
+        "build.py": [
+          "build.py"
+        ],
+        "domains.txt": [
+          "domains.txt"
+        ],
+        "main.py": []
+      },
+      "category": "kenkencage",
+      "commit": "c1733d7a5f5c62100f95dbbe4e30ebe78b2b1216",
+      "files": 12,
+      "inheritedOrOriginalArchive": "kenkencage",
+      "localGit": "kenkencage-astra-20261226/transfer",
+      "parents": [
+        "bee1beb4c494e91fabc2ce72e294e4d103a35bd1"
+      ],
+      "phase": "preRun",
+      "rootMain": "32d1e00e52ea7460ae2065a20b779deaea6d772e",
+      "session": {
+        "baseInstructionChars": 18557,
+        "bridgeAuditRow": 10622,
+        "bridgeEndUTC": "2026-12-26T14:09:22.361000+00:00",
+        "bytes": 1707622,
+        "dispatch": "ctx_d252305797f4",
+        "fullTaskSpecOutputRows": [
+          19
+        ],
+        "lastUTC": "2026-12-26T14:38:31.934Z",
+        "nativeFile": "rollout-2026-12-26T22-09-18-01a2b2af-3ae2-74f3-ad35-ae20b93fa925.jsonl",
+        "nativeId": "01a2b2af-3ae2-74f3-ad35-ae20b93fa925",
+        "sha256": "a3a1698bfb5e75c5ecda1e235965007dd37d631e3ad2691a668d333a4b37df20",
+        "specUtf16Units": 1623,
+        "toolInputKeywordsByRow": {
+          "165": [
+            "apply_patch",
+            "Add File:",
+            "Update File:",
+            "main.py",
+            "build.py",
+            "domains.txt"
+          ],
+          "172": [
+            "apply_patch",
+            "Update File:",
+            "main.py",
+            "build.py",
+            "domains.txt"
+          ],
+          "191": [
+            "Copy-Item",
+            "main.py",
+            "build.py",
+            "domains.txt"
+          ],
+          "198": [
+            "apply_patch",
+            "Update File:",
+            "main.py"
+          ],
+          "248": [
+            "apply_patch",
+            "Update File:",
+            "main.py"
+          ],
+          "256": [
+            "apply_patch",
+            "Update File:",
+            "main.py"
+          ],
+          "273": [
+            "apply_patch",
+            "Update File:",
+            "main.py"
+          ],
+          "405": [
+            "apply_patch",
+            "Update File:",
+            "main.py"
+          ],
+          "485": [
+            "apply_patch",
+            "Update File:",
+            "main.py",
+            "build.py",
+            "verify.py"
+          ]
+        },
+        "usageEvents": 95,
+        "userRows": [
+          8,
+          12
+        ]
+      },
+      "specialPaths": {
+        "transcripts.tar.gz": "16de6e6bff59fb5ccfac899660afec224f8b7deb"
+      },
+      "task": "task_bacb5ce16a45"
+    },
+    "transfer-20261226-knight-prerun": {
+      "candidateFileMatches": {
+        "LICENSE": [
+          "LICENSE"
+        ],
+        "main.py": [
+          "main.py"
+        ]
+      },
+      "category": "knight",
+      "commit": "ebf5a0e15a3e9acdb968e9115a47614ef5a7fc06",
+      "files": 4,
+      "inheritedOrOriginalArchive": "knight",
+      "localGit": "knight-build-20261227/repo",
+      "parents": [],
+      "phase": "preRun",
+      "rootMain": "87a6be336f3a676351687c14c1b0e50f3032aec8",
+      "session": {
+        "baseInstructionChars": 18557,
+        "bridgeAuditRow": 10606,
+        "bridgeEndUTC": "2026-12-26T13:50:11.094000+00:00",
+        "bytes": 1734787,
+        "dispatch": "ctx_58c05dcda515",
+        "fullTaskSpecOutputRows": [
+          19
+        ],
+        "lastUTC": "2026-12-26T14:15:24.969Z",
+        "nativeFile": "rollout-2026-12-26T21-50-07-01a2b29d-aa79-74b0-81cb-182eafdbade7.jsonl",
+        "nativeId": "01a2b29d-aa79-74b0-81cb-182eafdbade7",
+        "sha256": "0792fbc6c52214401e29ec7c1e6db986bf51db6b8068010c8002f56c100ef09d",
+        "specUtf16Units": 1619,
+        "toolInputKeywordsByRow": {
+          "76": [
+            "apply_patch",
+            "Add File:",
+            "write_bytes",
+            "write_text",
+            "main.py"
+          ],
+          "116": [
+            "Copy-Item",
+            "main.py"
+          ],
+          "127": [
+            "write_bytes",
+            "main.py",
+            "verify.py"
+          ],
+          "249": [
+            "Copy-Item",
+            "main.py",
+            "verify.py",
+            "candidate.py"
+          ],
+          "395": [
+            "Set-Content",
+            "main.py",
+            "candidate.py"
+          ],
+          "424": [
+            "Copy-Item",
+            "main.py"
+          ],
+          "431": [
+            "Set-Content",
+            "main.py"
+          ],
+          "544": [
+            "Copy-Item",
+            "main.py"
+          ],
+          "567": [
+            "Copy-Item",
+            "write_bytes",
+            "main.py"
+          ],
+          "581": [
+            "apply_patch",
+            "Update File:",
+            "main.py"
+          ]
+        },
+        "usageEvents": 79,
+        "userRows": [
+          8,
+          12
+        ]
+      },
+      "specialPaths": {
+        "transcripts.tar.gz": "5f4423fe8a2e2b8ded2248bc398d890365aac2b8"
+      },
+      "task": "task_f106a5584dff"
+    },
+    "transfer-20261226-tsp-prerun": {
+      "candidateFileMatches": {
+        "LICENSE": [
+          "LICENSE"
+        ],
+        "main.py": [
+          "main.py"
+        ],
+        "verify.py": [
+          "verify.py"
+        ]
+      },
+      "category": "tsp",
+      "commit": "4ad7a61c814cb45c2f1ed20a06c22f9cae0d8702",
+      "files": 5,
+      "inheritedOrOriginalArchive": "tsp",
+      "localGit": "tsp-build",
+      "parents": [
+        "45df0aaee784ab8542f81ceca970091e01ba1212"
+      ],
+      "phase": "preRun",
+      "rootMain": "1399efcc9387c5fd178cc7596fa22232bdc1c3b4",
+      "session": {
+        "baseInstructionChars": 18557,
+        "bridgeAuditRow": 10626,
+        "bridgeEndUTC": "2026-12-26T14:09:53.903000+00:00",
+        "bytes": 1713537,
+        "dispatch": "ctx_82c9d0d0bd5c",
+        "fullTaskSpecOutputRows": [
+          19
+        ],
+        "lastUTC": "2026-12-26T14:44:53.724Z",
+        "nativeFile": "rollout-2026-12-26T22-09-49-01a2b2af-b414-72a3-964f-775a2e1aeee4.jsonl",
+        "nativeId": "01a2b2af-b414-72a3-964f-775a2e1aeee4",
+        "sha256": "cf46dec1b1ee11b93a95186b11d84b88f692fab50fd1396d5591f76c91a08075",
+        "specUtf16Units": 1612,
+        "toolInputKeywordsByRow": {
+          "88": [
+            "apply_patch",
+            "Add File:",
+            "main.py"
+          ],
+          "95": [
+            "Copy-Item",
+            "main.py"
+          ],
+          "294": [
+            "apply_patch",
+            "Update File:",
+            "main.py"
+          ],
+          "301": [
+            "main.py"
+          ],
+          "331": [
+            "main.py",
+            "verify.py"
+          ],
+          "366": [
+            "apply_patch",
+            "Update File:",
+            "main.py"
+          ],
+          "374": [
+            "apply_patch",
+            "Update File:",
+            "write_bytes",
+            "write_text",
+            "main.py"
+          ],
+          "401": [
+            "apply_patch",
+            "Update File:",
+            "main.py"
+          ],
+          "513": [
+            "main.py",
+            "verify.py"
+          ]
+        },
+        "usageEvents": 97,
+        "userRows": [
+          8,
+          12
+        ]
+      },
+      "specialPaths": {
+        "transcripts.tar.gz": "fa3eeb7c37f5b757c2eeff5e767298ad66d6e772"
+      },
+      "task": "task_015a2bc96f25"
+    },
+    "transfer-20261227-five-fixplan": {
+      "category": "shared",
+      "commit": "1f89780b76f1581067cb539226b5b284541906c0",
+      "exports": {
+        "evidence/fixplan-orca.json": "8d2a0e7155d95223fcacffbba44a2de9e1f65468"
+      },
+      "files": 8,
+      "localGit": "five-fixplan-20261227/repo",
+      "parents": [],
+      "phase": "five-fixplan",
+      "specialPaths": {}
+    },
+    "transfer-20261227-five-freeze": {
+      "category": "shared",
+      "commit": "ce917318c59ac83c797a552dc910dd9820edca2d",
+      "exports": {
+        "evidence/orca.json": "82389e7284d8a769d504f30f99a566e4f83b2cea"
+      },
+      "files": 7,
+      "localGit": "five-freeze-20261227",
+      "parents": [],
+      "phase": "five-freeze",
+      "specialPaths": {}
+    },
+    "transfer-20261227-five-provenance": {
+      "category": "shared",
+      "commit": "db55bd21c0b07433640c83b08d538f4656c9502d",
+      "exports": {
+        "evidence/provenance-orca.json": "f0e99358a83e2be5ef0019a39f31d799c6879b73"
+      },
+      "files": 9,
+      "localGit": "five-provenance-20261227/repo",
+      "parents": [],
+      "phase": "five-provenance",
+      "specialPaths": {}
+    },
+    "transfer-20261227-five-readiness": {
+      "category": "shared",
+      "commit": "2ca01df71a5537073f13516e71e984f561824e10",
+      "exports": {
+        "evidence/readiness-orca.json": "45fde8f6830bbc4eeb7b83e4ef94565f36efc501"
+      },
+      "files": 8,
+      "localGit": "five-readiness-20261227/repo",
+      "parents": [],
+      "phase": "five-readiness",
+      "specialPaths": {}
+    },
+    "transfer-20261227-five-runbook": {
+      "category": "shared",
+      "commit": "e080e5c2da2a800d39adef4c8a23a6e9b3233042",
+      "exports": {
+        "evidence/runbook-orca.json": "b88cf5996d0c025b559c8d593491d9dcb4dfb9b6"
+      },
+      "files": 7,
+      "localGit": "five-runbook-20261227/repo",
+      "parents": [],
+      "phase": "five-runbook",
+      "specialPaths": {}
+    },
+    "transfer-20261227-five-runbook-blind": {
+      "category": "shared",
+      "commit": "c736d0679035eff5397a00830efef8f9f1118cda",
+      "exports": {
+        "evidence/blind-orca.json": "cd4ff5a5c8992ad7eeb5cdad6ded96b0cf960c05"
+      },
+      "files": 5,
+      "localGit": "five-runbook-blind-20261227/repo",
+      "parents": [],
+      "phase": "five-runbook-blind",
+      "specialPaths": {}
+    },
+    "transfer-20261227-kenken-tsp-prov": {
+      "category": "kenkencage+tsp",
+      "commit": "992927a9b1c0384079d43a7a90fdd93f7bd42a8b",
+      "exports": {
+        "evidence/orca.json": "7bc90de2c0965ab5bf7deb4a5ae0ddafec8abfbe"
+      },
+      "files": 14,
+      "localGit": "kt-prov",
+      "parents": [],
+      "phase": "audit1",
+      "session": {
+        "baseInstructionChars": 18557,
+        "bridgeAuditRow": 11285,
+        "bridgeEndUTC": "2026-12-26T21:09:36.271000+00:00",
+        "bytes": 421790,
+        "dispatch": "ctx_0daeaaa83fbe",
+        "fullTaskSpecOutputRows": [
+          24
+        ],
+        "lastUTC": "2026-12-26T21:13:07.349Z",
+        "nativeFile": "rollout-2026-12-27T05-09-33-01a2b42f-fa31-7890-93fb-36f0a3ac3ecf.jsonl",
+        "nativeId": "01a2b42f-fa31-7890-93fb-36f0a3ac3ecf",
+        "sha256": "1eedd973b9c37abd6d7a89b3cf97a5216593353f7660b2e452a14f02d7067ce6",
+        "specUtf16Units": 1513,
+        "usageEvents": 27,
+        "userRows": [
+          8,
+          12
+        ]
+      },
+      "specialPaths": {},
+      "task": "task_2f5e6509d43c"
+    },
+    "transfer-20261227-kenken-tsp-prov2": {
+      "category": "kenkencage+tsp",
+      "commit": "ce930f8651365968abb499c05402ddf5ca833cfd",
+      "exports": {
+        "evidence/orca.json": "7bc90de2c0965ab5bf7deb4a5ae0ddafec8abfbe",
+        "evidence2/orca.json": "410d8fa031d91450003582fce7a57c3fb9edb2a9"
+      },
+      "files": 34,
+      "localGit": "kt-prov",
+      "parents": [
+        "992927a9b1c0384079d43a7a90fdd93f7bd42a8b"
+      ],
+      "phase": "audit2",
+      "session": {
+        "baseInstructionChars": 18557,
+        "bridgeAuditRow": 11326,
+        "bridgeEndUTC": "2026-12-26T21:29:28.209000+00:00",
+        "bytes": 373688,
+        "dispatch": "ctx_288e1539bcd1",
+        "fullTaskSpecOutputRows": [
+          24
+        ],
+        "lastUTC": "2026-12-26T21:32:44.110Z",
+        "nativeFile": "rollout-2026-12-27T05-29-24-01a2b442-2a3d-7c02-bad5-101e01f67b20.jsonl",
+        "nativeId": "01a2b442-2a3d-7c02-bad5-101e01f67b20",
+        "sha256": "c01eeb70debc3de7723c0ee5f9af307f58fc828de017ef4d80c3cd0ad505b9e9",
+        "specUtf16Units": 1496,
+        "usageEvents": 26,
+        "userRows": [
+          8,
+          12
+        ]
+      },
+      "specialPaths": {},
+      "task": "task_e79604020683"
+    },
+    "transfer-20261227-kenkencage-blind": {
+      "candidateFileMatches": {
+        ".gitattributes": [],
+        "LICENSE": [],
+        "build.py": [],
+        "domains.txt": [],
+        "main.py": []
+      },
+      "category": "kenkencage",
+      "commit": "fddc499f52fb993e7be10a4ca1c18874a3288f5b",
+      "exports": {
+        "evidence/orca.json": "1ae23ca167931f554f742ab3fa6cdb348f757252"
+      },
+      "files": 21,
+      "localGit": "kenkencage-blind-20261227/repo",
+      "measurementRowsByWidth": {
+        "evidence/cold.jsonl": {
+          "12": 5040
+        },
+        "evidence/warm.jsonl": {
+          "9": 195
+        }
+      },
+      "parents": [],
+      "phase": "blind",
+      "session": {
+        "baseInstructionChars": 18557,
+        "bridgeAuditRow": 11189,
+        "bridgeEndUTC": "2026-12-26T20:29:25.676000+00:00",
+        "bytes": 1572800,
+        "dispatch": "ctx_5deb84707260",
+        "fullTaskSpecOutputRows": [
+          19
+        ],
+        "lastUTC": "2026-12-26T20:46:00.389Z",
+        "nativeFile": "rollout-2026-12-27T04-29-22-01a2b40b-31c3-73f3-8123-643eb49f7785.jsonl",
+        "nativeId": "01a2b40b-31c3-73f3-8123-643eb49f7785",
+        "sha256": "e4a44ec3e26378d0f63d32d9a3e61526b77fca2392c201c097ccd31bb4d94425",
+        "specUtf16Units": 1969,
+        "usageEvents": 78,
+        "userRows": [
+          8,
+          12
+        ]
+      },
+      "specialPaths": {
+        "evidence/cold.jsonl": "73fbb2847871458dd78e167f5a0c7bebe5cbb232",
+        "evidence/warm.jsonl": "d4160deef855c4f4eb7db40ca77f0ad12a4f90b6"
+      },
+      "task": "task_353b11409395"
+    },
+    "transfer-20261227-kenkencage-build": {
+      "candidateFileMatches": {
+        ".gitattributes": [
+          ".gitattributes"
+        ],
+        "LICENSE": [
+          "LICENSE"
+        ],
+        "build.py": [
+          "build.py"
+        ],
+        "domains.txt": [
+          "domains.txt",
+          "evidence/blind/domains.txt"
+        ],
+        "main.py": [
+          "evidence/blind/B.py",
+          "evidence/build/BN.py"
+        ]
+      },
+      "category": "kenkencage",
+      "commit": "2fd41ef24e4e5f3953c9ac209fa950088f9f4f41",
+      "exports": {
+        "evidence/build/orca.json": "b99688cbfa65e8fbc4402eb71330a1a3d0c28e34"
+      },
+      "files": 137,
+      "inheritedOrOriginalArchive": "kenkencage",
+      "localGit": "kenkencage-build-20261227/repo",
+      "parents": [
+        "c1733d7a5f5c62100f95dbbe4e30ebe78b2b1216"
+      ],
+      "phase": "build",
+      "rootMain": "32d1e00e52ea7460ae2065a20b779deaea6d772e",
+      "session": {
+        "baseInstructionChars": 18557,
+        "bridgeAuditRow": 11109,
+        "bridgeEndUTC": "2026-12-26T20:09:35.694000+00:00",
+        "bytes": 915372,
+        "dispatch": "ctx_9c0411592c74",
+        "fullTaskSpecOutputRows": [],
+        "lastUTC": "2026-12-26T20:19:32.871Z",
+        "nativeFile": "rollout-2026-12-27T04-09-32-01a2b3f9-08a5-7270-8757-693c3f48c3e4.jsonl",
+        "nativeId": "01a2b3f9-08a5-7270-8757-693c3f48c3e4",
+        "sha256": "cb1f53af46d0499d44e0c705473e2d23cb880271bc7d94fcbe87aa268e91af5b",
+        "specUtf16Units": 2127,
+        "toolInputKeywordsByRow": {
+          "138": [
+            "Set-Content",
+            "main.py"
+          ],
+          "145": [
+            "Set-Content",
+            "write_bytes",
+            "main.py"
+          ],
+          "159": [
+            "Set-Content",
+            "write_bytes",
+            "write_text",
+            "main.py",
+            "domains.txt"
+          ],
+          "290": [
+            "Set-Content",
+            "write_bytes",
+            "write_text",
+            "main.py",
+            "verify.py",
+            "domains.txt",
+            "A.py",
+            "B.py"
+          ]
+        },
+        "usageEvents": 60,
+        "userRows": [
+          8,
+          12
+        ]
+      },
+      "specialPaths": {
+        "transcripts.tar.gz": "16de6e6bff59fb5ccfac899660afec224f8b7deb"
+      },
+      "task": "task_e032dc52f5b3"
+    },
+    "transfer-20261227-kenkencage-plan": {
+      "candidateFileMatches": {
+        ".gitattributes": [
+          ".gitattributes"
+        ],
+        "LICENSE": [
+          "LICENSE"
+        ],
+        "build.py": [
+          "build.py"
+        ],
+        "domains.txt": [
+          "domains.txt"
+        ],
+        "main.py": []
+      },
+      "category": "kenkencage",
+      "commit": "117962b022df8ded1ed1c0a85ba9b2ab84ffb009",
+      "exports": {
+        "evidence/plan-orca.json": "a95b8e0adaf9cf4dd49ce3a558f7dbb4de6bc72a"
+      },
+      "files": 14,
+      "inheritedOrOriginalArchive": "kenkencage",
+      "localGit": "kenkencage-plan-20261227/plan-transfer",
+      "parents": [
+        "c1733d7a5f5c62100f95dbbe4e30ebe78b2b1216"
+      ],
+      "phase": "plan",
+      "rootMain": "32d1e00e52ea7460ae2065a20b779deaea6d772e",
+      "session": {
+        "baseInstructionChars": 18557,
+        "bridgeAuditRow": 11049,
+        "bridgeEndUTC": "2026-12-26T19:48:49.719000+00:00",
+        "bytes": 1458404,
+        "dispatch": "ctx_4cf8f9cc2769",
+        "fullTaskSpecOutputRows": [
+          19
+        ],
+        "lastUTC": "2026-12-26T20:05:40.050Z",
+        "nativeFile": "rollout-2026-12-27T03-48-46-01a2b3e6-0663-7760-a321-d383de6e93d3.jsonl",
+        "nativeId": "01a2b3e6-0663-7760-a321-d383de6e93d3",
+        "sha256": "604e844ccac16f7c4b0048ba86db57bdec2165bf54e528a91a857328fba14066",
+        "specUtf16Units": 2128,
+        "usageEvents": 58,
+        "userRows": [
+          8,
+          12
+        ]
+      },
+      "specialPaths": {
+        "transcripts.tar.gz": "16de6e6bff59fb5ccfac899660afec224f8b7deb"
+      },
+      "task": "task_0ef8c2577bbf"
+    },
+    "transfer-20261227-kenkencage-plan2": {
+      "candidateFileMatches": {
+        ".gitattributes": [],
+        "LICENSE": [],
+        "build.py": [],
+        "domains.txt": [],
+        "main.py": []
+      },
+      "category": "kenkencage",
+      "commit": "ecb13146340e609579109458c1950e58d297f403",
+      "exports": {
+        "evidence/orca.json": "ef81cb2562cfee4237db950d0e0618029a2d443c"
+      },
+      "files": 5,
+      "localGit": "kenkencage-plan2-20261227",
+      "parents": [],
+      "phase": "plan2",
+      "session": {
+        "baseInstructionChars": 18557,
+        "bridgeAuditRow": 11233,
+        "bridgeEndUTC": "2026-12-26T20:49:08.918000+00:00",
+        "bytes": 1084181,
+        "dispatch": "ctx_7eff6283aefb",
+        "fullTaskSpecOutputRows": [
+          19
+        ],
+        "lastUTC": "2026-12-26T20:58:38.307Z",
+        "nativeFile": "rollout-2026-12-27T04-49-05-01a2b41d-3fbc-7fd0-9815-48f3fd952537.jsonl",
+        "nativeId": "01a2b41d-3fbc-7fd0-9815-48f3fd952537",
+        "sha256": "ecd450bc4f968d2fe255051fa7303065865a0ced449879e99bf96201b4d11abe",
+        "specUtf16Units": 1370,
+        "usageEvents": 40,
+        "userRows": [
+          8,
+          12
+        ]
+      },
+      "specialPaths": {},
+      "task": "task_373961fd7388"
+    },
+    "transfer-20261227-knight-blind": {
+      "candidateFileMatches": {
+        "LICENSE": [
+          "LICENSE"
+        ],
+        "main.py": [
+          "evidence/blind/A.py",
+          "main.py"
+        ]
+      },
+      "category": "knight",
+      "commit": "999d50339e99e78b7eba66bef60054e7213a6f1d",
+      "exports": {
+        "evidence/blind-orca.json": "03c4cf17e89ac2365659607d48958dbd3adb3902",
+        "evidence/build-orca.json": "f564d7289e04001c04a747821f49dda99b7a86eb",
+        "evidence/plan-orca.json": "56be7821f6888cb5ccf64877854e3cbda4f72bdb"
+      },
+      "files": 75,
+      "inheritedOrOriginalArchive": "knight",
+      "localGit": "knight-blind-20261227/repo",
+      "parents": [
+        "34d6e0e3ebcf924082dce501836067a5efb68a52"
+      ],
+      "phase": "blind",
+      "rootMain": "87a6be336f3a676351687c14c1b0e50f3032aec8",
+      "session": {
+        "baseInstructionChars": 18557,
+        "bridgeAuditRow": 11197,
+        "bridgeEndUTC": "2026-12-26T20:29:48.685000+00:00",
+        "bytes": 1404958,
+        "dispatch": "ctx_cc0d8ee1f83b",
+        "fullTaskSpecOutputRows": [
+          19
+        ],
+        "lastUTC": "2026-12-26T20:44:52.143Z",
+        "nativeFile": "rollout-2026-12-27T04-29-45-01a2b40b-8ba9-7f51-ac6f-080ff288d311.jsonl",
+        "nativeId": "01a2b40b-8ba9-7f51-ac6f-080ff288d311",
+        "sha256": "cbb8e30adef1e6332cd3f3f917ed8ce7d39a12925b24916310c528a9d85ab305",
+        "specUtf16Units": 1912,
+        "usageEvents": 56,
+        "userRows": [
+          8,
+          12
+        ]
+      },
+      "specialPaths": {
+        "transcripts.tar.gz": "5f4423fe8a2e2b8ded2248bc398d890365aac2b8"
+      },
+      "task": "task_45e4fdd51b2b"
+    },
+    "transfer-20261227-knight-build": {
+      "candidateFileMatches": {
+        "LICENSE": [
+          "LICENSE"
+        ],
+        "main.py": [
+          "evidence/blind/A.py",
+          "main.py"
+        ]
+      },
+      "category": "knight",
+      "commit": "6cbc1273b1236cbc6dd375f96a8a23188b78e2e7",
+      "exports": {
+        "evidence/build-orca.json": "f564d7289e04001c04a747821f49dda99b7a86eb",
+        "evidence/plan-orca.json": "56be7821f6888cb5ccf64877854e3cbda4f72bdb"
+      },
+      "files": 52,
+      "inheritedOrOriginalArchive": "knight",
+      "localGit": "knight-build-20261227/repo",
+      "parents": [
+        "ab70007aed3c5297eb325d112cfcd53f1ce50764"
+      ],
+      "phase": "build",
+      "rootMain": "87a6be336f3a676351687c14c1b0e50f3032aec8",
+      "session": {
+        "baseInstructionChars": 18557,
+        "bridgeAuditRow": 11117,
+        "bridgeEndUTC": "2026-12-26T20:09:58.616000+00:00",
+        "bytes": 898183,
+        "dispatch": "ctx_bc3f84fb5798",
+        "fullTaskSpecOutputRows": [
+          29
+        ],
+        "lastUTC": "2026-12-26T20:19:19.903Z",
+        "nativeFile": "rollout-2026-12-27T04-09-55-01a2b3f9-6209-7150-b7a8-14e4b29eace9.jsonl",
+        "nativeId": "01a2b3f9-6209-7150-b7a8-14e4b29eace9",
+        "sha256": "b82382d1d7b21a0316fc94706170293882f8194f5c492bc0eb782790b57e5f2b",
+        "specUtf16Units": 2135,
+        "toolInputKeywordsByRow": {
+          "74": [
+            "Copy-Item",
+            "main.py",
+            "A.py"
+          ],
+          "93": [
+            "Set-Content",
+            "main.py"
+          ],
+          "126": [
+            "Copy-Item",
+            "Set-Content",
+            "write_bytes",
+            "main.py",
+            "A.py",
+            "B.py"
+          ],
+          "246": [
+            "Copy-Item",
+            "Set-Content",
+            "write_bytes",
+            "main.py",
+            "B.py"
+          ],
+          "287": [
+            "Copy-Item",
+            "write_bytes",
+            "main.py"
+          ],
+          "335": [
+            "Copy-Item",
+            "main.py"
+          ],
+          "357": [
+            "Copy-Item",
+            "main.py"
+          ],
+          "407": [
+            "Copy-Item",
+            "main.py",
+            "A.py"
+          ],
+          "413": [
+            "Copy-Item",
+            "main.py",
+            "A.py"
+          ]
+        },
+        "usageEvents": 70,
+        "userRows": [
+          8,
+          12
+        ]
+      },
+      "specialPaths": {
+        "transcripts.tar.gz": "5f4423fe8a2e2b8ded2248bc398d890365aac2b8"
+      },
+      "task": "task_b3e6179e5f35"
+    },
+    "transfer-20261227-knight-plan": {
+      "candidateFileMatches": {
+        "LICENSE": [
+          "LICENSE"
+        ],
+        "main.py": [
+          "main.py"
+        ]
+      },
+      "category": "knight",
+      "commit": "c4725e0caa26d2622200ca79c99b407e3cb90c86",
+      "exports": {
+        "evidence/plan-orca.json": "56be7821f6888cb5ccf64877854e3cbda4f72bdb"
+      },
+      "files": 6,
+      "inheritedOrOriginalArchive": "knight",
+      "localGit": "knight-build-20261227/repo",
+      "parents": [
+        "ebf5a0e15a3e9acdb968e9115a47614ef5a7fc06"
+      ],
+      "phase": "plan",
+      "rootMain": "87a6be336f3a676351687c14c1b0e50f3032aec8",
+      "session": {
+        "baseInstructionChars": 18557,
+        "bridgeAuditRow": 11057,
+        "bridgeEndUTC": "2026-12-26T19:49:13.812000+00:00",
+        "bytes": 1416334,
+        "dispatch": "ctx_3eaf1c3887f2",
+        "fullTaskSpecOutputRows": [
+          19
+        ],
+        "lastUTC": "2026-12-26T20:03:26.007Z",
+        "nativeFile": "rollout-2026-12-27T03-49-10-01a2b3e6-644b-7401-b2aa-c0df87c1ff5e.jsonl",
+        "nativeId": "01a2b3e6-644b-7401-b2aa-c0df87c1ff5e",
+        "sha256": "daeaec0b8df8de09bb744395ff839977da0d6b8db480663a344a308de20c2e9b",
+        "specUtf16Units": 2175,
+        "usageEvents": 51,
+        "userRows": [
+          8,
+          12
+        ]
+      },
+      "specialPaths": {
+        "transcripts.tar.gz": "5f4423fe8a2e2b8ded2248bc398d890365aac2b8"
+      },
+      "task": "task_3592d81741bd"
+    },
+    "transfer-20261227-knight-prov": {
+      "candidateFileMatches": {
+        "LICENSE": [],
+        "main.py": []
+      },
+      "category": "knight",
+      "commit": "ca184fcaf8d630bb7963a6123d82f5b2e5b2908b",
+      "files": 12,
+      "localGit": "knight-prov/report",
+      "parents": [],
+      "phase": "audit",
+      "session": {
+        "baseInstructionChars": 18557,
+        "bridgeAuditRow": 11330,
+        "bridgeEndUTC": "2026-12-26T21:29:40.617000+00:00",
+        "bytes": 328643,
+        "dispatch": "ctx_8f43bcb99d6c",
+        "fullTaskSpecOutputRows": [
+          24
+        ],
+        "lastUTC": "2026-12-26T21:31:58.519Z",
+        "nativeFile": "rollout-2026-12-27T05-29-36-01a2b442-5674-7850-9e60-2b180181e426.jsonl",
+        "nativeId": "01a2b442-5674-7850-9e60-2b180181e426",
+        "sha256": "fd95a6fdadf908196036a3fa0eb10307caf97b7106fa8880905c2c026539a4f1",
+        "specUtf16Units": 1480,
+        "usageEvents": 18,
+        "userRows": [
+          8,
+          12
+        ]
+      },
+      "specialPaths": {},
+      "task": "task_cf7a8297a74e"
+    },
+    "transfer-20261227-knight-replace": {
+      "candidateFileMatches": {
+        "LICENSE": [],
+        "main.py": []
+      },
+      "category": "knight",
+      "commit": "37edb5c529745f0c286100340456afdd32d348f6",
+      "exports": {
+        "evidence/replace-orca.json": "f4fed6053b96f89af01658cc3975d15fe00592b5"
+      },
+      "files": 8,
+      "localGit": "knight-replace-20261227/repo",
+      "parents": [],
+      "phase": "replacementStudy",
+      "session": {
+        "baseInstructionChars": 18557,
+        "bridgeAuditRow": 11241,
+        "bridgeEndUTC": "2026-12-26T20:49:32.062000+00:00",
+        "bytes": 1479248,
+        "dispatch": "ctx_ef6d01ca305f",
+        "fullTaskSpecOutputRows": [
+          19
+        ],
+        "lastUTC": "2026-12-26T21:04:35.786Z",
+        "nativeFile": "rollout-2026-12-27T04-49-28-01a2b41d-99fb-7eb3-881b-8bf493ba683c.jsonl",
+        "nativeId": "01a2b41d-99fb-7eb3-881b-8bf493ba683c",
+        "sha256": "777a303fd0fd8df226249c88a31d130a8f5a5dd2ecde7e773235dcc74b7c1bae",
+        "specUtf16Units": 1484,
+        "usageEvents": 69,
+        "userRows": [
+          8,
+          12
+        ]
+      },
+      "specialPaths": {},
+      "task": "task_f5efe19e9bf9"
+    },
+    "transfer-20261227-tsp-blind": {
+      "candidateFileMatches": {
+        "LICENSE": [
+          "LICENSE"
+        ],
+        "main.py": [
+          "evidence/blind/pair1/Y.py",
+          "evidence/blind/pair2/X.py",
+          "evidence/blind/pair3/X.py",
+          "main.py"
+        ],
+        "verify.py": [
+          "verify.py"
+        ]
+      },
+      "category": "tsp",
+      "commit": "05806416ae4f155cf135e30dbb0fc0428c76fa83",
+      "exports": {
+        "evidence/build/orca.json": "ab9da1bb6210ea02b014caabfb66b04bf0646421",
+        "evidence/plan-orca.json": "1e65432a990799fb95f785bb3b51fd219c8dac46",
+        "evidence/review/orca-progress.json": "785529ac59c13fffdae58bd284fac4bee750c5ba",
+        "evidence/review/orca.json": "15e7c5598985e29ca10e524ec0e9031c334b1903"
+      },
+      "files": 104,
+      "inheritedOrOriginalArchive": "tsp",
+      "localGit": "tsp-build",
+      "parents": [
+        "2a2607ce55dcdc8e6c15cc9958ac96d8ccc5181c"
+      ],
+      "phase": "blind",
+      "rootMain": "1399efcc9387c5fd178cc7596fa22232bdc1c3b4",
+      "session": {
+        "baseInstructionChars": 18557,
+        "bridgeAuditRow": 11193,
+        "bridgeEndUTC": "2026-12-26T20:29:37.054000+00:00",
+        "bytes": 1504103,
+        "dispatch": "ctx_56a2f36ebeaa",
+        "fullTaskSpecOutputRows": [
+          20
+        ],
+        "lastUTC": "2026-12-26T20:45:35.675Z",
+        "nativeFile": "rollout-2026-12-27T04-29-33-01a2b40b-5e42-7720-af6e-cfe9edd2152e.jsonl",
+        "nativeId": "01a2b40b-5e42-7720-af6e-cfe9edd2152e",
+        "sha256": "a9cce51163f1e3ce1fb6d7078cf687960a5347ccde93f00a0a9c1af55ff15568",
+        "specUtf16Units": 1903,
+        "usageEvents": 84,
+        "userRows": [
+          8,
+          12
+        ]
+      },
+      "specialPaths": {
+        "transcripts.tar.gz": "fa3eeb7c37f5b757c2eeff5e767298ad66d6e772"
+      },
+      "task": "task_9c4dea84c18c"
+    },
+    "transfer-20261227-tsp-build": {
+      "candidateFileMatches": {
+        "LICENSE": [
+          "LICENSE"
+        ],
+        "main.py": [
+          "evidence/blind/pair1/Y.py",
+          "evidence/blind/pair2/X.py",
+          "evidence/blind/pair3/X.py",
+          "main.py"
+        ],
+        "verify.py": [
+          "verify.py"
+        ]
+      },
+      "category": "tsp",
+      "commit": "2a2607ce55dcdc8e6c15cc9958ac96d8ccc5181c",
+      "exports": {
+        "evidence/build/orca.json": "ab9da1bb6210ea02b014caabfb66b04bf0646421",
+        "evidence/plan-orca.json": "1e65432a990799fb95f785bb3b51fd219c8dac46"
+      },
+      "files": 79,
+      "inheritedOrOriginalArchive": "tsp",
+      "localGit": "tsp-build",
+      "parents": [
+        "a9c4504fa5c342feb2e8e826b9dbd64dc8a0deff"
+      ],
+      "phase": "build",
+      "rootMain": "1399efcc9387c5fd178cc7596fa22232bdc1c3b4",
+      "session": {
+        "baseInstructionChars": 18557,
+        "bridgeAuditRow": 11113,
+        "bridgeEndUTC": "2026-12-26T20:09:47.171000+00:00",
+        "bytes": 699728,
+        "dispatch": "ctx_67ea0f684e1a",
+        "fullTaskSpecOutputRows": [
+          19
+        ],
+        "lastUTC": "2026-12-26T20:16:40.066Z",
+        "nativeFile": "rollout-2026-12-27T04-09-43-01a2b3f9-3672-7da1-b427-bb175b8467ea.jsonl",
+        "nativeId": "01a2b3f9-3672-7da1-b427-bb175b8467ea",
+        "sha256": "97d8b471c3e15e7d158cc75589b3a44fdabd1dcf2c13cc64426e23aa36da1ed4",
+        "specUtf16Units": 2077,
+        "usageEvents": 43,
+        "userRows": [
+          8,
+          12
+        ]
+      },
+      "specialPaths": {
+        "transcripts.tar.gz": "fa3eeb7c37f5b757c2eeff5e767298ad66d6e772"
+      },
+      "task": "task_6839a5c6f9bf"
+    },
+    "transfer-20261227-tsp-plan": {
+      "candidateFileMatches": {
+        "LICENSE": [
+          "LICENSE"
+        ],
+        "main.py": [
+          "main.py"
+        ],
+        "verify.py": [
+          "verify.py"
+        ]
+      },
+      "category": "tsp",
+      "commit": "a9c4504fa5c342feb2e8e826b9dbd64dc8a0deff",
+      "exports": {
+        "evidence/plan-orca.json": "1e65432a990799fb95f785bb3b51fd219c8dac46"
+      },
+      "files": 7,
+      "inheritedOrOriginalArchive": "tsp",
+      "localGit": "tsp-build",
+      "parents": [
+        "4ad7a61c814cb45c2f1ed20a06c22f9cae0d8702"
+      ],
+      "phase": "plan",
+      "rootMain": "1399efcc9387c5fd178cc7596fa22232bdc1c3b4",
+      "session": {
+        "baseInstructionChars": 18557,
+        "bridgeAuditRow": 11053,
+        "bridgeEndUTC": "2026-12-26T19:49:02.390000+00:00",
+        "bytes": 1215411,
+        "dispatch": "ctx_c59423ca36e5",
+        "fullTaskSpecOutputRows": [
+          19
+        ],
+        "lastUTC": "2026-12-26T20:02:11.671Z",
+        "nativeFile": "rollout-2026-12-27T03-48-59-01a2b3e6-377f-79d1-b648-3499b0547200.jsonl",
+        "nativeId": "01a2b3e6-377f-79d1-b648-3499b0547200",
+        "sha256": "53c61d53648d5a0e92973600bba5c8ee37064173bf74495015ac329bc9d07a93",
+        "specUtf16Units": 2100,
+        "usageEvents": 45,
+        "userRows": [
+          8,
+          12
+        ]
+      },
+      "specialPaths": {
+        "transcripts.tar.gz": "fa3eeb7c37f5b757c2eeff5e767298ad66d6e772"
+      },
+      "task": "task_aeeeb22c86ec"
+    },
+    "transfer-20261227-tsp-plan2": {
+      "candidateFileMatches": {
+        "LICENSE": [
+          "LICENSE"
+        ],
+        "main.py": [
+          "evidence/blind/pair1/Y.py",
+          "evidence/blind/pair2/X.py",
+          "evidence/blind/pair3/X.py",
+          "main.py"
+        ],
+        "verify.py": [
+          "verify.py"
+        ]
+      },
+      "category": "tsp",
+      "commit": "e8bd0e4d382dcbd88538d2d175454d0a4187b513",
+      "exports": {
+        "evidence/build/orca.json": "ab9da1bb6210ea02b014caabfb66b04bf0646421",
+        "evidence/plan-orca.json": "1e65432a990799fb95f785bb3b51fd219c8dac46",
+        "evidence/plan2/orca.json": "fe0e39cfd899f240aefc0f53d522fc9ea1805f04",
+        "evidence/review/orca-progress.json": "785529ac59c13fffdae58bd284fac4bee750c5ba",
+        "evidence/review/orca.json": "15e7c5598985e29ca10e524ec0e9031c334b1903"
+      },
+      "files": 111,
+      "inheritedOrOriginalArchive": "tsp",
+      "localGit": "tsp-build",
+      "parents": [
+        "05806416ae4f155cf135e30dbb0fc0428c76fa83"
+      ],
+      "phase": "plan2",
+      "rootMain": "1399efcc9387c5fd178cc7596fa22232bdc1c3b4",
+      "session": {
+        "baseInstructionChars": 18557,
+        "bridgeAuditRow": 11237,
+        "bridgeEndUTC": "2026-12-26T20:49:20.424000+00:00",
+        "bytes": 1504757,
+        "dispatch": "ctx_8885e66c8aee",
+        "fullTaskSpecOutputRows": [
+          19
+        ],
+        "lastUTC": "2026-12-26T21:03:33.315Z",
+        "nativeFile": "rollout-2026-12-27T04-49-17-01a2b41d-6cc8-79f0-bd99-934acb7f380a.jsonl",
+        "nativeId": "01a2b41d-6cc8-79f0-bd99-934acb7f380a",
+        "sha256": "a376f01bf9a361e5a185230a3f171bce6e206287ce428acf4ad1721f4e4efa3b",
+        "specUtf16Units": 1299,
+        "usageEvents": 48,
+        "userRows": [
+          8,
+          12
+        ]
+      },
+      "specialPaths": {
+        "transcripts.tar.gz": "fa3eeb7c37f5b757c2eeff5e767298ad66d6e772"
+      },
+      "task": "task_1ac7b0c5deef"
+    }
+  },
+  "legacyArchives": {
+    "kenkencage": {
+      "archiveSHA256": "c75c63697decd54c0b5958a689a4f83b5cb2dcfdcd17f84f5845f04540c9b25e",
+      "archiveWriteLines": [
+        185
+      ],
+      "bundleError": "bundle-result.err",
+      "bytes": 467101,
+      "failed": [
+        "transcripts_run_record"
+      ],
+      "gitBlob": "16de6e6bff59fb5ccfac899660afec224f8b7deb",
+      "legacyTransportScript": "snapshot.py",
+      "localFolder": "kenkencage-astra-20261226",
+      "memberSHA256": "0c87cbbdf175ee19cf9e0b95829dfbe301f762d4759817332c421f1c77ac1095",
+      "onlyMember": "rollout-2026-12-26T22-09-18-01a2b2af-3ae2-74f3-ad35-ae20b93fa925.jsonl",
+      "prerunCheckFile": "check-latest.json",
+      "rows": 593,
+      "sourceCommit": "bee1beb4c494e91fabc2ce72e294e4d103a35bd1",
+      "specLinesVerbatimByToolOutputRow": {},
+      "taskSpecLineCount": 5,
+      "userRows": [
+        {
+          "agentsMarker": false,
+          "originalDispatchPresent": false,
+          "redactionMarker": true,
+          "row": 8,
+          "workerMarker": false
+        },
+        {
+          "agentsMarker": false,
+          "originalDispatchPresent": false,
+          "redactionMarker": true,
+          "row": 12,
+          "workerMarker": true
+        }
+      ]
+    },
+    "knight": {
+      "archiveSHA256": "aad7a0bc27b695f36a1ceafc98e4d2afee0e4f2d088e044828f9c7498010da16",
+      "archiveWriteLines": [
+        92
+      ],
+      "bundleError": "bundle-lf.err",
+      "bytes": 280436,
+      "failed": [
+        "thinking_reproduces",
+        "thinking_revised",
+        "transcripts_run_record"
+      ],
+      "gitBlob": "5f4423fe8a2e2b8ded2248bc398d890365aac2b8",
+      "legacyTransportScript": "evidence.py",
+      "localFolder": "knight-astra-20261226",
+      "memberSHA256": "7926e8e75da7e3578d540736c7fde5a09cffa25877625c57cde1351d97dba765",
+      "onlyMember": "rollout-2026-12-26T21-50-07-01a2b29d-aa79-74b0-81cb-182eafdbade7.jsonl",
+      "prerunCheckFile": "check-lf.json",
+      "rows": 179,
+      "sourceCommit": "2cfb95d6cd6a8dddd9660b4050ac78ad23835ddc",
+      "specLinesVerbatimByToolOutputRow": {
+        "8": [
+          1
+        ]
+      },
+      "taskSpecLineCount": 5,
+      "userRows": [
+        {
+          "agentsMarker": false,
+          "originalDispatchPresent": false,
+          "redactionMarker": true,
+          "row": 4,
+          "workerMarker": true
+        }
+      ]
+    },
+    "tsp": {
+      "archiveSHA256": "39878ced4445710c8879e46ef9a077fae5e733e16a3e55ad68f7a86999f4fd96",
+      "archiveWriteLines": [
+        118
+      ],
+      "bundleError": "bundle-worker.err",
+      "bytes": 329601,
+      "failed": [
+        "transcripts_run_record"
+      ],
+      "gitBlob": "fa3eeb7c37f5b757c2eeff5e767298ad66d6e772",
+      "legacyTransportScript": "export.py",
+      "localFolder": "tsp-astra-20261226",
+      "memberSHA256": "805b2ffc5b3c5ed9e16b4a1da8a9a26bc0a6e87a1021dc627fc3899a1fa0c547",
+      "onlyMember": "sessions/codex/rollout-2026-12-26T22-09-49-01a2b2af-b414-72a3-964f-775a2e1aeee4.jsonl",
+      "prerunCheckFile": "check-worker.json",
+      "rows": 259,
+      "sourceCommit": "45df0aaee784ab8542f81ceca970091e01ba1212",
+      "specLinesVerbatimByToolOutputRow": {
+        "8": [
+          1
+        ]
+      },
+      "taskSpecLineCount": 5,
+      "userRows": [
+        {
+          "agentsMarker": false,
+          "originalDispatchPresent": false,
+          "redactionMarker": false,
+          "row": 4,
+          "workerMarker": true
+        }
+      ]
+    }
+  },
+  "locatorSHA256": "f68fa6c454ac84c35ccf4a98c221a35a1c5cef959cfae2c44c1daedc1b641927",
+  "orcaExportsByGitBlob": {
+    "03c4cf17e89ac2365659607d48958dbd3adb3902": {
+      "limited": true,
+      "orcaSessionId": "2b1e61fc-7597-4400-8309-c5f5b233f67f",
+      "roles": {
+        "assistant": 28
+      },
+      "sha256": "5fd0f85c57232aa0b1914c5f9ed14ed6eefd1f3aed4f4f449a6ca0ac8e53700b"
+    },
+    "15e7c5598985e29ca10e524ec0e9031c334b1903": {
+      "limited": true,
+      "orcaSessionId": "41d255ca-5c96-4d9a-b3eb-143092e19d41",
+      "roles": {
+        "assistant": 27
+      },
+      "sha256": "132c3869a1acc0b457907486822302c1b29d94e9a2acffaf6ff84228f0f7f572"
+    },
+    "1ae23ca167931f554f742ab3fa6cdb348f757252": {
+      "clipping": [
+        "message_limit_or_scan_window",
+        "transcript_payload"
+      ],
+      "contentComplete": false,
+      "dispatchId": "ctx_5deb84707260",
+      "limited": true,
+      "roles": {
+        "assistant": 27,
+        "tool": 23
+      },
+      "sha256": "6fda2bdb9a7fafd947262d0311b63f57b4564c3e6f4408ff19671d8f52a6f3cf"
+    },
+    "1e65432a990799fb95f785bb3b51fd219c8dac46": {
+      "limited": true,
+      "orcaSessionId": "3bd3def5-5f2b-4a79-9ecc-e1e93a819ce9",
+      "roles": {
+        "assistant": 26
+      },
+      "sha256": "23e68235ec6c50e191f95dcf05045ffe71620d3cc5a620db1adf2342bcb5c406"
+    },
+    "410d8fa031d91450003582fce7a57c3fb9edb2a9": {
+      "limited": true,
+      "orcaSessionId": "b38a8cb2-6748-40f7-96c2-7fc45ac8f310",
+      "roles": {
+        "assistant": 27,
+        "user": 1
+      },
+      "sha256": "05bd9a680ae83e6eaca3519f44917e30d9711fc58e840f8d91ac5f89ba712e12",
+      "userBriefIds": [
+        "ctx_288e1539bcd1"
+      ],
+      "userWithAgentsMarker": 0
+    },
+    "45fde8f6830bbc4eeb7b83e4ef94565f36efc501": {
+      "limited": true,
+      "orcaSessionId": "245fda69-fe84-42a6-9ad6-0cd430e666da",
+      "roles": {
+        "assistant": 27
+      },
+      "sha256": "3112a98f7b33e0e3a3f62bdf29113d0a314d53cfdcfab0d2d753980c8da708fd"
+    },
+    "56be7821f6888cb5ccf64877854e3cbda4f72bdb": {
+      "limited": true,
+      "orcaSessionId": "4024489b-26ee-4dce-98b7-bfa6f989d5f9",
+      "roles": {
+        "assistant": 25
+      },
+      "sha256": "23e92ef318af44a5daf4f37def21d4489e923d8f8792f4a2ef0f8873f1acf165"
+    },
+    "785529ac59c13fffdae58bd284fac4bee750c5ba": {
+      "limited": true,
+      "orcaSessionId": "41d255ca-5c96-4d9a-b3eb-143092e19d41",
+      "roles": {
+        "assistant": 26
+      },
+      "sha256": "e10bbbcdb441e651a4e51ff57d98d732c034ba3d65a3c4289f775dd2d9fe0734"
+    },
+    "7bc90de2c0965ab5bf7deb4a5ae0ddafec8abfbe": {
+      "limited": true,
+      "orcaSessionId": "8774339d-0262-4e0f-85cc-3eb2070ccfb4",
+      "roles": {
+        "assistant": 27
+      },
+      "sha256": "48966190a545a38b3b98239e517fce0eba8a4cb374c83f6fcce094c7ecc39ece"
+    },
+    "82389e7284d8a769d504f30f99a566e4f83b2cea": {
+      "limited": true,
+      "orcaSessionId": "50ce9487-c622-4dec-98b2-809939a8643e",
+      "roles": {
+        "assistant": 23,
+        "user": 1
+      },
+      "sha256": "872a98fb78c35d8ce0adeaed5d2903a274820c0866cec3500d831d0de94df011",
+      "userBriefIds": [
+        "ctx_3a6876421da8"
+      ],
+      "userWithAgentsMarker": 0
+    },
+    "8d2a0e7155d95223fcacffbba44a2de9e1f65468": {
+      "limited": true,
+      "orcaSessionId": "a63cfc43-3020-4a03-9ad9-4386031c585d",
+      "roles": {
+        "assistant": 28
+      },
+      "sha256": "42fa56f43f7f15bb2acd832c58ff0b9c4a10827fd2ab30eb4d9f5170553eba3a"
+    },
+    "a95b8e0adaf9cf4dd49ce3a558f7dbb4de6bc72a": {
+      "limited": true,
+      "orcaSessionId": "0dfd492f-5853-49b2-a02d-378a5bd95a9d",
+      "roles": {
+        "assistant": 26
+      },
+      "sha256": "40dfbac0ad722fc2f40c8b8240820b020fdd55fec7cf079c1f4f1cfa3460d5a9"
+    },
+    "ab9da1bb6210ea02b014caabfb66b04bf0646421": {
+      "limited": true,
+      "orcaSessionId": "caa0a18d-679e-40ba-b2e4-52ec7fffa66a",
+      "roles": {
+        "assistant": 27
+      },
+      "sha256": "07c5b6a1bc2c5ea5e0ea87ba7ea9ba850fca705cb1ce7b1f9488abf867780f25"
+    },
+    "b88cf5996d0c025b559c8d593491d9dcb4dfb9b6": {
+      "limited": true,
+      "orcaSessionId": "e49bbb5c-14d4-46dc-86cb-12e900c92f74",
+      "roles": {
+        "assistant": 27
+      },
+      "sha256": "0d97f328eedb032e8875fe0110a514493cddd70d38c9624569c52cca90a23f11"
+    },
+    "b99688cbfa65e8fbc4402eb71330a1a3d0c28e34": {
+      "limited": true,
+      "orcaSessionId": "521ef8e1-139e-4bce-b298-de50a887e00b",
+      "roles": {
+        "assistant": 26
+      },
+      "sha256": "622aa6d94d3c9df79383bc482849a09b4206eb9cc55dffc6e5c5e11fc714674a"
+    },
+    "cd4ff5a5c8992ad7eeb5cdad6ded96b0cf960c05": {
+      "limited": true,
+      "orcaSessionId": "7a0364fa-36a3-46a6-a23d-7dd6d83f5ace",
+      "roles": {
+        "assistant": 28
+      },
+      "sha256": "34aea2ad2601d95dfd482b0990f4e6bcd24cba427c034ec7009c8cd265eb73b1"
+    },
+    "ef81cb2562cfee4237db950d0e0618029a2d443c": {
+      "limited": true,
+      "orcaSessionId": "cbb6569d-665a-49de-a758-fbf162edf44c",
+      "roles": {
+        "assistant": 25
+      },
+      "sha256": "e8e193086cca196abfd8a7b0bf6b275b6830f4ad2314a11afdf61d71b7cf97dc"
+    },
+    "f0e99358a83e2be5ef0019a39f31d799c6879b73": {
+      "limited": true,
+      "orcaSessionId": "9910babd-a5f5-47f2-810b-fa426143310c",
+      "roles": {
+        "assistant": 27
+      },
+      "sha256": "179cf37e448dee6cd59b2648649d732a8e873261e400b427ad24ae17588078e5"
+    },
+    "f4fed6053b96f89af01658cc3975d15fe00592b5": {
+      "limited": true,
+      "orcaSessionId": "ef5181aa-55cc-4b23-84c5-b4ae12e8ef4b",
+      "roles": {
+        "assistant": 27
+      },
+      "sha256": "3216408429055fd73cfa75ab06291de05a85156d4b2c235d3fbbf486ba545320"
+    },
+    "f564d7289e04001c04a747821f49dda99b7a86eb": {
+      "limited": true,
+      "orcaSessionId": "3bfa1c28-81e1-4fc5-8184-0490283bde3d",
+      "roles": {
+        "assistant": 27
+      },
+      "sha256": "9f46f9cd270a38fcf4bb7f967040b4a226dccded65349ca13cb4b2e71d0d000b"
+    },
+    "fe0e39cfd899f240aefc0f53d522fc9ea1805f04": {
+      "limited": true,
+      "orcaSessionId": "c538d07b-e695-4be5-a2ee-eac75e3529b2",
+      "roles": {
+        "assistant": 24
+      },
+      "sha256": "840e5c3c0c5e1805b9bb2c050fbe5fe0717e37bfc6ec388cb72c2fa57a26ef76"
+    }
+  },
+  "parsedJsonBlobs": 168,
+  "plainTextTspGrades": {
+    "evidence/review/1X-grade.json": "f5c45c5f80731035e55fa74c0480f642da796649",
+    "evidence/review/1Y-grade.json": "2e67e12e50554d2996884e389b0dec81731af98f",
+    "evidence/review/2Y-grade.json": "55866fdd3e8e05ec2a6ede2a25176a4958d316a4",
+    "evidence/review/3Y-grade.json": "b0c5357267e01921b9449ac84e3731d8ecec3d90"
+  },
+  "runId": "run_5706b591f0cc",
+  "scope": "18 title-related dispatches and 6 shared index branches",
+  "uniqueDotJsonBlobs": 172
+}

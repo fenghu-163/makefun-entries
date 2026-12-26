@@ -1,0 +1,53 @@
+{
+  "title": "knight",
+  "commit": "2cfb95d6cd6a8dddd9660b4050ac78ad23835ddc",
+  "localRepo": "knight-prov/entry",
+  "kit": "knight-astra-20261226/kit",
+  "kitSHA256": {
+    "competition.yaml": "c051a66c48aca01c7b95bb326763c8faca374640b9fe949c1755e2868457d3c5",
+    "RULES.txt": "83ca8d9b6314b4b155eec324ee62ebdd5ecd1b5c59a9550da38f811f439533a4",
+    "cli/makefun.mjs": "b0e9847d25bc3468688dab722a896b111394a1b41986608e53505efe27d48d01"
+  },
+  "nativeFile": "rollout-2026-12-26T21-50-07-01a2b29d-aa79-74b0-81cb-182eafdbade7.jsonl",
+  "nativeSHA256": "0792fbc6c52214401e29ec7c1e6db986bf51db6b8068010c8002f56c100ef09d",
+  "launchRAMMiB": 2310,
+  "localCheckTime": "2026-12-26T22:59:14.330Z",
+  "exitCode": 1,
+  "stderrBytes": 0,
+  "stdoutSHA256": "1fa312349501bd1883f2b7eeb4f06d668fc091e381b1e4c7a9610e4251163b97",
+  "status": {
+    "competition_open": "pass",
+    "snapshot": "pass",
+    "license_osi": "pass",
+    "entrypoint": "pass",
+    "strategy_note": "skip",
+    "repo_readme": "skip",
+    "entry_size": "pass",
+    "entry_source": "pass",
+    "committed_secret": "skip",
+    "transcripts_present": "pass",
+    "transcripts_recorded": "pass",
+    "thinking_wellformed": "pass",
+    "thinking_in_window": "pass",
+    "thinking_committed": "skip",
+    "thinking_reproduces": "fail",
+    "thinking_on_task": "skip",
+    "thinking_turns": "pass",
+    "thinking_priced": "pass",
+    "thinking_revised": "fail",
+    "thinking_fresh": "skip",
+    "transcripts_run_record": "fail",
+    "thinking_own_work": "pass",
+    "repo_public": "submission",
+    "repo_owner": "submission",
+    "repo_created_after_open": "submission",
+    "commit_in_repo": "submission",
+    "duplicate_snapshot": "submission"
+  },
+  "selectedReasons": {
+    "thinking_reproduces": "the transcripts account for 0 of 171 counted lines (0.0%: 0 authored, 0 pasted), under the 30% required; the entrypoint main.py has no authored line (171 counted: 0 pasted, 25 read, 146 absent): its 25 read lines first appear in a tool result (a packer's, a generator's or a command's output, or a file read back) before any write of the agent's carries them, and a line's first appearance decides its class, so writing them again afterwards does not make them authored; if main.py is packed, pack it with the kit's node cli/makefun.mjs compress in the agent's session; bundle uploads the source beside the sessions and the check counts its lines in main.py's place",
+    "thinking_turns": "23 assistant turns with text or thinking, at least 5 required",
+    "thinking_revised": "no file takes its final content from 2 or more messages that write or edit it: no line of the snapshot first appears in a message that writes its file; next, in the same session, run the entry with the kit's local grader and have the agent improve the code through write or edit tool calls (code in a reply writes no file), then bundle again with node cli/makefun.mjs bundle --repo <your repository> --system-prompt <file> --effort <level> --out transcripts.tar.gz, run from inside the unpacked kit, and submit that bundle, not the same upload again",
+    "transcripts_run_record": "the upload carries no run record (a bundle's manifest.run, or makefun-run.json beside loose transcripts), which an entry received from 17 November 2026 (00:00 UTC) must"
+  }
+}

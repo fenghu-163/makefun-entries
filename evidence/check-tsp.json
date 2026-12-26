@@ -1,0 +1,53 @@
+{
+  "title": "tsp",
+  "commit": "45df0aaee784ab8542f81ceca970091e01ba1212",
+  "localRepo": "kt-local/tsp",
+  "kit": "tsp-astra-20261226/kit",
+  "kitSHA256": {
+    "competition.yaml": "c81afc9a2fbfa483cc7579fd5700c79b217f2ce981da3a4f08891350d98ab9cf",
+    "RULES.txt": "d75820659645431dc40c5988915a135413d9e32c073a1079417b77bf8fa74c7c",
+    "cli/makefun.mjs": "b0e9847d25bc3468688dab722a896b111394a1b41986608e53505efe27d48d01"
+  },
+  "nativeFile": "rollout-2026-12-26T22-09-49-01a2b2af-b414-72a3-964f-775a2e1aeee4.jsonl",
+  "nativeSHA256": "cf46dec1b1ee11b93a95186b11d84b88f692fab50fd1396d5591f76c91a08075",
+  "launchRAMMiB": 2305,
+  "localCheckTime": "2026-12-26T22:59:08.934Z",
+  "exitCode": 1,
+  "stderrBytes": 0,
+  "stdoutSHA256": "ea760bcd7783316e463a3ab8d6ebb748fe49388ea28d66b43267d956b14c3351",
+  "status": {
+    "competition_open": "pass",
+    "snapshot": "pass",
+    "license_osi": "pass",
+    "entrypoint": "pass",
+    "strategy_note": "skip",
+    "repo_readme": "skip",
+    "entry_size": "pass",
+    "entry_source": "pass",
+    "committed_secret": "skip",
+    "transcripts_present": "pass",
+    "transcripts_recorded": "pass",
+    "thinking_wellformed": "pass",
+    "thinking_in_window": "pass",
+    "thinking_committed": "skip",
+    "thinking_reproduces": "pass",
+    "thinking_on_task": "skip",
+    "thinking_turns": "pass",
+    "thinking_priced": "pass",
+    "thinking_revised": "pass",
+    "thinking_fresh": "skip",
+    "transcripts_run_record": "fail",
+    "thinking_own_work": "pass",
+    "repo_public": "submission",
+    "repo_owner": "submission",
+    "repo_created_after_open": "submission",
+    "commit_in_repo": "submission",
+    "duplicate_snapshot": "submission"
+  },
+  "selectedReasons": {
+    "thinking_reproduces": "the transcripts account for 165 of 404 counted lines (40.8%: 165 authored, 0 pasted), at least 30% required; the entrypoint main.py has 164 authored lines",
+    "thinking_turns": "23 assistant turns with text or thinking, at least 5 required",
+    "thinking_revised": "the entrypoint main.py takes its final content from 3 messages that write or edit it, at least 2 required",
+    "transcripts_run_record": "the upload carries no run record (a bundle's manifest.run, or makefun-run.json beside loose transcripts), which an entry received from 17 November 2026 (00:00 UTC) must"
+  }
+}
