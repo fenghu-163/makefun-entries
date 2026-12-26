@@ -1,0 +1,80 @@
+Historical net CPU in ms. Savings in percent. Separate trimming, nonadditive groups.
+fixed_medium soup381 72168soup381 72168near380 72169soup381 72169near380
+torus_medium soup299 72168soup299 72168near300 72169soup299 72169near300
+fixed_long soup173 72168soup173 72168near170 72169soup173 72169near170
+torus_small soup51 72168soup51 72168near50 72169soup51 72169near50
+fixed_short soup897 72168soup897 72169soup897
+band soup3 72168soup3 72168near3 72169soup3 72169near3
+sparse mixed ships gun acorn 72168mixed 72168ships turnships 72168gun turngun 72168acorn turnacorn 72169mixed 72169ships 72169gun 72169acorn
+
+Mode block rounds   all_B   all_A    A%    3%_B   B-A    A_gap_ms   torus5_A  extra_%_on_torus5_A
+cold 1 5 1291.667 1276.042 1.210 38.750 15.625 23.125 333.333 6.938
+cold 1 8 1278.646 1263.021 1.222 38.359 15.625 22.734 338.542 6.715
+cold 2 5 1307.292 1244.792 4.781 39.219 62.500 -23.281 333.333 -6.984
+cold 2 8 1302.083 1250.000 4.000 39.062 52.083 -13.021 346.354 -3.759
+Group slots B_ms A_ms B_share_of_all_% A_gain_% local_%_needed_to_save_3%_of_all_B
+all 43 1290.365 1256.510 100.000 2.624 3.000
+orig 10 272.135 279.948 21.090 -2.871 14.225
+held 33 1005.208 967.448 77.901 3.756 3.851
+distinct 37 1196.615 1164.062 92.735 2.720 3.235
+heavy3 3 180.990 175.781 14.026 2.878 21.388
+heavy15 15 889.323 852.865 68.920 4.100 4.353
+fixed10 10 539.062 514.323 41.776 4.589 7.181
+dense23 23 954.427 924.479 73.966 3.138 4.056
+fixed_medium 5 347.656 335.938 26.942 3.371 11.135
+torus_medium 5 348.958 342.448 27.043 1.866 11.093
+fixed_long 5 190.104 180.990 14.733 4.795 20.363
+torus_small 5 29.948 36.458 2.321 -21.739 129.261
+fixed_short 3 40.365 40.365 3.128 0.000 95.903
+band 5 125.000 122.396 9.687 2.083 30.969
+sparse 15 214.844 218.750 16.650 -1.818 18.018
+heavy3 B / orig B, % 66.507
+Illustrative only. Torus5 local % | full % if starting from B | full % if starting from A
+0 0.000 2.624
+3 0.811 3.420
+5 1.352 3.951
+7 1.893 4.481
+9 2.434 5.012
+12 3.245 5.808
+Sensitivity only: subtract fixed ms from each A round, hold dispersion constant.
+block 8-round_B-minus-A_by_pair_ms  floor_ms_for_6_wins  floor_ms_for_positive_lower_bound
+1 [62.5, -15.625, -46.875, 31.25, -15.625, -15.625, 78.125, 15.625] 15.625 23.940
+  local_%  offset_ms  gain5_%  gain8_%  wins8  lower8_ms
+  0 0.000 1.210 1.222 4 -23.940
+  5 16.927 2.520 2.546 7 -7.013
+  7 23.698 3.044 3.075 7 -0.242
+  9 30.469 3.569 3.605 7 6.528
+2 [-15.625, 62.5, 125.0, 78.125, 31.25, 0.0, 62.5, 46.875] -31.250 15.414
+  local_%  offset_ms  gain5_%  gain8_%  wins8  lower8_ms
+  0 0.000 4.781 4.000 6 -15.414
+  5 17.318 6.106 5.330 8 1.904
+  7 24.245 6.635 5.862 8 8.831
+  9 31.172 7.165 6.394 8 15.758
+
+Mode block rounds   all_B   all_A    A%    3%_B   B-A    A_gap_ms   torus5_A  extra_%_on_torus5_A
+warm 1 5 1223.958 1177.083 3.830 36.719 46.875 -10.156 350.260 -2.900
+warm 1 8 1218.099 1178.385 3.260 36.543 39.714 -3.171 349.609 -0.907
+Group slots B_ms A_ms B_share_of_all_% A_gain_% local_%_needed_to_save_3%_of_all_B
+all 43 1218.099 1178.385 100.000 3.260 3.000
+orig 10 253.906 248.698 20.844 2.051 14.392
+held 33 962.240 933.594 78.995 2.977 3.798
+distinct 37 1164.714 1128.255 95.617 3.130 3.138
+heavy3 3 186.198 179.688 15.286 3.497 19.626
+heavy15 15 924.479 891.276 75.895 3.592 3.953
+fixed10 10 559.245 545.573 45.911 2.445 6.534
+dense23 23 969.401 932.943 79.583 3.761 3.770
+fixed_medium 5 375.000 367.188 30.786 2.083 9.745
+torus_medium 5 365.234 349.609 29.984 4.278 10.005
+fixed_long 5 185.547 178.385 15.232 3.860 19.695
+torus_small 5 13.672 11.068 1.122 19.048 267.286
+fixed_short 3 31.250 30.599 2.565 2.083 116.938
+band 5 122.396 121.094 10.048 1.064 29.856
+sparse 15 130.208 125.651 10.689 3.500 28.065
+heavy3 B / orig B, % 73.333
+Illustrative only. Torus5 local % | full % if starting from B | full % if starting from A
+0 0.000 3.260
+3 0.900 4.121
+5 1.499 4.695
+7 2.099 5.269
+9 2.699 5.843
+12 3.598 6.704
