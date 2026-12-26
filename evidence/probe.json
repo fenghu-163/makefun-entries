@@ -1,0 +1,15 @@
+{
+  "grids": {
+    "A": {
+      "objects": 3678,
+      "bytes": 199540
+    },
+    "B": {
+      "objects": 2542,
+      "bytes": 134828
+    }
+  },
+  "transposed_per_solver": 741,
+  "changed": 739,
+  "min_mib": 2864
+}

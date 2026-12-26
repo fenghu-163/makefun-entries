@@ -1,0 +1,18 @@
+{
+  "python": "3.13.16 (main, Oct  3 2026, 01:04:41) [MSC v.1944 64 bit (AMD64)]",
+  "mask": 64,
+  "first_MiB": 2287,
+  "min_MiB": 2124,
+  "sizes": {
+    "A": 4305,
+    "B": 4056
+  },
+  "files": 29,
+  "public_byte_matches": 2,
+  "radius_tests_per_solver": {
+    "3": 270,
+    "4": 606
+  },
+  "checked_per_solver": 741,
+  "oracle_sha256": "56039024b9243b33587c4516a31b8c6ad32ab7b9f6e6dcced7ae2a35bbc2546c"
+}
