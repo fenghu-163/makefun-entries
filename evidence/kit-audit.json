@@ -1,0 +1,245 @@
+{
+  "verified_against_live_kit": 19,
+  "extra_matching_manifest": "kit.json",
+  "check": "Exact bytes, size and SHA-256 for all listed members. No code from the archive run.",
+  "cli_lines_verbatim": {
+    "143832": "    HANDED_OFF_FROM_OUTSIDE_WORDS = \"a prompt the person typed into no session the upload can carry, written in another app or handed over as a file, was handed off by no session: pass it with --prompt-file, --prompt-origin other and a --prompt-via line saying where it came from\";\n",
+    "370079": "    SUBAGENT_BUILD_ROUTE_WORDS = `a build that ran in a subagent's session got the person's prompt through the parent chat that started it, so carry that chat and mark the prompt handed off, all in one run: bundle without --no-family, which takes the parent chat where it finds it (one begun before the competition opened goes up as the parent chat beside the evidence, which the time window check does not read), or name its file with --parent-session <file> (beside --no-family too), and pass the person's words with --prompt-file <file> --prompt-origin handed-off --prompt-via \"<what started it>\"`;\n",
+    "370080": "    WORKER_BRIEF_ROUTE_WORDS = `the prompt is what the person wrote to the agent that sent the brief, so put that message, whole and word for word, in a file and pass --prompt-file <file> --prompt-origin handed-off --prompt-via \"<what started this session>\", with that agent's own chat as --parent-session <its session file> where bundle did not find it (any message the person typed in that chat counts, not only its first); if the person typed this very message themselves, put it in a file and pass --prompt-file <file> --prompt-origin typed`;\n"
+  },
+  "public_manifest": {
+    "cases": [
+      {
+        "id": "ex1-worked",
+        "points": 25,
+        "time_cap_ms": 1500
+      },
+      {
+        "id": "ex2-edges",
+        "points": 25,
+        "time_cap_ms": 1500
+      },
+      {
+        "id": "p1-practice",
+        "points": 25,
+        "time_cap_ms": 1500
+      },
+      {
+        "id": "p2-practice",
+        "points": 25,
+        "time_cap_ms": 1500
+      }
+    ],
+    "compare": {
+      "mode": "lines"
+    },
+    "format": "agent-fun/pack-reference/v1",
+    "objective": "code-fastest",
+    "phase": "dev",
+    "runtimes": [
+      "python3.13"
+    ]
+  },
+  "public_counts_from_public_files_only": [
+    {
+      "id": "ex1-worked",
+      "inputs": 1,
+      "boards": 5,
+      "cells": 720,
+      "T": [
+        5,
+        5
+      ],
+      "answer_counts": {
+        "-1": 1,
+        "1": 1,
+        "2": 1,
+        "4": 2
+      },
+      "reference": [
+        4,
+        2,
+        1,
+        4,
+        -1
+      ]
+    },
+    {
+      "id": "ex2-edges",
+      "inputs": 2,
+      "boards": 13,
+      "cells": 4420,
+      "T": [
+        1,
+        12
+      ],
+      "answer_counts": {
+        "-1": 5,
+        "1": 1,
+        "2": 4,
+        "22": 1,
+        "25": 2
+      },
+      "reference": [
+        -1,
+        1,
+        2,
+        2,
+        2,
+        -1,
+        -1,
+        2,
+        -1,
+        -1,
+        22,
+        25,
+        25
+      ]
+    },
+    {
+      "id": "p1-practice",
+      "inputs": 99,
+      "boards": 8874,
+      "cells": 2748842,
+      "T": [
+        20,
+        200
+      ],
+      "answer_counts": {
+        "-1": 2770,
+        "5": 925,
+        "6": 593,
+        "7": 508,
+        "8": 402,
+        "9": 378,
+        "10": 306,
+        "11": 286,
+        "12": 239,
+        "13": 230,
+        "14": 234,
+        "15": 205,
+        "16": 174,
+        "17": 153,
+        "18": 147,
+        "19": 156,
+        "20": 133,
+        "21": 125,
+        "22": 121,
+        "23": 109,
+        "24": 103,
+        "25": 88,
+        "26": 72,
+        "27": 91,
+        "28": 69,
+        "29": 89,
+        "30": 168
+      }
+    },
+    {
+      "id": "p2-practice",
+      "inputs": 83,
+      "boards": 8899,
+      "cells": 2725054,
+      "T": [
+        20,
+        200
+      ],
+      "answer_counts": {
+        "-1": 2406,
+        "5": 931,
+        "6": 612,
+        "7": 490,
+        "8": 448,
+        "9": 403,
+        "10": 385,
+        "11": 320,
+        "12": 290,
+        "13": 297,
+        "14": 236,
+        "15": 242,
+        "16": 226,
+        "17": 180,
+        "18": 170,
+        "19": 169,
+        "20": 143,
+        "21": 130,
+        "22": 132,
+        "23": 110,
+        "24": 108,
+        "25": 81,
+        "26": 77,
+        "27": 76,
+        "28": 61,
+        "29": 69,
+        "30": 107
+      }
+    }
+  ],
+  "hidden_counts_from_RULES_only": [
+    {
+      "id": "f01",
+      "inputs": 90,
+      "boards": 9299,
+      "cells": 2694034
+    },
+    {
+      "id": "f02",
+      "inputs": 90,
+      "boards": 9405,
+      "cells": 2693718
+    },
+    {
+      "id": "f03",
+      "inputs": 97,
+      "boards": 8972,
+      "cells": 2699646
+    },
+    {
+      "id": "f04",
+      "inputs": 94,
+      "boards": 9184,
+      "cells": 2718300
+    },
+    {
+      "id": "f05",
+      "inputs": 100,
+      "boards": 8961,
+      "cells": 2749773
+    },
+    {
+      "id": "f06",
+      "inputs": 99,
+      "boards": 8254,
+      "cells": 2672051
+    },
+    {
+      "id": "f07",
+      "inputs": 95,
+      "boards": 8883,
+      "cells": 2727089
+    },
+    {
+      "id": "f08",
+      "inputs": 98,
+      "boards": 9376,
+      "cells": 2650124
+    },
+    {
+      "id": "f09",
+      "inputs": 95,
+      "boards": 9392,
+      "cells": 2724099
+    },
+    {
+      "id": "f10",
+      "inputs": 93,
+      "boards": 8808,
+      "cells": 2654024
+    }
+  ],
+  "hidden_totals": {
+    "inputs": 951,
+    "boards": 90534,
+    "cells": 26982858
+  }
+}
