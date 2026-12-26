@@ -1,0 +1,44 @@
+{
+  "commit": "5dbb7e493063e9f7e5fa08bb61a157bfbe792e64",
+  "files": {
+    ".gitattributes": {
+      "gitBlob": "6313b56c57848efce05faa7aa7e901ccfc2886ea",
+      "bytes": 19,
+      "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c"
+    },
+    "LICENSE": {
+      "gitBlob": "54a82ff6adccd54b01c43c05846d34f5a1583225",
+      "bytes": 1094,
+      "sha256": "0aa5c014bac00f2d19e1b4d12e6625bd51f96cae9f403dd6acb9df81bc30c16f"
+    },
+    "build.py": {
+      "gitBlob": "2a624bc0691e123203172b459d34e9c71f14fecb",
+      "bytes": 1340,
+      "sha256": "e895b018f2d3fd30d942b78d1439dc5a2c6a9732ae4e32901f2acde0129ee3cd"
+    },
+    "domains.txt": {
+      "gitBlob": "8769d0ec3c4a8adf739b4407b2030b7fc281a3fb",
+      "bytes": 712833,
+      "sha256": "4c7044a0f68332e67a33d48cd3afaeddaa306539dd595638182ebb6744beeb87"
+    },
+    "main.py": {
+      "gitBlob": "16838d122d081931a0b0d0f662965be581ac93fc",
+      "bytes": 7942,
+      "sha256": "01c25622fe69c139b9efde388e24e8e10f76f151fb1e9acf19f73f8e22a8f442"
+    }
+  },
+  "kit": {
+    "competition.yaml": "dd404a536b78848f9fce1ff16b93e1d21d0ea54e62760fb44c48753fa015a7ac",
+    "RULES.txt": "e22b794602e2a3a15284e93abbd6bf0aa6fc11d8659ef28923390e53268ee0bb",
+    "cli/makefun.mjs": "b0e9847d25bc3468688dab722a896b111394a1b41986608e53505efe27d48d01"
+  },
+  "blind": "16838d122d081931a0b0d0f662965be581ac93fc",
+  "ramMiB": 1657,
+  "scores": {
+    "passed": 1,
+    "score": 100,
+    "tests_passed": 3,
+    "tests_total": 3
+  },
+  "exit": 0
+}
