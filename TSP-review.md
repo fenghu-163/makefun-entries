@@ -1,0 +1,3 @@
+KEEP TSP V2 at 45df0aaee784ab8542f81ceca970091e01ba1212 against freeze 687c4963244f418ee133fd211b1a93f9d654c125.
+
+Run rerun_tsp.py with the sibling kit's bin/python3.13.exe in the original workspace layout. Both Python 3.15.2 and 3.13.16 verifier runs passed 1780 exhaustive, 936 permutation, 221 forward and 1157 relabeling checks plus the split and extreme assertions. Both public files matched twice each (2 + 8 answers). Each local process grade reproduced 100/100, 2/2 on the clean pinned bot. Initial free RAM 1804.84 MiB. Single CPU verifier/grade starts 1629/1631 and 1536/1543 MiB respectively. Local evidence only.
