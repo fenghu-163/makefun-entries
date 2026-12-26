@@ -1,0 +1,7 @@
+{
+  "truth_rows": 16,
+  "exhaustive_3_by_4": 32768,
+  "cycle_boundary": 48,
+  "band_states": 16396,
+  "transitions": 30
+}

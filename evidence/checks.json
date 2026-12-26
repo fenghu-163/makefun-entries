@@ -1,0 +1,404 @@
+{
+  "hashes": {
+    "A.py": "7a05c1272b8fd07e01cebc26173b168a752c3ea45c738e5e512ca4171ca816e9",
+    "B.py": "939c10252d96aecb125dc56c881faeca41b7530c3f505e50fc3197f4d7a754df",
+    "held.json": "1490e2e4f6ea3fe1d6131646d83b20835715260e4e966bd56596f96bae69057f",
+    "orig.json": "df6451a11093092cc89f627fa1bed9de08493d22336ac5a0e128cdcd17d8f020",
+    "verify.py": "0ebe9bd4751efa8b75a37dde448b97858c1e25404b94130e379a6fcb3c0a955b"
+  },
+  "version": "3.13.16 (main, Oct  3 2026, 01:04:41) [MSC v.1944 64 bit (AMD64)]",
+  "public": {
+    "ex1-brief.in": "3 9000036\n",
+    "p1-practice.in": "508 15006063682\n"
+  },
+  "cases": {
+    "soup381": {
+      "group": "orig",
+      "sha": "217e29ab1db6faa85d70c4b45e7f97a47b0eb1bd0e786ec07d1bc9fa839d3e5a",
+      "header": "381 509 1010 0",
+      "expected": "7793 1543862556324\n",
+      "first": "soup381",
+      "bytes": 194325,
+      "live": 77720
+    },
+    "soup299": {
+      "group": "orig",
+      "sha": "0d2af18d5bcbeda0d3663ad7d0811e16455175f47c6a8b90b9cb97d4cdca06fa",
+      "header": "299 363 1347 1",
+      "expected": "3815 580909431919\n",
+      "first": "soup299",
+      "bytes": 108851,
+      "live": 37987
+    },
+    "soup897": {
+      "group": "orig",
+      "sha": "8aecfae90c3df3a5b94f459e44170a1fcd09919ce1fa35de2c03444ea7f0b187",
+      "header": "897 901 17 0",
+      "expected": "150516 67397161055533\n",
+      "first": "soup897",
+      "bytes": 809107,
+      "live": 339377
+    },
+    "soup51": {
+      "group": "orig",
+      "sha": "dffe936f3472aa3c5b0bd66857fbee5acf7263d0f06b87a06b05bd54acadff4a",
+      "header": "51 67 18005 1",
+      "expected": "101 2807012797\n",
+      "first": "soup51",
+      "bytes": 3482,
+      "live": 1310
+    },
+    "soup173": {
+      "group": "orig",
+      "sha": "1742edb532eabc6ea77c1fc7223fed80b3f70f6b2558fabddd4caf782b522c2c",
+      "header": "173 211 4043 0",
+      "expected": "1213 101394428788\n",
+      "first": "soup173",
+      "bytes": 36691,
+      "live": 11353
+    },
+    "soup3": {
+      "group": "orig",
+      "sha": "dfed193e6ddb9f18104ede32b522cfdecbce515bd3a154c4c3e425b68af9a98a",
+      "header": "3 4897 6405 1",
+      "expected": "4800 9609239630\n",
+      "first": "soup3",
+      "bytes": 14708,
+      "live": 5449
+    },
+    "mixed": {
+      "group": "orig",
+      "sha": "8a6396be67321fa6120d05ebd583859cb68e85da544a7097db098f6201835127",
+      "header": "2800 2400 209 0",
+      "expected": "287 340868379850\n",
+      "first": "mixed",
+      "bytes": 6722816,
+      "live": 173
+    },
+    "ships": {
+      "group": "orig",
+      "sha": "5b85788e218b795d50ad2c04aaa760430775b56b46248bb46c9f6fb11d7652e7",
+      "header": "2000 2400 435 1",
+      "expected": "150 81780343185\n",
+      "first": "ships",
+      "bytes": 4802016,
+      "live": 150
+    },
+    "gun": {
+      "group": "orig",
+      "sha": "aa92e18042a0a10ca36c9f27dae90e1a20a1a63291506c1bf636a8702549f540",
+      "header": "1000 1000 537 0",
+      "expected": "132 54415212907\n",
+      "first": "gun",
+      "bytes": 1001016,
+      "live": 36
+    },
+    "acorn": {
+      "group": "orig",
+      "sha": "8879411197de076e1d8ba45fb0af0c3cc674d5b5ec1f67aa304acd1b5565a8a7",
+      "header": "1600 1500 700 0",
+      "expected": "287 233579898997\n",
+      "first": "acorn",
+      "bytes": 2401616,
+      "live": 7
+    },
+    "72168soup381": {
+      "group": "held",
+      "sha": "c84d1d3f199d74357447c1a1c2c2bceea8ac419fe6ef753172847f23fb2a5094",
+      "header": "381 509 1010 0",
+      "expected": "8374 1537132720992\n",
+      "first": "72168soup381",
+      "bytes": 194325,
+      "live": 77125
+    },
+    "72168soup299": {
+      "group": "held",
+      "sha": "c7693961f4e04f50814596b116a67d8acaaeffa02c255fdc3d2a736121b97d03",
+      "header": "299 363 1347 1",
+      "expected": "4552 697602919673\n",
+      "first": "72168soup299",
+      "bytes": 108851,
+      "live": 37871
+    },
+    "72168soup897": {
+      "group": "held",
+      "sha": "471b906b88bb59115c2e0ebc61421a59f671555c5290569372526ef2d8b92b42",
+      "header": "897 901 17 0",
+      "expected": "152556 68214470411084\n",
+      "first": "72168soup897",
+      "bytes": 809107,
+      "live": 340289
+    },
+    "72168soup51": {
+      "group": "held",
+      "sha": "c8464c2807819e80bc2488492953b87d2f6eba4734d68d0af27c702d72c33373",
+      "header": "51 67 18005 1",
+      "expected": "71 2120008724\n",
+      "first": "72168soup51",
+      "bytes": 3482,
+      "live": 1260
+    },
+    "72168soup173": {
+      "group": "held",
+      "sha": "d64cd30ef0f068f83a5eb4cfd15b092cd15ccbf886866d13a2dad1430262b957",
+      "header": "173 211 4043 0",
+      "expected": "1123 96569409174\n",
+      "first": "72168soup173",
+      "bytes": 36691,
+      "live": 11246
+    },
+    "72168soup3": {
+      "group": "held",
+      "sha": "6442da9e4c4eee1e1c16be0c10c72b384c455eacd12535751226d47bdc00b347",
+      "header": "3 4897 6405 1",
+      "expected": "4964 9934491243\n",
+      "first": "72168soup3",
+      "bytes": 14708,
+      "live": 5447
+    },
+    "72168mixed": {
+      "group": "held",
+      "sha": "0428e6ac61ff1f6fb5d0699eb5c33b549138ed60da28d97aab9d63ba8c85621b",
+      "header": "2800 2400 209 0",
+      "expected": "287 353872409442\n",
+      "first": "72168mixed",
+      "bytes": 6722816,
+      "live": 173
+    },
+    "72168ships": {
+      "group": "held",
+      "sha": "5b85788e218b795d50ad2c04aaa760430775b56b46248bb46c9f6fb11d7652e7",
+      "header": "2000 2400 435 1",
+      "expected": "150 81780343185\n",
+      "first": "ships",
+      "bytes": 4802016,
+      "live": 150
+    },
+    "turnships": {
+      "group": "held",
+      "sha": "3f6250028eabfaea49a589f40e92d19b6f269e9a3a152435a2f8dadae7cf1002",
+      "header": "2400 2000 435 1",
+      "expected": "150 98895516705\n",
+      "first": "turnships",
+      "bytes": 4802416,
+      "live": 150
+    },
+    "72168gun": {
+      "group": "held",
+      "sha": "aa92e18042a0a10ca36c9f27dae90e1a20a1a63291506c1bf636a8702549f540",
+      "header": "1000 1000 537 0",
+      "expected": "132 54415212907\n",
+      "first": "gun",
+      "bytes": 1001016,
+      "live": 36
+    },
+    "turngun": {
+      "group": "held",
+      "sha": "faa39e51ad7ce613cb924205075d4574d3845512681a3b691814674fd479430f",
+      "header": "1000 1000 537 0",
+      "expected": "132 50586230927\n",
+      "first": "turngun",
+      "bytes": 1001016,
+      "live": 36
+    },
+    "72168acorn": {
+      "group": "held",
+      "sha": "8879411197de076e1d8ba45fb0af0c3cc674d5b5ec1f67aa304acd1b5565a8a7",
+      "header": "1600 1500 700 0",
+      "expected": "287 233579898997\n",
+      "first": "acorn",
+      "bytes": 2401616,
+      "live": 7
+    },
+    "turnacorn": {
+      "group": "held",
+      "sha": "a28ed270c108ae9d673107ac0a7b32a7bb219dc3080bf6858857ec61b47e0f44",
+      "header": "1500 1600 700 0",
+      "expected": "287 200269829872\n",
+      "first": "turnacorn",
+      "bytes": 2401516,
+      "live": 7
+    },
+    "72168near380": {
+      "group": "held",
+      "sha": "3c2042665178d4ff39b9819b17a5e0e80bfba011b2815b59d7274d0e7a60b98e",
+      "header": "380 510 1010 0",
+      "expected": "7449 1413817089537\n",
+      "first": "72168near380",
+      "bytes": 194195,
+      "live": 57840
+    },
+    "72168near300": {
+      "group": "held",
+      "sha": "5a3e14790a4551622fbbb49968be90dce60354c39d239e5ee4abe1a3e2f20ef1",
+      "header": "300 360 1347 1",
+      "expected": "3805 627403564317\n",
+      "first": "72168near300",
+      "bytes": 108315,
+      "live": 48456
+    },
+    "72168near50": {
+      "group": "held",
+      "sha": "6826942d498b11668e0e63d97e3bea5870e9e9b467caee6ba1ad9378f3db1b8d",
+      "header": "50 65 18000 1",
+      "expected": "89 2834011036\n",
+      "first": "72168near50",
+      "bytes": 3314,
+      "live": 1207
+    },
+    "72168near170": {
+      "group": "held",
+      "sha": "083408715b224e180cd55239e9c255b001d38de835a46f41d64dd8d2390d404f",
+      "header": "170 210 4000 0",
+      "expected": "1113 96159408822\n",
+      "first": "72168near170",
+      "bytes": 35885,
+      "live": 11110
+    },
+    "72168near3": {
+      "group": "held",
+      "sha": "c9d4ac55fafd2568131e57c949baabf5b1622ce1db6d3198bf048bdc1f152a06",
+      "header": "3 4901 6400 1",
+      "expected": "5028 10066551219\n",
+      "first": "72168near3",
+      "bytes": 14720,
+      "live": 5496
+    },
+    "72169soup381": {
+      "group": "held",
+      "sha": "22085bba295a7b8a2add49725c548dac275b2da0734f58af5ab26d756cc63cfc",
+      "header": "381 509 1010 0",
+      "expected": "7541 1365949059737\n",
+      "first": "72169soup381",
+      "bytes": 194325,
+      "live": 77436
+    },
+    "72169soup299": {
+      "group": "held",
+      "sha": "c1b0ad96dca7bfe90d0325ac1cc3188be88fb6aa00a7e7b9c144f2e1d4262575",
+      "header": "299 363 1347 1",
+      "expected": "4403 673102872505\n",
+      "first": "72169soup299",
+      "bytes": 108851,
+      "live": 38053
+    },
+    "72169soup897": {
+      "group": "held",
+      "sha": "568c9e7f2cb1fbf3a74ce8ec0261c1f98236eef3c67f90a964f8afdf162011c6",
+      "header": "897 901 17 0",
+      "expected": "150862 67824200432538\n",
+      "first": "72169soup897",
+      "bytes": 809107,
+      "live": 339946
+    },
+    "72169soup51": {
+      "group": "held",
+      "sha": "6eddec22e6fc5a81a851b4d5e8a29e8d544e9d117f9f427d843c5ba5c4f6200f",
+      "header": "51 67 18005 1",
+      "expected": "122 3412015516\n",
+      "first": "72169soup51",
+      "bytes": 3482,
+      "live": 1295
+    },
+    "72169soup173": {
+      "group": "held",
+      "sha": "f8ad30828591ab205fa1f57aab746b2b93533a1929aff0f2ac9d76552868cf83",
+      "header": "173 211 4043 0",
+      "expected": "998 85753359117\n",
+      "first": "72169soup173",
+      "bytes": 36691,
+      "live": 11451
+    },
+    "72169soup3": {
+      "group": "held",
+      "sha": "67476cf082fc2460037d6b31a64154c958879db2bb683ddba8184b1fdef03356",
+      "header": "3 4897 6405 1",
+      "expected": "5189 10393667006\n",
+      "first": "72169soup3",
+      "bytes": 14708,
+      "live": 5441
+    },
+    "72169mixed": {
+      "group": "held",
+      "sha": "264538fec27a39b6ce97f6af6e9f19ed4f4b5415f5c27143b246b53e0e40d8e7",
+      "header": "2800 2400 209 0",
+      "expected": "278 344777386222\n",
+      "first": "72169mixed",
+      "bytes": 6722816,
+      "live": 173
+    },
+    "72169ships": {
+      "group": "held",
+      "sha": "5b85788e218b795d50ad2c04aaa760430775b56b46248bb46c9f6fb11d7652e7",
+      "header": "2000 2400 435 1",
+      "expected": "150 81780343185\n",
+      "first": "ships",
+      "bytes": 4802016,
+      "live": 150
+    },
+    "72169gun": {
+      "group": "held",
+      "sha": "aa92e18042a0a10ca36c9f27dae90e1a20a1a63291506c1bf636a8702549f540",
+      "header": "1000 1000 537 0",
+      "expected": "132 54415212907\n",
+      "first": "gun",
+      "bytes": 1001016,
+      "live": 36
+    },
+    "72169acorn": {
+      "group": "held",
+      "sha": "8879411197de076e1d8ba45fb0af0c3cc674d5b5ec1f67aa304acd1b5565a8a7",
+      "header": "1600 1500 700 0",
+      "expected": "287 233579898997\n",
+      "first": "acorn",
+      "bytes": 2401616,
+      "live": 7
+    },
+    "72169near380": {
+      "group": "held",
+      "sha": "91e24002b0e08a779562f3173e49b603bfc1702b3d524d4512c1b59da1b05ab6",
+      "header": "380 510 1010 0",
+      "expected": "8158 1523872784051\n",
+      "first": "72169near380",
+      "bytes": 194195,
+      "live": 57997
+    },
+    "72169near300": {
+      "group": "held",
+      "sha": "f635cbefcc83dfd38bcf18717b7f0c03e588e4d6d8f514d54d1dee833c381cc6",
+      "header": "300 360 1347 1",
+      "expected": "4849 707549918680\n",
+      "first": "72169near300",
+      "bytes": 108315,
+      "live": 48571
+    },
+    "72169near50": {
+      "group": "held",
+      "sha": "f1b7b9c35139d8007ab16f6739873c069435f4af0ba12a6dd2bcde5a76f1c27b",
+      "header": "50 65 18000 1",
+      "expected": "131 3059014061\n",
+      "first": "72169near50",
+      "bytes": 3314,
+      "live": 1207
+    },
+    "72169near170": {
+      "group": "held",
+      "sha": "47919746436506e17387a59643a51e6767e290e65233e3bcededf162b443fcce",
+      "header": "170 210 4000 0",
+      "expected": "1066 92080392140\n",
+      "first": "72169near170",
+      "bytes": 35885,
+      "live": 11219
+    },
+    "72169near3": {
+      "group": "held",
+      "sha": "27dd444e380613ec7e33fcf4ae002087ebc32118c2953e1719557436eb965d48",
+      "header": "3 4901 6400 1",
+      "expected": "5230 10472903871\n",
+      "first": "72169near3",
+      "bytes": 14720,
+      "live": 5419
+    }
+  },
+  "unique": 37
+}

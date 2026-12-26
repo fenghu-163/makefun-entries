@@ -1,0 +1,18 @@
+{
+  "kit.json": "30e6fbee423a630ca7e41050e4074353f67e7dad99554e39a295577c3b312529",
+  "RULES.txt": "9fd147134e26cb0758f1f40aa620c97885ffe502de2be35b219ddf11bf8ea638",
+  "cli/makefun.mjs": "b0e9847d25bc3468688dab722a896b111394a1b41986608e53505efe27d48d01",
+  "cli/site.json": "24c5afb0763ff96dd092a88869fee664366b444f1147e57527cc5fc1b54ab124",
+  "competition.yaml": "475a454ccf17a34ab302596d04214d0d9b11d82b34529d1bcc35ce887f1fea9c",
+  "examples/input/ex1-brief.in": "c1f2af884c7e690170328bb461b5830ee5c65e079aa3dff289d62ec20406576d",
+  "examples/input/p1-practice.in": "c941c8042c182df2e0feecafd90b0aa35c3664f563723c2cc01039ab54720261",
+  "examples/reference/ex1-brief.out": "b35a271837d34eb9e76f3467c5abc3755cde9b7b3ee66842abdcda14095ecb2e",
+  "examples/reference/manifest.json": "b1f532cd88ad5a5c976d2da2c8e1908ebd55b62038408085a9f8b6ec570f55a4",
+  "examples/reference/p1-practice.out": "3a58bc22bd06d99bde57e9dce56fc96e6fe868239bb6191d3127f9099ef4cbd3",
+  "harness/CODE.sha256": "6b9956c4820426e3532f2ff973ddc3fafac9bef76914e9056c8a8f28b40b0514",
+  "harness/SOURCES.sha256": "a32f019bef9655108e7dbd241a3ad68cc737fe9e4a224d2fca554d44dedcdb03",
+  "harness/harness-src.tar.gz": "5848ff87abf5e0c286ccad2cfa1b413edb73af356739113c0199dfe3fbc03a3c",
+  "harness/harness-src.tar.gz.sha256": "6cfa71c9e585173e8c0f11941414878a6ea40663482560a6103a24445a310ac3",
+  "program/scorer/judge.ts": "44d6042154ea1ed87931a883bac205bb96b1ec0aa5c0e3993cb17a2990832a26",
+  "program/scorer/main.ts": "0de581457f886e9cf02594fee15a01afe51c98a1c5d73124df0add5237f94090"
+}

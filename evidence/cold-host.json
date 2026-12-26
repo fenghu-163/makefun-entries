@@ -1,0 +1,17 @@
+{
+  "when": "2026-12-27T04:35:26.007759+08:00",
+  "epoch": "1798317325952909000",
+  "cpu": 20,
+  "version": "3.13.16 (main, Oct  3 2026, 01:04:41) [MSC v.1944 64 bit (AMD64)]",
+  "cpu_model": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "binary": "cc3c36bac1c0cc4528c362576e4d3fd24c566cec7eb5eefb3f123739b6171f50",
+  "available_mib": 2532,
+  "hashes": {
+    "A.py": "7a05c1272b8fd07e01cebc26173b168a752c3ea45c738e5e512ca4171ca816e9",
+    "B.py": "939c10252d96aecb125dc56c881faeca41b7530c3f505e50fc3197f4d7a754df",
+    "held.json": "1490e2e4f6ea3fe1d6131646d83b20835715260e4e966bd56596f96bae69057f",
+    "orig.json": "df6451a11093092cc89f627fa1bed9de08493d22336ac5a0e128cdcd17d8f020",
+    "verify.py": "0ebe9bd4751efa8b75a37dde448b97858c1e25404b94130e379a6fcb3c0a955b"
+  }
+}
