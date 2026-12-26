@@ -1,0 +1,443 @@
+{
+  "inputs": {
+    "RUNBOOK.md": {
+      "url": "https://github.com/fenghu-163/makefun-entries/blob/e080e5c2da2a800d39adef4c8a23a6e9b3233042/RUNBOOK.md",
+      "sha256": "028f20f4ea9d46421c315f3e0ce2e259ab5b13a957f731a2dce43dc2b62df8e4",
+      "bytes": 12787
+    },
+    "PLAN.md": {
+      "url": "https://github.com/fenghu-163/makefun-entries/blob/03c469e85ed2cdecf671093cb45a6a8ca807491c/PLAN.md",
+      "sha256": "54aacb1fe89abe6b12e7364f54a9cbe111b2bb1ec94e485674618b61a222356b",
+      "bytes": 25909
+    },
+    "BLIND2.md": {
+      "url": "https://github.com/fenghu-163/makefun-entries/blob/38b88c14c16350676932a112897086434854e9bb/BLIND2.md",
+      "sha256": "c1787f677a2ff11ee6428719977fb1efe621d98a25191a19835605812dca9e22",
+      "bytes": 8303
+    }
+  },
+  "scope": "Prior diagnostics and local metadata only. No new bundle, scoring, eligibility or account check.",
+  "cases": {
+    "WeightedTile": {
+      "commit": "f3f79176e1054db55bf61be0a636e854e2595341",
+      "files": {
+        "LICENSE": {
+          "bytes": 1083,
+          "sha256": "dbc8339b17795a3a954acdd02e06049c6cd5497b3f9f8d95bd6d9fde8cdbcc76"
+        },
+        "README.md": {
+          "bytes": 1266,
+          "sha256": "6d683531e80b3d800fdd15520c54d0651d8926164ff5507d3ac9f71e509b03ee"
+        },
+        "main.py": {
+          "bytes": 4056,
+          "sha256": "987233beb03a3d57a09c825601f496fcf7d1025a7f9626bcc9171ec24de379f6"
+        }
+      },
+      "totalBytes": 6405,
+      "rootTrees": [
+        [
+          "LICENSE",
+          "main.py"
+        ]
+      ],
+      "kitManifestMatchesDetail": true,
+      "verifiedKitFiles": {
+        "competition.yaml": "3e7aa0943a58775fb5f88d56f11255a74a26cd87b6a6ea024c9515842b29aef9",
+        "RULES.txt": "ee795bc9d514156ca8deebf973da78c26f080bcf043e014f3fd04439a6f61a9f",
+        "cli/makefun.mjs": "b0e9847d25bc3468688dab722a896b111394a1b41986608e53505efe27d48d01"
+      },
+      "oldIndex": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/db55bd21c0b07433640c83b08d538f4656c9502d/evidence/weightedtile.json",
+        "sha256": "1dcb917f9895ded5d1045b78499fe309c3171b5427385834d7f979b857fbe0e4",
+        "bytes": 10115
+      },
+      "originalsByMarker": {
+        "matched": 6,
+        "workerDispatch": 6,
+        "agentsInstructionMarker": 6,
+        "tokenMarker": 6,
+        "explicitParentId": 0
+      },
+      "legacyOnly": {
+        "file": "archive-check.json",
+        "sha256": "fe3807b430663d0bb0bef25f53344a3da43142f6039a13e7d12f38ca777f016a",
+        "commit": "47cad9d05266459307f7129f375402f398dbde55",
+        "sameCommit": false,
+        "accounted": 90,
+        "counted": 98,
+        "failed": [
+          "transcripts_run_record"
+        ]
+      },
+      "latestDryRun": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/962d3e3e877ad70fc3835b177c9ccdd7f16f5ae7/evidence2/bundle.log",
+        "sha256": "c9447505cb685f5ad01de46a194324b7592a8a1398738610c88f8446848afb65",
+        "bytes": 152,
+        "firstMissing": "--prompt-file"
+      },
+      "latestDiagnostic": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/962d3e3e877ad70fc3835b177c9ccdd7f16f5ae7/evidence2/check.log",
+        "sha256": "16671bb2e27859fbf73275c02f30f74840ecd72cb8bc0a1b2c0790d3230fff03",
+        "bytes": 13499,
+        "mode": "noTranscripts",
+        "failed": [
+          "transcripts_present"
+        ],
+        "readme": "pass",
+        "source": "pass"
+      },
+      "priorPublicGrade": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/962d3e3e877ad70fc3835b177c9ccdd7f16f5ae7/evidence/grade.out",
+        "sha256": "1f61825ce5d9d13897edf3eee8158326c254dd49a5e448b93f493c37cd011da2",
+        "bytes": 4081,
+        "scores": {
+          "passed": 1,
+          "score": 100,
+          "tests_passed": 2,
+          "tests_total": 2
+        }
+      }
+    },
+    "GameOfLife": {
+      "commit": "418984a9338689f64f93752d1ae0a12ef27a5adf",
+      "files": {
+        "LICENSE": {
+          "bytes": 1081,
+          "sha256": "0c78ee678fba94ba0324b652f5144f590842ffdf3dfab81e94b8b0251574db2f"
+        },
+        "main.py": {
+          "bytes": 7584,
+          "sha256": "939c10252d96aecb125dc56c881faeca41b7530c3f505e50fc3197f4d7a754df"
+        },
+        "verify.py": {
+          "bytes": 8676,
+          "sha256": "0ebe9bd4751efa8b75a37dde448b97858c1e25404b94130e379a6fcb3c0a955b"
+        }
+      },
+      "totalBytes": 17341,
+      "rootTrees": [
+        [
+          "LICENSE",
+          "main.py"
+        ]
+      ],
+      "kitManifestMatchesDetail": true,
+      "verifiedKitFiles": {
+        "competition.yaml": "475a454ccf17a34ab302596d04214d0d9b11d82b34529d1bcc35ce887f1fea9c",
+        "RULES.txt": "9fd147134e26cb0758f1f40aa620c97885ffe502de2be35b219ddf11bf8ea638",
+        "cli/makefun.mjs": "b0e9847d25bc3468688dab722a896b111394a1b41986608e53505efe27d48d01"
+      },
+      "oldIndex": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/db55bd21c0b07433640c83b08d538f4656c9502d/evidence/gameoflife.json",
+        "sha256": "fa8d80bae85a1044c8da700baf1ba77fac4a4f4b6252f15e58e9028486f3d01e",
+        "bytes": 9397
+      },
+      "originalsByMarker": {
+        "matched": 5,
+        "workerDispatch": 5,
+        "agentsInstructionMarker": 5,
+        "tokenMarker": 5,
+        "explicitParentId": 0
+      },
+      "legacyOnly": {
+        "file": "check-final.json",
+        "sha256": "c12350478add177b18dd40268b479dc6f822193190ec5e6a366720b4fd7a169c",
+        "commit": "418984a9338689f64f93752d1ae0a12ef27a5adf",
+        "sameCommit": true,
+        "accounted": 126,
+        "counted": 392,
+        "failed": [
+          "transcripts_run_record"
+        ]
+      },
+      "latestDryRun": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/0f6433ef24a4b92dc9c5da879b60a2bd70221e06/evidence/bundle2.err",
+        "sha256": "fc43aea23c3f24d682dfd94f826cc184b0ecf3bb88a90b95cd6c31ea792fad5f",
+        "bytes": 145,
+        "firstMissing": "--prompt-file"
+      },
+      "latestDiagnostic": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/0f6433ef24a4b92dc9c5da879b60a2bd70221e06/evidence/results2.json",
+        "sha256": "ee5ed8d6a5e35c0329e0d2b68745c49c93f26f01c78e63a2876647051c5beee0",
+        "bytes": 4717,
+        "mode": "legacyOnly",
+        "failed": [
+          "transcripts_run_record"
+        ],
+        "readme": "skip",
+        "source": "pass"
+      },
+      "priorPublicGrade": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/0f6433ef24a4b92dc9c5da879b60a2bd70221e06/evidence/results2.json",
+        "sha256": "ee5ed8d6a5e35c0329e0d2b68745c49c93f26f01c78e63a2876647051c5beee0",
+        "bytes": 4717,
+        "scores": {
+          "passed": 1,
+          "score": 100,
+          "tests_passed": 2,
+          "tests_total": 2
+        }
+      }
+    },
+    "KenKen": {
+      "commit": "5dbb7e493063e9f7e5fa08bb61a157bfbe792e64",
+      "files": {
+        ".gitattributes": {
+          "bytes": 19,
+          "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c"
+        },
+        "LICENSE": {
+          "bytes": 1094,
+          "sha256": "0aa5c014bac00f2d19e1b4d12e6625bd51f96cae9f403dd6acb9df81bc30c16f"
+        },
+        "build.py": {
+          "bytes": 1340,
+          "sha256": "e895b018f2d3fd30d942b78d1439dc5a2c6a9732ae4e32901f2acde0129ee3cd"
+        },
+        "domains.txt": {
+          "bytes": 712833,
+          "sha256": "4c7044a0f68332e67a33d48cd3afaeddaa306539dd595638182ebb6744beeb87"
+        },
+        "main.py": {
+          "bytes": 7942,
+          "sha256": "01c25622fe69c139b9efde388e24e8e10f76f151fb1e9acf19f73f8e22a8f442"
+        }
+      },
+      "totalBytes": 723228,
+      "rootTrees": [
+        [
+          ".gitattributes",
+          "LICENSE",
+          "main.py"
+        ]
+      ],
+      "kitManifestMatchesDetail": true,
+      "verifiedKitFiles": {
+        "competition.yaml": "dd404a536b78848f9fce1ff16b93e1d21d0ea54e62760fb44c48753fa015a7ac",
+        "RULES.txt": "e22b794602e2a3a15284e93abbd6bf0aa6fc11d8659ef28923390e53268ee0bb",
+        "cli/makefun.mjs": "b0e9847d25bc3468688dab722a896b111394a1b41986608e53505efe27d48d01"
+      },
+      "oldIndex": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/db55bd21c0b07433640c83b08d538f4656c9502d/evidence/kenkencage.json",
+        "sha256": "1272d25f54608b9a1e8d15ce5d53dd5646856d84f954b8e9a13dda000d4933ae",
+        "bytes": 11357
+      },
+      "originalsByMarker": {
+        "matched": 5,
+        "workerDispatch": 5,
+        "agentsInstructionMarker": 5,
+        "tokenMarker": 5,
+        "explicitParentId": 0
+      },
+      "legacyOnly": {
+        "file": "check-latest.json",
+        "sha256": "a764d98eaab3e0686fbfcf3c1e272aae9f640787233e8da3113440dad1d37b93",
+        "commit": "bee1beb4c494e91fabc2ce72e294e4d103a35bd1",
+        "sameCommit": false,
+        "accounted": 210,
+        "counted": 270,
+        "failed": [
+          "transcripts_run_record"
+        ]
+      },
+      "latestDryRun": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/ce930f8651365968abb499c05402ddf5ca833cfd/evidence2/kenkencage-bundle.err",
+        "sha256": "fc43aea23c3f24d682dfd94f826cc184b0ecf3bb88a90b95cd6c31ea792fad5f",
+        "bytes": 145,
+        "firstMissing": "--prompt-file"
+      },
+      "latestDiagnostic": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/ce930f8651365968abb499c05402ddf5ca833cfd/evidence2/kenkencage-check.out",
+        "sha256": "1102666c974f333e6e7433941172300e531a884920cc05a07b4202862b0ad4c4",
+        "bytes": 17772,
+        "mode": "noTranscripts",
+        "failed": [
+          "transcripts_present"
+        ],
+        "readme": "skip",
+        "source": "pass"
+      },
+      "priorPublicGrade": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/ce930f8651365968abb499c05402ddf5ca833cfd/evidence2/kenkencage-grade-local.out",
+        "sha256": "7869855c748a1d101015c00bc0d462fc6e8393920b23dcae38b183cf5140e78b",
+        "bytes": 4226,
+        "scores": {
+          "passed": 1,
+          "score": 100,
+          "tests_passed": 3,
+          "tests_total": 3
+        }
+      }
+    },
+    "TSP": {
+      "commit": "45df0aaee784ab8542f81ceca970091e01ba1212",
+      "files": {
+        "LICENSE": {
+          "bytes": 1080,
+          "sha256": "6dd567d307bbc99da038e2a6e8951548aa7f17d2d0ffec2a6264e98db5dd4c50"
+        },
+        "main.py": {
+          "bytes": 10547,
+          "sha256": "71f13f00c2ba7c4ff3328b70e6883cc2e3a22fcb7b16f397ecd4bbe65112b10f"
+        },
+        "verify.py": {
+          "bytes": 4944,
+          "sha256": "bd9fdbf366fd8de0c685ada04d22c20b768a8db35aebc6b7ca3d42c466fc9623"
+        }
+      },
+      "totalBytes": 16571,
+      "rootTrees": [
+        [
+          "main.py"
+        ]
+      ],
+      "kitManifestMatchesDetail": true,
+      "verifiedKitFiles": {
+        "competition.yaml": "c81afc9a2fbfa483cc7579fd5700c79b217f2ce981da3a4f08891350d98ab9cf",
+        "RULES.txt": "d75820659645431dc40c5988915a135413d9e32c073a1079417b77bf8fa74c7c",
+        "cli/makefun.mjs": "b0e9847d25bc3468688dab722a896b111394a1b41986608e53505efe27d48d01"
+      },
+      "oldIndex": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/db55bd21c0b07433640c83b08d538f4656c9502d/evidence/tsp.json",
+        "sha256": "4f8859ff89a570c862b4419f8dceb45a63173b2f9997d2bca80c0610c3435ae7",
+        "bytes": 9441
+      },
+      "originalsByMarker": {
+        "matched": 5,
+        "workerDispatch": 5,
+        "agentsInstructionMarker": 5,
+        "tokenMarker": 5,
+        "explicitParentId": 0
+      },
+      "legacyOnly": {
+        "file": "check-worker.json",
+        "sha256": "56e78a962a9bd8d452b8f5d5fc0149b0cd80fc08128d93861dacb7857f5ec8a0",
+        "commit": "45df0aaee784ab8542f81ceca970091e01ba1212",
+        "sameCommit": true,
+        "accounted": 195,
+        "counted": 404,
+        "failed": [
+          "transcripts_run_record"
+        ]
+      },
+      "latestDryRun": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/ce930f8651365968abb499c05402ddf5ca833cfd/evidence2/tsp-bundle.err",
+        "sha256": "fc43aea23c3f24d682dfd94f826cc184b0ecf3bb88a90b95cd6c31ea792fad5f",
+        "bytes": 145,
+        "firstMissing": "--prompt-file"
+      },
+      "latestDiagnostic": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/ce930f8651365968abb499c05402ddf5ca833cfd/evidence2/tsp-check.out",
+        "sha256": "4e777d2c581293470d12b716f6aa7c5d89df800b78c5017be4c439ceec3401da",
+        "bytes": 17689,
+        "mode": "noTranscripts",
+        "failed": [
+          "transcripts_present"
+        ],
+        "readme": "skip",
+        "source": "pass"
+      },
+      "priorPublicGrade": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/ce930f8651365968abb499c05402ddf5ca833cfd/evidence2/tsp-grade-local.out",
+        "sha256": "0c373eeebef92c7f4c1f3578667683349deaac3b41ba1ae249c7e2b90dd34d57",
+        "bytes": 4067,
+        "scores": {
+          "passed": 1,
+          "score": 100,
+          "tests_passed": 2,
+          "tests_total": 2
+        }
+      }
+    },
+    "Knight": {
+      "commit": "2cfb95d6cd6a8dddd9660b4050ac78ad23835ddc",
+      "files": {
+        "LICENSE": {
+          "bytes": 1117,
+          "sha256": "12b98796cf60dacc2918212eb23bceadb6ff18868def82456f8422e392b510ed"
+        },
+        "main.py": {
+          "bytes": 7042,
+          "sha256": "7215325381b8ff7f1a3f7437601f2b85a1a93a7cff2e37be99a9a0fcc51bde8d"
+        }
+      },
+      "totalBytes": 8159,
+      "rootTrees": [
+        [
+          "LICENSE",
+          "main.py"
+        ]
+      ],
+      "kitManifestMatchesDetail": true,
+      "verifiedKitFiles": {
+        "competition.yaml": "c051a66c48aca01c7b95bb326763c8faca374640b9fe949c1755e2868457d3c5",
+        "RULES.txt": "83ca8d9b6314b4b155eec324ee62ebdd5ecd1b5c59a9550da38f811f439533a4",
+        "cli/makefun.mjs": "b0e9847d25bc3468688dab722a896b111394a1b41986608e53505efe27d48d01"
+      },
+      "oldIndex": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/db55bd21c0b07433640c83b08d538f4656c9502d/evidence/knight.json",
+        "sha256": "4764da6b178882e914594ce0665dbf072f52167ee3ea7f1b22d6280bd2e206d6",
+        "bytes": 9238
+      },
+      "originalsByMarker": {
+        "matched": 4,
+        "workerDispatch": 4,
+        "agentsInstructionMarker": 4,
+        "tokenMarker": 4,
+        "explicitParentId": 0
+      },
+      "legacyOnly": {
+        "file": "check-lf.json",
+        "sha256": "1a88dfbd1d124ca06980c191ac336ea561141b372cac352bbadc7754e8a9e1d9",
+        "commit": "2cfb95d6cd6a8dddd9660b4050ac78ad23835ddc",
+        "sameCommit": true,
+        "accounted": 0,
+        "counted": 171,
+        "failed": [
+          "thinking_reproduces",
+          "thinking_revised",
+          "transcripts_run_record"
+        ]
+      },
+      "latestDryRun": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/ca184fcaf8d630bb7963a6123d82f5b2e5b2908b/evidence/bundle.err",
+        "sha256": "fc43aea23c3f24d682dfd94f826cc184b0ecf3bb88a90b95cd6c31ea792fad5f",
+        "bytes": 145,
+        "firstMissing": "--prompt-file"
+      },
+      "latestDiagnostic": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/ca184fcaf8d630bb7963a6123d82f5b2e5b2908b/evidence/recheck.out",
+        "sha256": "3ce1e38a1b271c86b9e79fa00fdfc668228dd4bf113e4d207de87f8b069968a7",
+        "bytes": 13473,
+        "mode": "noTranscripts",
+        "failed": [
+          "transcripts_present"
+        ],
+        "readme": "skip",
+        "source": "pass",
+        "nativePreRunOnly": {
+          "url": "https://github.com/fenghu-163/makefun-entries/blob/ca184fcaf8d630bb7963a6123d82f5b2e5b2908b/evidence/preRun.json",
+          "sha256": "9bf8962ec1c7e449820363bb68abe5db283fb335b31dfddd5080fc26006b3fc9",
+          "bytes": 365,
+          "failed": [
+            "thinking_reproduces",
+            "thinking_revised",
+            "transcripts_run_record"
+          ]
+        }
+      },
+      "priorPublicGrade": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/ca184fcaf8d630bb7963a6123d82f5b2e5b2908b/evidence/grade.json",
+        "sha256": "f70454e753537425225c95db8c528121a139bb02e31f42631ba9e2e1d28fe061",
+        "bytes": 4151,
+        "scores": {
+          "passed": 1,
+          "score": 100,
+          "tests_passed": 3,
+          "tests_total": 3
+        }
+      }
+    }
+  }
+}
