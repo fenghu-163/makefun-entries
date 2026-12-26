@@ -1,0 +1,521 @@
+{
+  "snapshotUTC": "2026-12-26T23:00:34+00:00",
+  "scope": "Locators only. Use original files privately. Closed transfer workers and unsealed leads are distinct. Audit and review records require an actual-contribution check. This is not an input allowlist.",
+  "run": "run_5706b591f0cc",
+  "sessions": [
+    {
+      "key": "five-readiness",
+      "transferCommit": "2ca01df71a5537073f13516e71e984f561824e10",
+      "dispatch": "ctx_830133746f55",
+      "task": "task_9911fab44b40",
+      "dispatchedShanghai": "2026-12-27T04:12:07+08:00",
+      "status": "completed",
+      "briefFetchedUTC": "2026-12-26T20:12:20.703Z",
+      "workerDone": [
+        {
+          "id": "msg_a177168316b4",
+          "created_at": "2026-12-26 20:27:38",
+          "delivered_at": null
+        }
+      ],
+      "bridgeCorrelations": [
+        {
+          "line": 11153,
+          "endUTC": "2026-12-26T20:12:14.531Z",
+          "startUTC": "2026-12-26T20:12:07.302+00:00",
+          "specUtf16Units": 2217
+        }
+      ],
+      "native": {
+        "localPath": "$CODEX_HOME/sessions/2026/12/27/rollout-2026-12-27T04-12-11-01a2b3fb-7508-7981-8bf5-3ed36b66fa5f.jsonl",
+        "nativeId": "01a2b3fb-7508-7981-8bf5-3ed36b66fa5f",
+        "sha256": "4a2608261cd07396a18c30630e7f1690810c5dafdfb98789c044364821b5410f",
+        "bytes": 1675508,
+        "rows": 468,
+        "firstUTC": "2026-12-26T20:12:14.609Z",
+        "lastUTC": "2026-12-26T20:27:47.746Z",
+        "userRows": {
+          "8": "instructions / environment",
+          "12": "Orca launch"
+        },
+        "fullTaskSpecInToolResultRowsAfterCRLFNormalization": [
+          19
+        ],
+        "hasBaseInstructions": true,
+        "tokenCountRowsWithInfo": 64,
+        "recordedProvider": [
+          "openai"
+        ],
+        "cliVersion": [
+          "0.177.4"
+        ],
+        "turnContextModel": [
+          "gpt-6.3-astra"
+        ],
+        "turnContextEffort": [
+          "ultra"
+        ],
+        "attachedThreadParentId": null,
+        "spawnEdgeParents": [],
+        "matchingLimitedView": {
+          "path": "evidence/readiness-orca.json",
+          "blob": "45fde8f6830bbc4eeb7b83e4ef94565f36efc501",
+          "orcaSessionId": "245fda69-fe84-42a6-9ad6-0cd430e666da",
+          "idFoundInNativeAtRow": 129,
+          "limited": true
+        }
+      },
+      "snapshotIndexes": []
+    },
+    {
+      "key": "five-fixplan",
+      "transferCommit": "1f89780b76f1581067cb539226b5b284541906c0",
+      "dispatch": "ctx_e84fc53f3d9b",
+      "task": "task_1bc791557f5e",
+      "dispatchedShanghai": "2026-12-27T04:29:54+08:00",
+      "status": "completed",
+      "briefFetchedUTC": "2026-12-26T20:30:04.976Z",
+      "workerDone": [
+        {
+          "id": "msg_17c1efded8b6",
+          "created_at": "2026-12-26 20:40:58",
+          "delivered_at": null
+        }
+      ],
+      "bridgeCorrelations": [
+        {
+          "line": 11201,
+          "endUTC": "2026-12-26T20:30:00.139Z",
+          "startUTC": "2026-12-26T20:29:53.766+00:00",
+          "specUtf16Units": 1815
+        }
+      ],
+      "native": {
+        "localPath": "$CODEX_HOME/sessions/2026/12/27/rollout-2026-12-27T04-29-56-01a2b40b-b86f-7ca0-8b77-b734785b4b21.jsonl",
+        "nativeId": "01a2b40b-b86f-7ca0-8b77-b734785b4b21",
+        "sha256": "3db9cd43f4e8ac628320a821786454f34c49a1b1f91c4067d42eed4e49751e74",
+        "bytes": 1374368,
+        "rows": 366,
+        "firstUTC": "2026-12-26T20:30:00.179Z",
+        "lastUTC": "2026-12-26T20:41:05.739Z",
+        "userRows": {
+          "8": "instructions / environment",
+          "12": "Orca launch"
+        },
+        "fullTaskSpecInToolResultRowsAfterCRLFNormalization": [
+          19
+        ],
+        "hasBaseInstructions": true,
+        "tokenCountRowsWithInfo": 51,
+        "recordedProvider": [
+          "openai"
+        ],
+        "cliVersion": [
+          "0.177.4"
+        ],
+        "turnContextModel": [
+          "gpt-6.3-astra"
+        ],
+        "turnContextEffort": [
+          "ultra"
+        ],
+        "attachedThreadParentId": null,
+        "spawnEdgeParents": [],
+        "matchingLimitedView": {
+          "path": "evidence/fixplan-orca.json",
+          "blob": "8d2a0e7155d95223fcacffbba44a2de9e1f65468",
+          "orcaSessionId": "a63cfc43-3020-4a03-9ad9-4386031c585d",
+          "idFoundInNativeAtRow": 90,
+          "limited": true
+        }
+      },
+      "snapshotIndexes": []
+    },
+    {
+      "key": "five-provenance",
+      "transferCommit": "db55bd21c0b07433640c83b08d538f4656c9502d",
+      "dispatch": "ctx_f84db556b5cb",
+      "task": "task_28d32b43e673",
+      "dispatchedShanghai": "2026-12-27T04:49:37+08:00",
+      "status": "completed",
+      "briefFetchedUTC": "2026-12-26T20:49:49.140Z",
+      "workerDone": [
+        {
+          "id": "msg_57c02617c4a7",
+          "created_at": "2026-12-26 21:05:26",
+          "delivered_at": null
+        }
+      ],
+      "bridgeCorrelations": [
+        {
+          "line": 11245,
+          "endUTC": "2026-12-26T20:49:43.692Z",
+          "startUTC": "2026-12-26T20:49:37.231+00:00",
+          "specUtf16Units": 1574
+        }
+      ],
+      "native": {
+        "localPath": "$CODEX_HOME/sessions/2026/12/27/rollout-2026-12-27T04-49-40-01a2b41d-c78c-7493-ae89-b4952c881b86.jsonl",
+        "nativeId": "01a2b41d-c78c-7493-ae89-b4952c881b86",
+        "sha256": "df363813e3ba330a07f0cf175320f1a9b9fa08cb2dd55d1ccb94ffc4dc159906",
+        "bytes": 1746025,
+        "rows": 557,
+        "firstUTC": "2026-12-26T20:49:43.743Z",
+        "lastUTC": "2026-12-26T21:05:32.227Z",
+        "userRows": {
+          "8": "instructions / environment",
+          "12": "Orca launch"
+        },
+        "fullTaskSpecInToolResultRowsAfterCRLFNormalization": [
+          19
+        ],
+        "hasBaseInstructions": true,
+        "tokenCountRowsWithInfo": 76,
+        "recordedProvider": [
+          "openai"
+        ],
+        "cliVersion": [
+          "0.177.4"
+        ],
+        "turnContextModel": [
+          "gpt-6.3-astra"
+        ],
+        "turnContextEffort": [
+          "ultra"
+        ],
+        "attachedThreadParentId": null,
+        "spawnEdgeParents": [],
+        "matchingLimitedView": {
+          "path": "evidence/provenance-orca.json",
+          "blob": "f0e99358a83e2be5ef0019a39f31d799c6879b73",
+          "orcaSessionId": "9910babd-a5f5-47f2-810b-fa426143310c",
+          "idFoundInNativeAtRow": 75,
+          "limited": true
+        }
+      },
+      "snapshotIndexes": []
+    },
+    {
+      "key": "five-runbook",
+      "transferCommit": "e080e5c2da2a800d39adef4c8a23a6e9b3233042",
+      "dispatch": "ctx_1fdf4e72c58f",
+      "task": "task_9846b55e94c6",
+      "dispatchedShanghai": "2026-12-27T05:09:41+08:00",
+      "status": "completed",
+      "briefFetchedUTC": "2026-12-26T21:09:53.095Z",
+      "workerDone": [
+        {
+          "id": "msg_5cf7ce7b1046",
+          "created_at": "2026-12-26 21:26:15",
+          "delivered_at": null
+        }
+      ],
+      "bridgeCorrelations": [
+        {
+          "line": 11289,
+          "endUTC": "2026-12-26T21:09:47.721Z",
+          "startUTC": "2026-12-26T21:09:41.141+00:00",
+          "specUtf16Units": 1626
+        }
+      ],
+      "native": {
+        "localPath": "$CODEX_HOME/sessions/2026/12/27/rollout-2026-12-27T05-09-44-01a2b430-2727-71f3-bf0d-06fde0afc97e.jsonl",
+        "nativeId": "01a2b430-2727-71f3-bf0d-06fde0afc97e",
+        "sha256": "17a287f7f7a3ce4f42d93c7bddbe8eca4ae502b40eb6222569f0daf8037c2217",
+        "bytes": 1491748,
+        "rows": 478,
+        "firstUTC": "2026-12-26T21:09:47.826Z",
+        "lastUTC": "2026-12-26T21:26:21.398Z",
+        "userRows": {
+          "8": "instructions / environment",
+          "12": "Orca launch"
+        },
+        "fullTaskSpecInToolResultRowsAfterCRLFNormalization": [
+          19
+        ],
+        "hasBaseInstructions": true,
+        "tokenCountRowsWithInfo": 67,
+        "recordedProvider": [
+          "openai"
+        ],
+        "cliVersion": [
+          "0.177.4"
+        ],
+        "turnContextModel": [
+          "gpt-6.3-astra"
+        ],
+        "turnContextEffort": [
+          "ultra"
+        ],
+        "attachedThreadParentId": null,
+        "spawnEdgeParents": [],
+        "matchingLimitedView": {
+          "path": "evidence/runbook-orca.json",
+          "blob": "b88cf5996d0c025b559c8d593491d9dcb4dfb9b6",
+          "orcaSessionId": "e49bbb5c-14d4-46dc-86cb-12e900c92f74",
+          "idFoundInNativeAtRow": 115,
+          "limited": true
+        }
+      },
+      "snapshotIndexes": []
+    },
+    {
+      "key": "five-runbook-blind",
+      "transferCommit": "c736d0679035eff5397a00830efef8f9f1118cda",
+      "dispatch": "ctx_ec6fa82b510c",
+      "task": "task_1dce2b25a79b",
+      "dispatchedShanghai": "2026-12-27T05:29:45+08:00",
+      "status": "completed",
+      "briefFetchedUTC": "2026-12-26T21:29:57.123Z",
+      "workerDone": [
+        {
+          "id": "msg_ccabc3796636",
+          "created_at": "2026-12-26 21:41:31",
+          "delivered_at": null
+        }
+      ],
+      "bridgeCorrelations": [
+        {
+          "line": 11334,
+          "endUTC": "2026-12-26T21:29:51.644Z",
+          "startUTC": "2026-12-26T21:29:45.226+00:00",
+          "specUtf16Units": 1710
+        }
+      ],
+      "native": {
+        "localPath": "$CODEX_HOME/sessions/2026/12/27/rollout-2026-12-27T05-29-48-01a2b442-85c6-7ef3-8840-02f22d3e6ee9.jsonl",
+        "nativeId": "01a2b442-85c6-7ef3-8840-02f22d3e6ee9",
+        "sha256": "b34de2ae09658c367d0d6eaaa3d751ccfb2a7a5eb0590e5aa49fe5deb1c9c1b7",
+        "bytes": 1337252,
+        "rows": 414,
+        "firstUTC": "2026-12-26T21:29:51.670Z",
+        "lastUTC": "2026-12-26T21:41:37.435Z",
+        "userRows": {
+          "8": "instructions / environment",
+          "12": "Orca launch"
+        },
+        "fullTaskSpecInToolResultRowsAfterCRLFNormalization": [
+          19
+        ],
+        "hasBaseInstructions": true,
+        "tokenCountRowsWithInfo": 55,
+        "recordedProvider": [
+          "openai"
+        ],
+        "cliVersion": [
+          "0.177.4"
+        ],
+        "turnContextModel": [
+          "gpt-6.3-astra"
+        ],
+        "turnContextEffort": [
+          "ultra"
+        ],
+        "attachedThreadParentId": null,
+        "spawnEdgeParents": [],
+        "matchingLimitedView": {
+          "path": "evidence/blind-orca.json",
+          "blob": "cd4ff5a5c8992ad7eeb5cdad6ded96b0cf960c05",
+          "orcaSessionId": "7a0364fa-36a3-46a6-a23d-7dd6d83f5ace",
+          "idFoundInNativeAtRow": 140,
+          "limited": true
+        }
+      },
+      "snapshotIndexes": []
+    },
+    {
+      "key": "prov-locator1",
+      "transferCommit": null,
+      "dispatch": "ctx_d0c58d18c2a5",
+      "task": "task_e1d1188386c9",
+      "dispatchedShanghai": "2026-12-27T05:49:22+08:00",
+      "status": "dispatched",
+      "briefFetchedUTC": "2026-12-26T21:49:33.878Z",
+      "workerDone": [],
+      "bridgeCorrelations": [
+        {
+          "line": 11373,
+          "endUTC": "2026-12-26T21:49:28.582Z",
+          "startUTC": "2026-12-26T21:49:21.800+00:00",
+          "specUtf16Units": 1811
+        }
+      ],
+      "native": {
+        "localPath": "$CODEX_HOME/sessions/2026/12/27/rollout-2026-12-27T05-49-25-01a2b454-7b15-7e91-ab07-6869426ffe85.jsonl",
+        "nativeId": "01a2b454-7b15-7e91-ab07-6869426ffe85",
+        "unsealed": true
+      },
+      "snapshotIndexes": []
+    },
+    {
+      "key": "five-rehearsal",
+      "transferCommit": null,
+      "dispatch": "ctx_342910aa9cdc",
+      "task": "task_072aaa4b000e",
+      "dispatchedShanghai": "2026-12-27T05:49:46+08:00",
+      "status": "dispatched",
+      "briefFetchedUTC": "2026-12-26T21:49:57.528Z",
+      "workerDone": [],
+      "bridgeCorrelations": [
+        {
+          "line": 11381,
+          "endUTC": "2026-12-26T21:49:52.093Z",
+          "startUTC": "2026-12-26T21:49:45.795+00:00",
+          "specUtf16Units": 1811
+        }
+      ],
+      "native": {
+        "localPath": "$CODEX_HOME/sessions/2026/12/27/rollout-2026-12-27T05-49-48-01a2b454-d72a-7e33-baf7-e72080f8a2cf.jsonl",
+        "nativeId": "01a2b454-d72a-7e33-baf7-e72080f8a2cf",
+        "unsealed": true
+      },
+      "snapshotIndexes": []
+    },
+    {
+      "key": "five-freeze",
+      "transferCommit": "ce917318c59ac83c797a552dc910dd9820edca2d",
+      "dispatch": "ctx_3a6876421da8",
+      "task": "task_bdf39af8eaa8",
+      "dispatchedShanghai": "2026-12-27T05:49:58+08:00",
+      "status": "completed",
+      "briefFetchedUTC": "2026-12-26T21:50:10.036Z",
+      "workerDone": [
+        {
+          "id": "msg_0ab4e16c8e7f",
+          "created_at": "2026-12-26 21:52:36",
+          "delivered_at": null
+        }
+      ],
+      "bridgeCorrelations": [
+        {
+          "line": 11385,
+          "endUTC": "2026-12-26T21:50:04.384Z",
+          "startUTC": "2026-12-26T21:49:57.948+00:00",
+          "specUtf16Units": 1626
+        }
+      ],
+      "native": {
+        "localPath": "$CODEX_HOME/sessions/2026/12/27/rollout-2026-12-27T05-50-01-01a2b455-06f3-7d40-bd0a-39e32934cd65.jsonl",
+        "nativeId": "01a2b455-06f3-7d40-bd0a-39e32934cd65",
+        "sha256": "e6019d0fc29b269a76907fd12709c019d6e81d53ab69c090822131b43c29cef0",
+        "bytes": 337516,
+        "rows": 137,
+        "firstUTC": "2026-12-26T21:50:04.430Z",
+        "lastUTC": "2026-12-26T21:52:41.143Z",
+        "userRows": {
+          "8": "instructions / environment",
+          "12": "Orca launch"
+        },
+        "fullTaskSpecInToolResultRowsAfterCRLFNormalization": [
+          24
+        ],
+        "hasBaseInstructions": true,
+        "tokenCountRowsWithInfo": 22,
+        "recordedProvider": [
+          "openai"
+        ],
+        "cliVersion": [
+          "0.177.4"
+        ],
+        "turnContextModel": [
+          "gpt-6.3-astra"
+        ],
+        "turnContextEffort": [
+          "low"
+        ],
+        "attachedThreadParentId": null,
+        "spawnEdgeParents": [],
+        "matchingLimitedView": {
+          "path": "evidence/orca.json",
+          "blob": "82389e7284d8a769d504f30f99a566e4f83b2cea",
+          "orcaSessionId": "50ce9487-c622-4dec-98b2-809939a8643e",
+          "idFoundInNativeAtRow": 99,
+          "limited": true
+        }
+      },
+      "snapshotIndexes": []
+    },
+    {
+      "key": "prov-locate-wt-life2",
+      "transferCommit": null,
+      "dispatch": "ctx_d9d7e350ec35",
+      "task": "task_eec9197f1fca",
+      "dispatchedShanghai": "2026-12-27T06:49:47+08:00",
+      "status": "dispatched",
+      "briefFetchedUTC": "2026-12-26T22:50:09.909Z",
+      "workerDone": [],
+      "bridgeCorrelations": [
+        {
+          "line": 11535,
+          "endUTC": "2026-12-26T22:49:53.981Z",
+          "startUTC": "2026-12-26T22:49:47.552+00:00",
+          "specUtf16Units": 1544
+        }
+      ],
+      "native": {
+        "localPath": "$CODEX_HOME/sessions/2026/12/27/rollout-2026-12-27T06-49-50-01a2b48b-cd0e-7af2-977b-de24c2c0f5ed.jsonl",
+        "nativeId": "01a2b48b-cd0e-7af2-977b-de24c2c0f5ed",
+        "unsealed": true
+      },
+      "snapshotIndexes": []
+    },
+    {
+      "key": "five-rehearsal2",
+      "transferCommit": "c115dd21ba983f2cb8429eb7def2daa83aeb7180",
+      "dispatch": "ctx_b647b3fe9e57",
+      "task": "task_d0cf385b14fa",
+      "dispatchedShanghai": "2026-12-27T06:50:11+08:00",
+      "status": "completed",
+      "briefFetchedUTC": "2026-12-26T22:50:22.395Z",
+      "workerDone": [
+        {
+          "id": "msg_34a2287c7d4d",
+          "created_at": "2026-12-26 22:56:35",
+          "delivered_at": null
+        }
+      ],
+      "bridgeCorrelations": [
+        {
+          "line": 11543,
+          "endUTC": "2026-12-26T22:50:17.329Z",
+          "startUTC": "2026-12-26T22:50:10.798+00:00",
+          "specUtf16Units": 1548
+        }
+      ],
+      "native": {
+        "localPath": "$CODEX_HOME/sessions/2026/12/27/rollout-2026-12-27T06-50-14-01a2b48c-27d5-7fa0-b7ef-fe80bb4f989d.jsonl",
+        "nativeId": "01a2b48c-27d5-7fa0-b7ef-fe80bb4f989d",
+        "sha256": "da9a44e62400672fdac6a4d293219f95eef0942be7379bb6e49680dd500a531a",
+        "bytes": 881744,
+        "rows": 202,
+        "firstUTC": "2026-12-26T22:50:17.382Z",
+        "lastUTC": "2026-12-26T22:56:41.775Z",
+        "userRows": {
+          "8": "instructions / environment",
+          "12": "Orca launch"
+        },
+        "fullTaskSpecInToolResultRowsAfterCRLFNormalization": [
+          19
+        ],
+        "hasBaseInstructions": true,
+        "tokenCountRowsWithInfo": 27,
+        "recordedProvider": [
+          "openai"
+        ],
+        "cliVersion": [
+          "0.177.4"
+        ],
+        "turnContextModel": [
+          "gpt-6.3-astra"
+        ],
+        "turnContextEffort": [
+          "ultra"
+        ],
+        "attachedThreadParentId": null,
+        "spawnEdgeParents": [],
+        "matchingLimitedView": null
+      },
+      "snapshotIndexes": []
+    }
+  ]
+}

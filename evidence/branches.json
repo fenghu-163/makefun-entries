@@ -1,0 +1,1206 @@
+{
+  "repository": "https://github.com/fenghu-163/makefun-entries",
+  "tipCaptureUTC": "2026-12-26T22:57:23+00:00",
+  "scope": "Relevant transfer tips for 20261226 and 20261227 as listed below. All reachable commits inspected. Selected paths are repository-relative. Blob-keyed views and archive records are deduplicated. Keyword lines are navigation aids only.",
+  "commitCount": 35,
+  "commitsAndRootTrees": {
+    "c115dd21ba983f2cb8429eb7def2daa83aeb7180": "a50e3ea0fffecdf1de8617b03f2e02ff6328e3ce",
+    "714b28fab9ef8db1b260b9d2877783721fbc97d8": "ff6d5fd5ae154c96d96416019ce688689ec1a1fa",
+    "ce917318c59ac83c797a552dc910dd9820edca2d": "f556396952ca29d1ccfbdb31d081038c0b324264",
+    "c736d0679035eff5397a00830efef8f9f1118cda": "b31cbe44212c05bd5fd7c6b2ee71cab1b2f95ac1",
+    "0f6433ef24a4b92dc9c5da879b60a2bd70221e06": "0330b0773478118083d716eeb1e306b7c3493821",
+    "962d3e3e877ad70fc3835b177c9ccdd7f16f5ae7": "21ec3f995e0fe7ad8540881155fdc3a79b5e230b",
+    "e080e5c2da2a800d39adef4c8a23a6e9b3233042": "d1566b6f1630e23a64071f71661d063f5b1b12e2",
+    "38b88c14c16350676932a112897086434854e9bb": "4b1b52ff1940424781f094b058e3047abf49398e",
+    "629a3ab4442f917c4bb0968aa745ac43f5e649d4": "9f457de3de5bf37d52ed3126cbaf16b5cb950324",
+    "4cb07e4fbde618faaee4ce31a7404ffa6d492d96": "7e5db4bcd1ab775e782e97b5ea152b6a55eb38ab",
+    "f3f79176e1054db55bf61be0a636e854e2595341": "a28811c769ca9240a8c194ce2f2cde413945fa51",
+    "db55bd21c0b07433640c83b08d538f4656c9502d": "f22b03e419e58f13fec2bba21ebc1d5756296cd6",
+    "c188ef58bf36c96d5981d2bb97b0f252f852c9e5": "341c6f4a036074874848dae37d1708328dc8b8cb",
+    "885cc3005deac8377cbc0ade4d32cf097a5e1bcf": "36a0af92e4313f1baf92590278e790bf0c68592f",
+    "350846ab66a831bbb97955237bd89ae42430d415": "565ff3a6f840783136662ec1922870a2862faaaf",
+    "1f89780b76f1581067cb539226b5b284541906c0": "f45871d04ad9c4c4da00149d5af52b991f519da1",
+    "2975cb8092a8d761efd03a97eba4c6fc5a82407d": "75fb9aa4f45e44e3fe2db44b96601ccb787964b6",
+    "6f2686c2ae8fdc3bb7b50cd9711f34d92494822b": "a25275fec04885939c1c353a97e9e36456855688",
+    "f55e6288e95519e010949558a741f826c1ddaa56": "8ec44649f653bca31de1164f81bad7eda4531117",
+    "2ca01df71a5537073f13516e71e984f561824e10": "9b85a41b123b71fcafae11ae472d8925065ee746",
+    "f8791861e29df0f5053603669faf0da698cd3051": "334e366aaaa0c289ff79c419621e3c6f09d526a1",
+    "cc5492ac51fe69b6ef7da91e6ba5af22919f2985": "225de9ce96b3152198a280c7ae0b1c22ab9a3ae1",
+    "c6f1af5529115fcbfb4a7b7ea0f7c6cadae9d80e": "69c36cae0e5cdfd66b9dce3210d659259fe9861e",
+    "42b8214875cdc216fa8b87c55a76cf211d94de9f": "0025ecd1f0f18654d5341bea8af2afc49442f71c",
+    "1ef7615ae10a02eae17c5dafa1261fd01428e729": "3ef0d1441420ce8c066eb56eb1f4b6ee09ffea51",
+    "b6a55620aa762c03c538b2f5bd553a981443ea10": "71b1118ad39498dda3c3fb4df2172ce70e71562a",
+    "bf5c77f2e2610ec3611c460602d37cc148b41316": "990c4a94a6610bf69d8c5240fa65562fda9cc208",
+    "ee4c9698e916310ba314394070c67bc751999c91": "71b1118ad39498dda3c3fb4df2172ce70e71562a",
+    "bd6c4935eee1321b8faae81e9ddd11bfae8f5b2d": "3ef0d1441420ce8c066eb56eb1f4b6ee09ffea51",
+    "9a2659603c66035edca8e78f2afeef42842b4bfa": "400490a63e4a0c62063c3fed7f4c162c0748a8c7",
+    "f8cfadd409bfdd1a7b98f0c5b852d66403dd1640": "60303a280eab85affd220a8abc0b2a0c88d1b025",
+    "6c452e88be34a5d3204f1f087d4c5b6451000aca": "1c986ff6004388d3897a563691db0c578c4446d2",
+    "47cad9d05266459307f7129f375402f398dbde55": "71b1118ad39498dda3c3fb4df2172ce70e71562a",
+    "afe277f06149536b5f28272bba0f6662196fe429": "04ce9064a460e6bccf28a6fbc7ff887f8cce9516",
+    "8ea3a25104f852e7be4033a655738af2e8026c42": "8a2b8f2e63e07cbd7e43b66d6aceb743d41107c0"
+  },
+  "uniqueBlobCount": 326,
+  "validSingleJSONBlobs": 142,
+  "recordSignatures": [],
+  "nameHitResolvedAsBenchmarkTimingRows": [
+    [
+      "ecc7cc3b1cfb94a7dcf30341e70a0d316ffca6c5",
+      [
+        "evidence/blind/original.json"
+      ],
+      "name"
+    ]
+  ],
+  "tips": {
+    "gameoflife-prerun": {
+      "branch": "transfer-20261226-gameoflife-prerun",
+      "commit": "f8cfadd409bfdd1a7b98f0c5b852d66403dd1640",
+      "tree": "60303a280eab85affd220a8abc0b2a0c88d1b025",
+      "fileCount": 5,
+      "selectedFiles": {
+        "REPORT.md": "bca071caa11646e3af73c996b6967c0cc12e001b",
+        "transcripts.tar.gz": "aa3ec4a922bf0ffcaef95e5b514eb709165762c6"
+      }
+    },
+    "weightedtile-prerun": {
+      "branch": "transfer-20261226-weightedtile-prerun",
+      "commit": "6c452e88be34a5d3204f1f087d4c5b6451000aca",
+      "tree": "1c986ff6004388d3897a563691db0c578c4446d2",
+      "fileCount": 4,
+      "selectedFiles": {
+        "REPORT.md": "d52e6cfc91f3a5441806b4c610f8dbe6abd8bf68",
+        "transcripts.tar.gz": "da7a3cd1b543a3547eb5c36bfe54b343b0bbda9e"
+      }
+    },
+    "five-fixplan": {
+      "branch": "transfer-20261227-five-fixplan",
+      "commit": "1f89780b76f1581067cb539226b5b284541906c0",
+      "tree": "f45871d04ad9c4c4da00149d5af52b991f519da1",
+      "fileCount": 8,
+      "selectedFiles": {
+        "FIXPLAN.md": "02870f934192093269883d72a11fe8542850cf77",
+        "evidence/fixplan-orca.json": "8d2a0e7155d95223fcacffbba44a2de9e1f65468",
+        "evidence/gameoflife.json": "55744f62c6e9d098e0f21c7d1f93affcf05641a8",
+        "evidence/versions.json": "4e1dd66a925fa6967f3568315d2e88f4669a19f9",
+        "evidence/weightedtile.json": "defeb89480797ffed467d997100da7df326c8fd5"
+      }
+    },
+    "five-freeze": {
+      "branch": "transfer-20261227-five-freeze",
+      "commit": "ce917318c59ac83c797a552dc910dd9820edca2d",
+      "tree": "f556396952ca29d1ccfbdb31d081038c0b324264",
+      "fileCount": 7,
+      "selectedFiles": {
+        "FREEZE.md": "d69f05a918d72c6ea722df136b5b7f8ff4936fd1",
+        "evidence/orca.json": "82389e7284d8a769d504f30f99a566e4f83b2cea"
+      }
+    },
+    "five-provenance": {
+      "branch": "transfer-20261227-five-provenance",
+      "commit": "db55bd21c0b07433640c83b08d538f4656c9502d",
+      "tree": "f22b03e419e58f13fec2bba21ebc1d5756296cd6",
+      "fileCount": 9,
+      "selectedFiles": {
+        "PROVENANCE.md": "ffac57a76147253c9dd294a012819b25d0984eba",
+        "evidence/gameoflife.json": "d21ec90c6be5814a5fefafc13f22b6a1c1b6ed52",
+        "evidence/kit-lines.txt": "9aed202ac3fa67dfe453734ac2f627a82e1abf80",
+        "evidence/origin.txt": "36d9c2664293d14176bbf8c3c5d56270ca1afbe6",
+        "evidence/provenance-orca.json": "f0e99358a83e2be5ef0019a39f31d799c6879b73",
+        "evidence/weightedtile.json": "cf7ffd41f931039b3df915325d5b3a24559fc2a3"
+      }
+    },
+    "five-readiness": {
+      "branch": "transfer-20261227-five-readiness",
+      "commit": "2ca01df71a5537073f13516e71e984f561824e10",
+      "tree": "9b85a41b123b71fcafae11ae472d8925065ee746",
+      "fileCount": 8,
+      "selectedFiles": {
+        "READINESS.md": "7ce9e560b86363cf61c5f8476e1e133843b85490",
+        "evidence/gameoflife.json": "a53fbf1891dbaa4d896ca2775b48e067606cb25a",
+        "evidence/provenance.json": "abc9861f640eecb64c9a313515de5909d8a9f567",
+        "evidence/readiness-orca.json": "45fde8f6830bbc4eeb7b83e4ef94565f36efc501",
+        "evidence/weightedtile.json": "b405bc7b7fd540afc69459bb9c241a7c5513e2b9"
+      }
+    },
+    "five-rehearsal2": {
+      "branch": "transfer-20261227-five-rehearsal2",
+      "commit": "c115dd21ba983f2cb8429eb7def2daa83aeb7180",
+      "tree": "a50e3ea0fffecdf1de8617b03f2e02ff6328e3ce",
+      "fileCount": 4,
+      "selectedFiles": {
+        "REHEARSAL.md": "ac56c649f8244acd56250b7387d3f05cf9f15051",
+        "evidence/NOTES.md": "fc7344182f74d4cf7d6792c263e50cc79b0a0ac8",
+        "evidence/replay.json": "679e67ca3d4da0abef21674052447dd4576e4979"
+      }
+    },
+    "five-runbook": {
+      "branch": "transfer-20261227-five-runbook",
+      "commit": "e080e5c2da2a800d39adef4c8a23a6e9b3233042",
+      "tree": "d1566b6f1630e23a64071f71661d063f5b1b12e2",
+      "fileCount": 7,
+      "selectedFiles": {
+        "RUNBOOK.md": "36d47c4b09340816d802fdf62e7c0c6ece90a6b8",
+        "evidence/NOTES.md": "e81f9e7bf2f61221c4bdf20c1f399cdcbdd3da00",
+        "evidence/runbook-orca.json": "b88cf5996d0c025b559c8d593491d9dcb4dfb9b6",
+        "evidence/versions.json": "a9d8c41d62eaa68bc58f1676fc9482b719bc136b"
+      }
+    },
+    "five-runbook-blind": {
+      "branch": "transfer-20261227-five-runbook-blind",
+      "commit": "c736d0679035eff5397a00830efef8f9f1118cda",
+      "tree": "b31cbe44212c05bd5fd7c6b2ee71cab1b2f95ac1",
+      "fileCount": 5,
+      "selectedFiles": {
+        "BLIND.md": "f8265c620c49cdd5695aebd5433ff1f4ccac9e03",
+        "evidence/NOTES.md": "a7e950d83c461655c1c8223df0e0764d1aad466c",
+        "evidence/blind-orca.json": "cd4ff5a5c8992ad7eeb5cdad6ded96b0cf960c05",
+        "evidence/gates.json": "8482d63acb76e2f8ffa647441cc187ad24bc2e56"
+      }
+    },
+    "gameoflife-blind": {
+      "branch": "transfer-20261227-gameoflife-blind",
+      "commit": "350846ab66a831bbb97955237bd89ae42430d415",
+      "tree": "565ff3a6f840783136662ec1922870a2862faaaf",
+      "fileCount": 32,
+      "selectedFiles": {
+        "BLIND.md": "c4425f6d654cb39cd55ba28be0c98a3b2a7675ac",
+        "check.py": "c6e0f366eecf04f4ecf6127d1b1166e9f75813e1",
+        "evidence/blind-orca.json": "34ef564e3c44bf7ecc42ff8d62caadb1c4d15761",
+        "protocol.md": "fb6cdf0d55238debdab81ecf51a5bb3e44d60d22"
+      }
+    },
+    "gameoflife-build": {
+      "branch": "transfer-20261227-gameoflife-build",
+      "commit": "f8791861e29df0f5053603669faf0da698cd3051",
+      "tree": "334e366aaaa0c289ff79c419621e3c6f09d526a1",
+      "fileCount": 89,
+      "selectedFiles": {
+        "PLAN.md": "0d6b6b0062ff81728e9d55fb2d8b2027a8848643",
+        "REPORT.md": "09ff6c8620a985e5642c190fbe8aae1d6663593e",
+        "evidence/blind/README.md": "36e80e924d1e56dc639efad971cfa5185717bb5e",
+        "evidence/build-orca.json": "3bafe1603781f4fbfa4f2ef0a656695d5b555381",
+        "evidence/plan-orca.json": "a5f806d535abec21708f9d5901ad5a6c36963107",
+        "transcripts.tar.gz": "aa3ec4a922bf0ffcaef95e5b514eb709165762c6"
+      }
+    },
+    "gameoflife-plan": {
+      "branch": "transfer-20261227-gameoflife-plan",
+      "commit": "c6f1af5529115fcbfb4a7b7ea0f7c6cadae9d80e",
+      "tree": "69c36cae0e5cdfd66b9dce3210d659259fe9861e",
+      "fileCount": 7,
+      "selectedFiles": {
+        "PLAN.md": "0d6b6b0062ff81728e9d55fb2d8b2027a8848643",
+        "REPORT.md": "bca071caa11646e3af73c996b6967c0cc12e001b",
+        "evidence/plan-orca.json": "a5f806d535abec21708f9d5901ad5a6c36963107",
+        "transcripts.tar.gz": "aa3ec4a922bf0ffcaef95e5b514eb709165762c6"
+      }
+    },
+    "gameoflife-plan2": {
+      "branch": "transfer-20261227-gameoflife-plan2",
+      "commit": "c188ef58bf36c96d5981d2bb97b0f252f852c9e5",
+      "tree": "341c6f4a036074874848dae37d1708328dc8b8cb",
+      "fileCount": 38,
+      "selectedFiles": {
+        "BLIND.md": "c4425f6d654cb39cd55ba28be0c98a3b2a7675ac",
+        "PLAN2.md": "263e0808b8c94f73d2adbdb102549a3cc94ec20d",
+        "check.py": "c6e0f366eecf04f4ecf6127d1b1166e9f75813e1",
+        "evidence/blind-orca.json": "34ef564e3c44bf7ecc42ff8d62caadb1c4d15761",
+        "evidence/plan2-orca.json": "f27c9ead695449aa910cc166e59645daaf2b900c",
+        "protocol.md": "fb6cdf0d55238debdab81ecf51a5bb3e44d60d22"
+      }
+    },
+    "gameoflife-prov": {
+      "branch": "transfer-20261227-gameoflife-prov",
+      "commit": "629a3ab4442f917c4bb0968aa745ac43f5e649d4",
+      "tree": "9f457de3de5bf37d52ed3126cbaf16b5cb950324",
+      "fileCount": 5,
+      "selectedFiles": {
+        "PROV-RUN.md": "75245e03afee3af34837fdc00b71c8b437a09a1f",
+        "evidence/bundle.err": "ca6ce7b70094aea3ddc65aa565f8a6644e117e28",
+        "evidence/exits.json": "d1e7bb1012556c0ec237c16ce984a77d9f058679",
+        "evidence/results.json": "bc79cafda36a7ed9522a86b5a65ccf6e99616456",
+        "evidence/worker.json": "25db2cf2892eb4369b6c596c46d03e6d7f10ef8b"
+      }
+    },
+    "gameoflife-prov2": {
+      "branch": "transfer-20261227-gameoflife-prov2",
+      "commit": "0f6433ef24a4b92dc9c5da879b60a2bd70221e06",
+      "tree": "0330b0773478118083d716eeb1e306b7c3493821",
+      "fileCount": 10,
+      "selectedFiles": {
+        "PROV-RUN.md": "75245e03afee3af34837fdc00b71c8b437a09a1f",
+        "PROV2.md": "560ff6c555e00e9ce21e5c2215e31cdd21293025",
+        "evidence/bundle.err": "ca6ce7b70094aea3ddc65aa565f8a6644e117e28",
+        "evidence/bundle2.err": "e9ab19041e9e663fcf4bf77c1dbfbe966cca1bf2",
+        "evidence/exits.json": "d1e7bb1012556c0ec237c16ce984a77d9f058679",
+        "evidence/exits2.json": "c26f462fb1418bf5e3684b58f9561e0a043b18e2",
+        "evidence/results.json": "bc79cafda36a7ed9522a86b5a65ccf6e99616456",
+        "evidence/results2.json": "47219439a6930ae21ca586b33434ef4d953cdde4",
+        "evidence/worker.json": "25db2cf2892eb4369b6c596c46d03e6d7f10ef8b",
+        "evidence/worker2.json": "48955e7275ec3cd4aedd3be91cfa7876d0533ba2"
+      }
+    },
+    "weightedtile-blind": {
+      "branch": "transfer-20261227-weightedtile-blind",
+      "commit": "cc5492ac51fe69b6ef7da91e6ba5af22919f2985",
+      "tree": "225de9ce96b3152198a280c7ae0b1c22ab9a3ae1",
+      "fileCount": 11,
+      "selectedFiles": {
+        "REVIEW.md": "25471529fb262988b03f7a9f50bc2e9c461edc56",
+        "evidence/blind-orca.json": "18c6f0092dcf87208ee92aecf027cf1f260a58d2"
+      }
+    },
+    "weightedtile-blind2": {
+      "branch": "transfer-20261227-weightedtile-blind2",
+      "commit": "38b88c14c16350676932a112897086434854e9bb",
+      "tree": "4b1b52ff1940424781f094b058e3047abf49398e",
+      "fileCount": 17,
+      "selectedFiles": {
+        "BLIND2.md": "837affc8f1ed8e857495b7e201d0bd7be65e0937",
+        "evidence/blind2-orca.json": "2a7d7e70560de3c97c8c1875b9683af9d999bc1a"
+      }
+    },
+    "weightedtile-build": {
+      "branch": "transfer-20261227-weightedtile-build",
+      "commit": "42b8214875cdc216fa8b87c55a76cf211d94de9f",
+      "tree": "0025ecd1f0f18654d5341bea8af2afc49442f71c",
+      "fileCount": 24,
+      "selectedFiles": {
+        "REPORT.md": "211ee31191d9f815f3411254233290234783e16b",
+        "evidence/blind/README.md": "62cfee8f7bf1afd137761e3c00143cf598012ea4",
+        "evidence/build-orca.json": "15e5aaf49ff18dc6c37f60ebc7912469b2fb7d01"
+      }
+    },
+    "weightedtile-build2": {
+      "branch": "transfer-20261227-weightedtile-build2",
+      "commit": "885cc3005deac8377cbc0ade4d32cf097a5e1bcf",
+      "tree": "36a0af92e4313f1baf92590278e790bf0c68592f",
+      "fileCount": 51,
+      "selectedFiles": {
+        "REPORT.md": "0356629d88d41fb75e70752d2abe50d66adf1229",
+        "build2-orca.json": "c83c341cb5b3d36f6f4a716cfa826939568bc22c"
+      }
+    },
+    "weightedtile-freeze3": {
+      "branch": "transfer-20261227-weightedtile-freeze3",
+      "commit": "714b28fab9ef8db1b260b9d2877783721fbc97d8",
+      "tree": "ff6d5fd5ae154c96d96416019ce688689ec1a1fa",
+      "fileCount": 6,
+      "selectedFiles": {
+        "FREEZE3.md": "f3e7e44095762a6793f8a8e331a9c92ce606d8bf",
+        "evidence/verification.json": "a7c3c6f2d4260a65b8867de3dcd216cf5f0f529b"
+      }
+    },
+    "weightedtile-plan": {
+      "branch": "transfer-20261227-weightedtile-plan",
+      "commit": "9a2659603c66035edca8e78f2afeef42842b4bfa",
+      "tree": "400490a63e4a0c62063c3fed7f4c162c0748a8c7",
+      "fileCount": 6,
+      "selectedFiles": {
+        "PLAN.md": "678d7b7a0b5576ea2d30acf9e887a96e66fb9662",
+        "REPORT.md": "d52e6cfc91f3a5441806b4c610f8dbe6abd8bf68",
+        "evidence/plan-orca.json": "82d2ea8b686d778e6a928f5183f809c75c167e47",
+        "transcripts.tar.gz": "da7a3cd1b543a3547eb5c36bfe54b343b0bbda9e"
+      }
+    },
+    "weightedtile-plan2": {
+      "branch": "transfer-20261227-weightedtile-plan2",
+      "commit": "f55e6288e95519e010949558a741f826c1ddaa56",
+      "tree": "8ec44649f653bca31de1164f81bad7eda4531117",
+      "fileCount": 22,
+      "selectedFiles": {
+        "PLAN2.md": "0db0e1c4b2ef22c8ddf86b4b1fa4bacd7cde168a",
+        "evidence/kit-lines.txt": "67c74a7d432a72fc19397fb4ba8fef1c05410e87",
+        "evidence/plan2-orca.json": "6d870c6ad93dbe123674570cb324e789ac6fa7fc"
+      }
+    },
+    "weightedtile-prov": {
+      "branch": "transfer-20261227-weightedtile-prov",
+      "commit": "4cb07e4fbde618faaee4ce31a7404ffa6d492d96",
+      "tree": "7e5db4bcd1ab775e782e97b5ea152b6a55eb38ab",
+      "fileCount": 16,
+      "selectedFiles": {
+        "PROV-RUN.md": "6a55fbc6d0df9915183c464975b0710d1041a7d1",
+        "README.md": "bfd0e6af93a8fbd899591fd6b6822ef9c1983ae3",
+        "evidence/bundle.err": "e9ab19041e9e663fcf4bf77c1dbfbe966cca1bf2",
+        "evidence/bundle.exit": "56a6051ca2b02b04ef92d5150c9ef600403cb1de",
+        "evidence/recheck.out": "de94ba12fb3c2f6a6f31eaace9b7cac1f3160fa1",
+        "evidence/sessions.sha256": "93d1ff0f2cc2239bf778a80014aa54f00a28229d"
+      }
+    },
+    "weightedtile-prov2": {
+      "branch": "transfer-20261227-weightedtile-prov2",
+      "commit": "962d3e3e877ad70fc3835b177c9ccdd7f16f5ae7",
+      "tree": "21ec3f995e0fe7ad8540881155fdc3a79b5e230b",
+      "fileCount": 21,
+      "selectedFiles": {
+        "PROV-RUN.md": "6a55fbc6d0df9915183c464975b0710d1041a7d1",
+        "PROV2.md": "076d7eb73ff13362e01228122bd69e82f88ef621",
+        "README.md": "bfd0e6af93a8fbd899591fd6b6822ef9c1983ae3",
+        "evidence/bundle.err": "e9ab19041e9e663fcf4bf77c1dbfbe966cca1bf2",
+        "evidence/bundle.exit": "56a6051ca2b02b04ef92d5150c9ef600403cb1de",
+        "evidence/recheck.out": "de94ba12fb3c2f6a6f31eaace9b7cac1f3160fa1",
+        "evidence/sessions.sha256": "93d1ff0f2cc2239bf778a80014aa54f00a28229d",
+        "evidence2/bundle.log": "fef233e047f1f10962e4175138390fb3629fb15c",
+        "evidence2/check.log": "9f22d9cbcfe9c2d12d90400496280e0a84077df8",
+        "evidence2/missing.log": "a634e3f0e483fd34b6926204efb5489b0bbfc736",
+        "evidence2/sessions.sha256": "5449f3365d4452baa4d52ad0f016ecb3f170fb09"
+      }
+    }
+  },
+  "archivesByBlob": {
+    "aa3ec4a922bf0ffcaef95e5b514eb709165762c6": {
+      "key": "gameoflife-prerun",
+      "sha256": "9862f4749fccc346d09e85ae88a82feb1dbdc92f32075f31647f51d79692ecda",
+      "bytes": 164007,
+      "members": [
+        {
+          "path": "sessions/codex/rollout-2026-12-26T22-30-50-01a2b2c2-f35d-7b32-9499-87527500f3c1.jsonl",
+          "sha256": "85e45d4f1ff310df10a9798f9142efc7f5bd01110c4a68bb9bd6c8a687902e68",
+          "bytes": 1137039,
+          "lines": 975,
+          "originalDifferent": true,
+          "userRows": {
+            "8": "masked preamble",
+            "12": "Orca launch"
+          },
+          "dispatchFromNative": "ctx_b5c57c27c2f5",
+          "dispatchVisibleInArchivedUserRow": true,
+          "briefCallRow": 16,
+          "briefResultRow": 19,
+          "taskSpecPrefix40": true,
+          "taskSpecSuffix40": true,
+          "redactionMarker": true,
+          "fullTaskSpec": false
+        }
+      ],
+      "localFilteredFile": "gameoflife-astra-20261226/session/rollout-2026-12-26T22-30-50-01a2b2c2-f35d-7b32-9499-87527500f3c1.jsonl",
+      "legacyCheck": "gameoflife-astra-20261226/check-final.json",
+      "legacyCheckSHA256": "c12350478add177b18dd40268b479dc6f822193190ec5e6a366720b4fd7a169c",
+      "legacyBundleError": "gameoflife-astra-20261226/bundle-final.err",
+      "legacyBundleErrorSHA256": "85715bbf7a02206380771ad348615809b98a17629102e8cc532f4cfcbc331c56",
+      "legacySource": "418984a9338689f64f93752d1ae0a12ef27a5adf",
+      "legacyFailed": [
+        "transcripts_run_record"
+      ],
+      "manifestPresent": false,
+      "runRecordPresent": false
+    },
+    "da7a3cd1b543a3547eb5c36bfe54b343b0bbda9e": {
+      "key": "weightedtile-prerun",
+      "sha256": "08ac716bd853226dc881dbda834c24bf016b599b4780b71399ddd49e3f932c09",
+      "bytes": 54690,
+      "members": [
+        {
+          "path": "rollout-2026-12-26T22-30-37-01a2b2c2-be13-7ca1-8955-9b3161d797b3.jsonl",
+          "sha256": "824c0ee8c0e6022d5447aa7708b72acd0ddfb699ea424d7098e54d6bc30fbe17",
+          "bytes": 438699,
+          "lines": 501,
+          "originalDifferent": true,
+          "userRows": {
+            "8": "masked preamble",
+            "12": "Orca launch"
+          },
+          "dispatchFromNative": "ctx_0e6f7b1cca52",
+          "dispatchVisibleInArchivedUserRow": false,
+          "briefCallRow": 16,
+          "briefResultRow": 19,
+          "taskSpecPrefix40": true,
+          "taskSpecSuffix40": false,
+          "redactionMarker": true,
+          "fullTaskSpec": false
+        }
+      ],
+      "localFilteredFile": "weightedtile-astra-20261226/session/rollout-2026-12-26T22-30-37-01a2b2c2-be13-7ca1-8955-9b3161d797b3.jsonl",
+      "legacyCheck": "weightedtile-astra-20261226/archive-check.json",
+      "legacyCheckSHA256": "fe3807b430663d0bb0bef25f53344a3da43142f6039a13e7d12f38ca777f016a",
+      "legacyBundleError": "weightedtile-astra-20261226/bundle-try.err",
+      "legacyBundleErrorSHA256": "a37633c33960c6fd05b924d735018eede80c3a580f0725b2962920faeef4ca80",
+      "legacySource": "47cad9d05266459307f7129f375402f398dbde55",
+      "legacyFailed": [
+        "transcripts_run_record"
+      ],
+      "manifestPresent": false,
+      "runRecordPresent": false
+    }
+  },
+  "limitedViewsByBlob": {
+    "82389e7284d8a769d504f30f99a566e4f83b2cea": {
+      "orcaSessionId": "50ce9487-c622-4dec-98b2-809939a8643e",
+      "limited": true,
+      "entries": 24,
+      "userEntries": [
+        {
+          "index": 0,
+          "kind": "Orca launch",
+          "dispatches": [
+            "ctx_3a6876421da8"
+          ]
+        }
+      ],
+      "sha256": "872a98fb78c35d8ce0adeaed5d2903a274820c0866cec3500d831d0de94df011"
+    },
+    "cd4ff5a5c8992ad7eeb5cdad6ded96b0cf960c05": {
+      "orcaSessionId": "7a0364fa-36a3-46a6-a23d-7dd6d83f5ace",
+      "limited": true,
+      "entries": 28,
+      "userEntries": [],
+      "sha256": "34aea2ad2601d95dfd482b0990f4e6bcd24cba427c034ec7009c8cd265eb73b1"
+    },
+    "25db2cf2892eb4369b6c596c46d03e6d7f10ef8b": {
+      "orcaSessionId": "718ecf47-206b-47ca-8dca-ffef28516e68",
+      "limited": true,
+      "entries": 21,
+      "userEntries": [
+        {
+          "index": 0,
+          "kind": "Orca launch",
+          "dispatches": [
+            "ctx_852b18c41643"
+          ]
+        }
+      ],
+      "sha256": "362ba77babcca6864538aeda78490d9d62e01520f88e9d64eff34a63696fff86"
+    },
+    "48955e7275ec3cd4aedd3be91cfa7876d0533ba2": {
+      "orcaSessionId": "f6872f3f-2985-4aae-995d-ae29a5d9fe3c",
+      "limited": true,
+      "entries": 23,
+      "userEntries": [
+        {
+          "index": 0,
+          "kind": "Orca launch",
+          "dispatches": [
+            "ctx_78d1ab643b90"
+          ]
+        }
+      ],
+      "sha256": "00f44d40c9b8e359aa26f2effc340a66a7b910fd86436f973b1844429567c5c4"
+    },
+    "b88cf5996d0c025b559c8d593491d9dcb4dfb9b6": {
+      "orcaSessionId": "e49bbb5c-14d4-46dc-86cb-12e900c92f74",
+      "limited": true,
+      "entries": 27,
+      "userEntries": [],
+      "sha256": "0d97f328eedb032e8875fe0110a514493cddd70d38c9624569c52cca90a23f11"
+    },
+    "2a7d7e70560de3c97c8c1875b9683af9d999bc1a": {
+      "orcaSessionId": "5e554a22-7398-425d-9b2b-ead747df3e0b",
+      "limited": true,
+      "entries": 28,
+      "userEntries": [],
+      "sha256": "df1d6e278f3aacbf6dec06df5fedf423b99e67dec6b4cea130e9be350ee55789"
+    },
+    "f0e99358a83e2be5ef0019a39f31d799c6879b73": {
+      "orcaSessionId": "9910babd-a5f5-47f2-810b-fa426143310c",
+      "limited": true,
+      "entries": 27,
+      "userEntries": [],
+      "sha256": "179cf37e448dee6cd59b2648649d732a8e873261e400b427ad24ae17588078e5"
+    },
+    "34ef564e3c44bf7ecc42ff8d62caadb1c4d15761": {
+      "orcaSessionId": "c9df3ce2-5a36-4aad-be62-ceb91cf85574",
+      "limited": true,
+      "entries": 27,
+      "userEntries": [],
+      "sha256": "9822e7c5a167faab5d20a7d0d42863d7dd2178670c80aa2dfe30ad7cc3c374b1"
+    },
+    "f27c9ead695449aa910cc166e59645daaf2b900c": {
+      "orcaSessionId": "88234d7a-80ed-484c-bb55-68fec82c865d",
+      "limited": true,
+      "entries": 23,
+      "userEntries": [],
+      "sha256": "e3eaa1f6ff2b5cd229c8e3053a6ff2360bcbb52ea538b52a72755b9272c81b77"
+    },
+    "c83c341cb5b3d36f6f4a716cfa826939568bc22c": {
+      "orcaSessionId": "988207d5-4752-47ac-8259-e779c3b8f8ae",
+      "limited": true,
+      "entries": 27,
+      "userEntries": [],
+      "sha256": "c38ed9864b1047e2c81db34373db82782ae978bf10917f993cf7920ce8d35e29"
+    },
+    "8d2a0e7155d95223fcacffbba44a2de9e1f65468": {
+      "orcaSessionId": "a63cfc43-3020-4a03-9ad9-4386031c585d",
+      "limited": true,
+      "entries": 28,
+      "userEntries": [],
+      "sha256": "42fa56f43f7f15bb2acd832c58ff0b9c4a10827fd2ab30eb4d9f5170553eba3a"
+    },
+    "6d870c6ad93dbe123674570cb324e789ac6fa7fc": {
+      "orcaSessionId": "fffecf24-c6b6-439e-a27a-0d7369a6f66c",
+      "limited": true,
+      "entries": 23,
+      "userEntries": [],
+      "sha256": "59b38cacd8a5debf5d10c5980b8e1e31942826175e07fa8cde7c7314ae5e4ea7"
+    },
+    "45fde8f6830bbc4eeb7b83e4ef94565f36efc501": {
+      "orcaSessionId": "245fda69-fe84-42a6-9ad6-0cd430e666da",
+      "limited": true,
+      "entries": 27,
+      "userEntries": [],
+      "sha256": "3112a98f7b33e0e3a3f62bdf29113d0a314d53cfdcfab0d2d753980c8da708fd"
+    },
+    "3bafe1603781f4fbfa4f2ef0a656695d5b555381": {
+      "orcaSessionId": "a65ff8d3-6433-460b-b5f2-4b96480ee6e5",
+      "limited": true,
+      "entries": 27,
+      "userEntries": [],
+      "sha256": "23381b7023e81b2c89b7d92df22bb7bb04e0d89abcad74e875321ff862f3247a"
+    },
+    "a5f806d535abec21708f9d5901ad5a6c36963107": {
+      "orcaSessionId": "2ae858e0-73f0-466f-a9ed-975c75e79dc7",
+      "limited": true,
+      "entries": 24,
+      "userEntries": [],
+      "sha256": "36433b811a3e9ea498a7dea0848288383ca6a9f030fa3c3242cfd9c62c5979c9"
+    },
+    "18c6f0092dcf87208ee92aecf027cf1f260a58d2": {
+      "orcaSessionId": "7bd62016-c96a-4c5b-b811-0fa0e551be01",
+      "limited": true,
+      "entries": 27,
+      "userEntries": [],
+      "sha256": "4a17d5744ee57d56ff006ba81e1196e5ecbafaf0ded42d0a63466cd4e449c178"
+    },
+    "15e5aaf49ff18dc6c37f60ebc7912469b2fb7d01": {
+      "orcaSessionId": "19ead30a-da5b-4be9-b4df-ae825ef245d7",
+      "limited": true,
+      "entries": 27,
+      "userEntries": [],
+      "sha256": "a83affe727b9a848ca5f373861460a9d19194a2bbce634d7cef040633a8cb915"
+    },
+    "82d2ea8b686d778e6a928f5183f809c75c167e47": {
+      "orcaSessionId": "ee713430-01bb-48a0-8ecf-0fd7130e1499",
+      "limited": true,
+      "entries": 27,
+      "userEntries": [
+        {
+          "index": 19,
+          "kind": "Orca mail notification",
+          "dispatches": []
+        }
+      ],
+      "sha256": "bbe0a63c56b8ab9db52622f658870aea980f6b36bfd2ef09c7b402ec323d1c51"
+    }
+  },
+  "referenceLinesByBlob": {
+    "ac56c649f8244acd56250b7387d3f05cf9f15051": {
+      "promptFile": [
+        3,
+        70
+      ],
+      "originOrVia": [
+        70
+      ],
+      "runRecordMention": [
+        64,
+        70
+      ],
+      "parentMention": [
+        66,
+        70
+      ],
+      "humanWordsMention": [
+        3,
+        33,
+        45,
+        64,
+        70,
+        101
+      ]
+    },
+    "fc7344182f74d4cf7d6792c263e50cc79b0a0ac8": {
+      "promptFile": [
+        12
+      ],
+      "runRecordMention": [
+        12
+      ],
+      "parentMention": [
+        14,
+        33
+      ],
+      "humanWordsMention": [
+        3,
+        12,
+        33
+      ]
+    },
+    "679e67ca3d4da0abef21674052447dd4576e4979": {
+      "promptFile": [
+        46
+      ],
+      "runRecordMention": [
+        135
+      ]
+    },
+    "f3e7e44095762a6793f8a8e331a9c92ce606d8bf": {
+      "originOrVia": [
+        19
+      ],
+      "parentMention": [
+        11
+      ],
+      "humanWordsMention": [
+        19
+      ]
+    },
+    "f8265c620c49cdd5695aebd5433ff1f4ccac9e03": {
+      "promptFile": [
+        27
+      ],
+      "originOrVia": [
+        37
+      ],
+      "runRecordMention": [
+        39
+      ],
+      "parentMention": [
+        34,
+        38
+      ],
+      "humanWordsMention": [
+        37
+      ]
+    },
+    "a7e950d83c461655c1c8223df0e0764d1aad466c": {
+      "parentMention": [
+        20
+      ],
+      "humanWordsMention": [
+        13,
+        20
+      ]
+    },
+    "cd4ff5a5c8992ad7eeb5cdad6ded96b0cf960c05": {
+      "humanWordsMention": [
+        13
+      ]
+    },
+    "8482d63acb76e2f8ffa647441cc187ad24bc2e56": {
+      "promptFile": [
+        77,
+        158,
+        248,
+        328,
+        407
+      ],
+      "runRecordMention": [
+        70,
+        151,
+        166,
+        241,
+        321,
+        400,
+        426
+      ]
+    },
+    "75245e03afee3af34837fdc00b71c8b437a09a1f": {
+      "originOrVia": [
+        8
+      ],
+      "runRecordMention": [
+        9,
+        11
+      ],
+      "parentMention": [
+        11
+      ]
+    },
+    "560ff6c555e00e9ce21e5c2215e31cdd21293025": {
+      "promptFile": [
+        21
+      ],
+      "originOrVia": [
+        21
+      ],
+      "runRecordMention": [
+        7,
+        48
+      ],
+      "humanWordsMention": [
+        6
+      ]
+    },
+    "ca6ce7b70094aea3ddc65aa565f8a6644e117e28": {
+      "originOrVia": [
+        1
+      ]
+    },
+    "e9ab19041e9e663fcf4bf77c1dbfbe966cca1bf2": {
+      "promptFile": [
+        1
+      ],
+      "originOrVia": [
+        1
+      ],
+      "humanWordsMention": [
+        1
+      ]
+    },
+    "bc79cafda36a7ed9522a86b5a65ccf6e99616456": {
+      "runRecordMention": [
+        92
+      ]
+    },
+    "47219439a6930ae21ca586b33434ef4d953cdde4": {
+      "runRecordMention": [
+        86
+      ]
+    },
+    "48955e7275ec3cd4aedd3be91cfa7876d0533ba2": {
+      "humanWordsMention": [
+        168
+      ]
+    },
+    "6a55fbc6d0df9915183c464975b0710d1041a7d1": {
+      "promptFile": [
+        14,
+        16
+      ],
+      "originOrVia": [
+        10
+      ],
+      "parentMention": [
+        16
+      ],
+      "humanWordsMention": [
+        16
+      ]
+    },
+    "076d7eb73ff13362e01228122bd69e82f88ef621": {
+      "promptFile": [
+        5,
+        22
+      ],
+      "originOrVia": [
+        5,
+        22
+      ],
+      "parentMention": [
+        34
+      ],
+      "humanWordsMention": [
+        5,
+        11,
+        20
+      ]
+    },
+    "de94ba12fb3c2f6a6f31eaace9b7cac1f3160fa1": {
+      "runRecordMention": [
+        24
+      ]
+    },
+    "fef233e047f1f10962e4175138390fb3629fb15c": {
+      "promptFile": [
+        2
+      ],
+      "originOrVia": [
+        2
+      ],
+      "humanWordsMention": [
+        2
+      ]
+    },
+    "9f22d9cbcfe9c2d12d90400496280e0a84077df8": {
+      "runRecordMention": [
+        25
+      ]
+    },
+    "36d47c4b09340816d802fdf62e7c0c6ece90a6b8": {
+      "promptFile": [
+        68
+      ],
+      "originOrVia": [
+        68
+      ],
+      "runRecordMention": [
+        54,
+        71
+      ],
+      "parentMention": [
+        61,
+        68
+      ],
+      "humanWordsMention": [
+        3,
+        17,
+        67,
+        68,
+        77
+      ]
+    },
+    "e81f9e7bf2f61221c4bdf20c1f399cdcbdd3da00": {
+      "parentMention": [
+        30,
+        37
+      ],
+      "humanWordsMention": [
+        37
+      ]
+    },
+    "a9d8c41d62eaa68bc58f1676fc9482b719bc136b": {
+      "promptFile": [
+        187,
+        359,
+        426
+      ],
+      "originOrVia": [
+        250
+      ],
+      "runRecordMention": [
+        99,
+        131,
+        221,
+        248,
+        326,
+        393
+      ]
+    },
+    "ffac57a76147253c9dd294a012819b25d0984eba": {
+      "promptFile": [
+        35,
+        41,
+        44,
+        130
+      ],
+      "originOrVia": [
+        35,
+        41,
+        44,
+        130
+      ],
+      "runRecordMention": [
+        5,
+        16,
+        139,
+        145,
+        155
+      ],
+      "parentMention": [
+        9,
+        10,
+        11,
+        12,
+        30,
+        44,
+        51,
+        89,
+        96,
+        132,
+        173,
+        195
+      ],
+      "humanWordsMention": [
+        9,
+        10,
+        11,
+        16,
+        20,
+        22,
+        24,
+        28,
+        30,
+        35,
+        51,
+        91,
+        97,
+        145,
+        198
+      ]
+    },
+    "d21ec90c6be5814a5fefafc13f22b6a1c1b6ed52": {
+      "runRecordMention": [
+        32,
+        103,
+        122,
+        124
+      ]
+    },
+    "9aed202ac3fa67dfe453734ac2f627a82e1abf80": {
+      "promptFile": [
+        40,
+        73,
+        76,
+        77,
+        80,
+        88,
+        131
+      ],
+      "originOrVia": [
+        40,
+        56,
+        62,
+        63,
+        66,
+        80,
+        87,
+        131
+      ],
+      "parentMention": [
+        131
+      ],
+      "humanWordsMention": [
+        80
+      ]
+    },
+    "36d9c2664293d14176bbf8c3c5d56270ca1afbe6": {
+      "promptFile": [
+        1
+      ],
+      "originOrVia": [
+        1
+      ],
+      "parentMention": [
+        1
+      ],
+      "humanWordsMention": [
+        1
+      ]
+    },
+    "f0e99358a83e2be5ef0019a39f31d799c6879b73": {
+      "parentMention": [
+        118
+      ],
+      "humanWordsMention": [
+        43,
+        118
+      ]
+    },
+    "cf7ffd41f931039b3df915325d5b3a24559fc2a3": {
+      "runRecordMention": [
+        32,
+        98,
+        117,
+        119
+      ]
+    },
+    "c4425f6d654cb39cd55ba28be0c98a3b2a7675ac": {
+      "humanWordsMention": [
+        52
+      ]
+    },
+    "263e0808b8c94f73d2adbdb102549a3cc94ec20d": {
+      "originOrVia": [
+        76
+      ],
+      "runRecordMention": [
+        76
+      ],
+      "parentMention": [
+        76
+      ],
+      "humanWordsMention": [
+        76
+      ]
+    },
+    "c6e0f366eecf04f4ecf6127d1b1166e9f75813e1": {
+      "humanWordsMention": [
+        85
+      ]
+    },
+    "02870f934192093269883d72a11fe8542850cf77": {
+      "promptFile": [
+        67
+      ],
+      "originOrVia": [
+        67
+      ],
+      "runRecordMention": [
+        45,
+        64
+      ],
+      "parentMention": [
+        62,
+        67
+      ],
+      "humanWordsMention": [
+        41,
+        45,
+        61,
+        62,
+        84,
+        99,
+        114
+      ]
+    },
+    "55744f62c6e9d098e0f21c7d1f93affcf05641a8": {
+      "runRecordMention": [
+        142
+      ],
+      "humanWordsMention": [
+        165
+      ]
+    },
+    "4e1dd66a925fa6967f3568315d2e88f4669a19f9": {
+      "runRecordMention": [
+        79,
+        98,
+        100,
+        169,
+        188,
+        190,
+        267,
+        286,
+        288,
+        357,
+        376,
+        378,
+        445,
+        464,
+        466
+      ]
+    },
+    "defeb89480797ffed467d997100da7df326c8fd5": {
+      "runRecordMention": [
+        142
+      ],
+      "humanWordsMention": [
+        165
+      ]
+    },
+    "2ccc34da084acc527955365e1ee9acd707afaf31": {
+      "humanWordsMention": [
+        85
+      ]
+    },
+    "0db0e1c4b2ef22c8ddf86b4b1fa4bacd7cde168a": {
+      "runRecordMention": [
+        124
+      ],
+      "parentMention": [
+        124
+      ],
+      "humanWordsMention": [
+        124
+      ]
+    },
+    "7ce9e560b86363cf61c5f8476e1e133843b85490": {
+      "promptFile": [
+        88
+      ],
+      "originOrVia": [
+        88
+      ],
+      "runRecordMention": [
+        66,
+        70,
+        91
+      ],
+      "parentMention": [
+        80,
+        88,
+        89
+      ],
+      "humanWordsMention": [
+        64,
+        66,
+        80,
+        88,
+        89
+      ]
+    },
+    "a53fbf1891dbaa4d896ca2775b48e067606cb25a": {
+      "runRecordMention": [
+        326
+      ]
+    },
+    "abc9861f640eecb64c9a313515de5909d8a9f567": {
+      "runRecordMention": [
+        647,
+        666,
+        668,
+        684,
+        703,
+        705,
+        721,
+        740,
+        742,
+        758,
+        777,
+        779,
+        797,
+        816,
+        818
+      ]
+    },
+    "b405bc7b7fd540afc69459bb9c241a7c5513e2b9": {
+      "runRecordMention": [
+        326
+      ]
+    },
+    "0d6b6b0062ff81728e9d55fb2d8b2027a8848643": {
+      "promptFile": [
+        185
+      ],
+      "originOrVia": [
+        185
+      ],
+      "runRecordMention": [
+        184
+      ],
+      "parentMention": [
+        183,
+        185
+      ],
+      "humanWordsMention": [
+        183
+      ]
+    },
+    "09ff6c8620a985e5642c190fbe8aae1d6663593e": {
+      "runRecordMention": [
+        152
+      ],
+      "humanWordsMention": [
+        75
+      ]
+    },
+    "a5f806d535abec21708f9d5901ad5a6c36963107": {
+      "runRecordMention": [
+        128
+      ]
+    },
+    "bca071caa11646e3af73c996b6967c0cc12e001b": {
+      "runRecordMention": [
+        74
+      ]
+    },
+    "211ee31191d9f815f3411254233290234783e16b": {
+      "runRecordMention": [
+        50
+      ],
+      "parentMention": [
+        50
+      ],
+      "humanWordsMention": [
+        50
+      ]
+    },
+    "678d7b7a0b5576ea2d30acf9e887a96e66fb9662": {
+      "promptFile": [
+        109
+      ],
+      "originOrVia": [
+        109
+      ],
+      "runRecordMention": [
+        108
+      ],
+      "parentMention": [
+        108,
+        109
+      ],
+      "humanWordsMention": [
+        108
+      ]
+    },
+    "d52e6cfc91f3a5441806b4c610f8dbe6abd8bf68": {
+      "promptFile": [
+        54
+      ],
+      "runRecordMention": [
+        54
+      ]
+    }
+  }
+}

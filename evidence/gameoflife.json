@@ -1,0 +1,521 @@
+{
+  "snapshotUTC": "2026-12-26T23:00:34+00:00",
+  "scope": "Locators only. Use original files privately. Closed transfer workers and unsealed leads are distinct. Audit and review records require an actual-contribution check. This is not an input allowlist.",
+  "run": "run_5706b591f0cc",
+  "sessions": [
+    {
+      "key": "gameoflife-prerun",
+      "transferCommit": "f8cfadd409bfdd1a7b98f0c5b852d66403dd1640",
+      "dispatch": "ctx_b5c57c27c2f5",
+      "task": "task_40ac9cd86898",
+      "dispatchedShanghai": "2026-12-26T22:30:47+08:00",
+      "status": "completed",
+      "briefFetchedUTC": "2026-12-26T14:31:04.464Z",
+      "workerDone": [
+        {
+          "id": "msg_858e34c48a9d",
+          "created_at": "2026-12-26 15:58:17",
+          "delivered_at": null
+        }
+      ],
+      "bridgeCorrelations": [
+        {
+          "line": 10651,
+          "endUTC": "2026-12-26T14:30:55.084Z",
+          "startUTC": "2026-12-26T14:30:46.910+00:00",
+          "specUtf16Units": 1623
+        }
+      ],
+      "native": {
+        "localPath": "$CODEX_HOME/sessions/2026/12/26/rollout-2026-12-26T22-30-50-01a2b2c2-f35d-7b32-9499-87527500f3c1.jsonl",
+        "nativeId": "01a2b2c2-f35d-7b32-9499-87527500f3c1",
+        "sha256": "788f5219df70b3922179e264af1e22a5e092d6901ec98bf99ae717c6b1e20624",
+        "bytes": 2168149,
+        "rows": 1068,
+        "firstUTC": "2026-12-26T14:30:55.138Z",
+        "lastUTC": "2026-12-26T15:58:24.871Z",
+        "userRows": {
+          "8": "instructions / environment",
+          "12": "Orca launch"
+        },
+        "fullTaskSpecInToolResultRowsAfterCRLFNormalization": [
+          19
+        ],
+        "hasBaseInstructions": true,
+        "tokenCountRowsWithInfo": 153,
+        "recordedProvider": [
+          "openai"
+        ],
+        "cliVersion": [
+          "0.177.4"
+        ],
+        "turnContextModel": [
+          "gpt-6.3-astra"
+        ],
+        "turnContextEffort": [
+          "ultra"
+        ],
+        "attachedThreadParentId": null,
+        "spawnEdgeParents": [],
+        "matchingLimitedView": null,
+        "predecessorHashMatches": true
+      },
+      "snapshotIndexes": [
+        {
+          "tip": "gameoflife-prov2",
+          "source": "evidence/results2.json#/sessions/0",
+          "sha256": "788f5219df70b3922179e264af1e22a5e092d6901ec98bf99ae717c6b1e20624",
+          "matches": "native as observed"
+        },
+        {
+          "tip": "five-provenance",
+          "source": "evidence/gameoflife.json#/nativeLocatorsOnly/preRun",
+          "sha256": "788f5219df70b3922179e264af1e22a5e092d6901ec98bf99ae717c6b1e20624",
+          "matches": "native as observed"
+        }
+      ]
+    },
+    {
+      "key": "gameoflife-plan",
+      "transferCommit": "c6f1af5529115fcbfb4a7b7ea0f7c6cadae9d80e",
+      "dispatch": "ctx_ab9d0de02f6d",
+      "task": "task_d5fa94925ae2",
+      "dispatchedShanghai": "2026-12-27T03:48:27+08:00",
+      "status": "completed",
+      "briefFetchedUTC": "2026-12-26T19:48:40.168Z",
+      "workerDone": [
+        {
+          "id": "msg_ba8ffd405bf6",
+          "created_at": "2026-12-26 20:02:33",
+          "delivered_at": null
+        }
+      ],
+      "bridgeCorrelations": [
+        {
+          "line": 11045,
+          "endUTC": "2026-12-26T19:48:35.214Z",
+          "startUTC": "2026-12-26T19:48:27.341+00:00",
+          "specUtf16Units": 2363
+        }
+      ],
+      "native": {
+        "localPath": "$CODEX_HOME/sessions/2026/12/27/rollout-2026-12-27T03-48-31-01a2b3e5-cc9f-7582-8b14-7d706c8a2a20.jsonl",
+        "nativeId": "01a2b3e5-cc9f-7582-8b14-7d706c8a2a20",
+        "sha256": "cd283fd4a9cf93ac749e741500620e8778752fcaa91c6ed73c6741b3f2a6df7d",
+        "bytes": 1346615,
+        "rows": 347,
+        "firstUTC": "2026-12-26T19:48:35.297Z",
+        "lastUTC": "2026-12-26T20:02:40.585Z",
+        "userRows": {
+          "8": "instructions / environment",
+          "12": "Orca launch"
+        },
+        "fullTaskSpecInToolResultRowsAfterCRLFNormalization": [
+          19
+        ],
+        "hasBaseInstructions": true,
+        "tokenCountRowsWithInfo": 42,
+        "recordedProvider": [
+          "openai"
+        ],
+        "cliVersion": [
+          "0.177.4"
+        ],
+        "turnContextModel": [
+          "gpt-6.3-astra"
+        ],
+        "turnContextEffort": [
+          "ultra"
+        ],
+        "attachedThreadParentId": null,
+        "spawnEdgeParents": [],
+        "matchingLimitedView": {
+          "path": "evidence/plan-orca.json",
+          "blob": "a5f806d535abec21708f9d5901ad5a6c36963107",
+          "orcaSessionId": "2ae858e0-73f0-466f-a9ed-975c75e79dc7",
+          "idFoundInNativeAtRow": 101,
+          "limited": true
+        },
+        "predecessorHashMatches": true
+      },
+      "snapshotIndexes": [
+        {
+          "tip": "gameoflife-prov2",
+          "source": "evidence/results2.json#/sessions/1",
+          "sha256": "cd283fd4a9cf93ac749e741500620e8778752fcaa91c6ed73c6741b3f2a6df7d",
+          "matches": "native as observed"
+        },
+        {
+          "tip": "five-provenance",
+          "source": "evidence/gameoflife.json#/nativeLocatorsOnly/plan",
+          "sha256": "cd283fd4a9cf93ac749e741500620e8778752fcaa91c6ed73c6741b3f2a6df7d",
+          "matches": "native as observed"
+        }
+      ]
+    },
+    {
+      "key": "gameoflife-build",
+      "transferCommit": "f8791861e29df0f5053603669faf0da698cd3051",
+      "dispatch": "ctx_55d6eca17a47",
+      "task": "task_37a2dc5d7e51",
+      "dispatchedShanghai": "2026-12-27T04:09:17+08:00",
+      "status": "completed",
+      "briefFetchedUTC": "2026-12-26T20:09:30.288Z",
+      "workerDone": [
+        {
+          "id": "msg_3112c338f8a2",
+          "created_at": "2026-12-26 20:18:04",
+          "delivered_at": null
+        }
+      ],
+      "bridgeCorrelations": [
+        {
+          "line": 11105,
+          "endUTC": "2026-12-26T20:09:24.345Z",
+          "startUTC": "2026-12-26T20:09:17.345+00:00",
+          "specUtf16Units": 2204
+        }
+      ],
+      "native": {
+        "localPath": "$CODEX_HOME/sessions/2026/12/27/rollout-2026-12-27T04-09-21-01a2b3f8-dd2e-7483-8a8f-d85cb793dec6.jsonl",
+        "nativeId": "01a2b3f8-dd2e-7483-8a8f-d85cb793dec6",
+        "sha256": "c9ea0a89ddc035bdeb84cc4599bc1888be494095cca4d8f82990455f9d07c4cb",
+        "bytes": 907088,
+        "rows": 421,
+        "firstUTC": "2026-12-26T20:09:24.406Z",
+        "lastUTC": "2026-12-26T20:18:11.105Z",
+        "userRows": {
+          "8": "instructions / environment",
+          "12": "Orca launch"
+        },
+        "fullTaskSpecInToolResultRowsAfterCRLFNormalization": [
+          24
+        ],
+        "hasBaseInstructions": true,
+        "tokenCountRowsWithInfo": 60,
+        "recordedProvider": [
+          "openai"
+        ],
+        "cliVersion": [
+          "0.177.4"
+        ],
+        "turnContextModel": [
+          "gpt-6.3-astra"
+        ],
+        "turnContextEffort": [
+          "low"
+        ],
+        "attachedThreadParentId": null,
+        "spawnEdgeParents": [],
+        "matchingLimitedView": {
+          "path": "evidence/build-orca.json",
+          "blob": "3bafe1603781f4fbfa4f2ef0a656695d5b555381",
+          "orcaSessionId": "a65ff8d3-6433-460b-b5f2-4b96480ee6e5",
+          "idFoundInNativeAtRow": 100,
+          "limited": true
+        },
+        "predecessorHashMatches": true
+      },
+      "snapshotIndexes": [
+        {
+          "tip": "gameoflife-prov2",
+          "source": "evidence/results2.json#/sessions/2",
+          "sha256": "c9ea0a89ddc035bdeb84cc4599bc1888be494095cca4d8f82990455f9d07c4cb",
+          "matches": "native as observed"
+        },
+        {
+          "tip": "five-provenance",
+          "source": "evidence/gameoflife.json#/nativeLocatorsOnly/build",
+          "sha256": "c9ea0a89ddc035bdeb84cc4599bc1888be494095cca4d8f82990455f9d07c4cb",
+          "matches": "native as observed"
+        }
+      ]
+    },
+    {
+      "key": "gameoflife-blind",
+      "transferCommit": "350846ab66a831bbb97955237bd89ae42430d415",
+      "dispatch": "ctx_38204205a74a",
+      "task": "task_19295312e97a",
+      "dispatchedShanghai": "2026-12-27T04:29:07+08:00",
+      "status": "completed",
+      "briefFetchedUTC": "2026-12-26T20:29:21.113Z",
+      "workerDone": [
+        {
+          "id": "msg_2b7b0fa14713",
+          "created_at": "2026-12-26 20:43:40",
+          "delivered_at": null
+        }
+      ],
+      "bridgeCorrelations": [
+        {
+          "line": 11185,
+          "endUTC": "2026-12-26T20:29:14.386Z",
+          "startUTC": "2026-12-26T20:29:07.434+00:00",
+          "specUtf16Units": 1947
+        }
+      ],
+      "native": {
+        "localPath": "$CODEX_HOME/sessions/2026/12/27/rollout-2026-12-27T04-29-11-01a2b40b-05b9-7930-be1e-dfab431969c8.jsonl",
+        "nativeId": "01a2b40b-05b9-7930-be1e-dfab431969c8",
+        "sha256": "87b74c1ac2d9542fe320859d5c6dc28e437eb6d7db64a63d21e38c4526d90f32",
+        "bytes": 1435403,
+        "rows": 468,
+        "firstUTC": "2026-12-26T20:29:14.429Z",
+        "lastUTC": "2026-12-26T20:43:46.743Z",
+        "userRows": {
+          "8": "instructions / environment",
+          "12": "Orca launch"
+        },
+        "fullTaskSpecInToolResultRowsAfterCRLFNormalization": [
+          19
+        ],
+        "hasBaseInstructions": true,
+        "tokenCountRowsWithInfo": 63,
+        "recordedProvider": [
+          "openai"
+        ],
+        "cliVersion": [
+          "0.177.4"
+        ],
+        "turnContextModel": [
+          "gpt-6.3-astra"
+        ],
+        "turnContextEffort": [
+          "ultra"
+        ],
+        "attachedThreadParentId": null,
+        "spawnEdgeParents": [],
+        "matchingLimitedView": {
+          "path": "evidence/blind-orca.json",
+          "blob": "34ef564e3c44bf7ecc42ff8d62caadb1c4d15761",
+          "orcaSessionId": "c9df3ce2-5a36-4aad-be62-ceb91cf85574",
+          "idFoundInNativeAtRow": 126,
+          "limited": true
+        },
+        "predecessorHashMatches": true
+      },
+      "snapshotIndexes": [
+        {
+          "tip": "gameoflife-prov2",
+          "source": "evidence/results2.json#/sessions/4",
+          "sha256": "87b74c1ac2d9542fe320859d5c6dc28e437eb6d7db64a63d21e38c4526d90f32",
+          "matches": "native as observed"
+        },
+        {
+          "tip": "five-provenance",
+          "source": "evidence/gameoflife.json#/nativeLocatorsOnly/blind",
+          "sha256": "87b74c1ac2d9542fe320859d5c6dc28e437eb6d7db64a63d21e38c4526d90f32",
+          "matches": "native as observed"
+        }
+      ]
+    },
+    {
+      "key": "gameoflife-plan2",
+      "transferCommit": "c188ef58bf36c96d5981d2bb97b0f252f852c9e5",
+      "dispatch": "ctx_9cdaab258ced",
+      "task": "task_b8e299cc4776",
+      "dispatchedShanghai": "2026-12-27T04:48:51+08:00",
+      "status": "completed",
+      "briefFetchedUTC": "2026-12-26T20:49:03.107Z",
+      "workerDone": [
+        {
+          "id": "msg_f0a9af9e1fbc",
+          "created_at": "2026-12-26 21:00:25",
+          "delivered_at": null
+        }
+      ],
+      "bridgeCorrelations": [
+        {
+          "line": 11229,
+          "endUTC": "2026-12-26T20:48:57.500Z",
+          "startUTC": "2026-12-26T20:48:51.064+00:00",
+          "specUtf16Units": 1371
+        }
+      ],
+      "native": {
+        "localPath": "$CODEX_HOME/sessions/2026/12/27/rollout-2026-12-27T04-48-54-01a2b41d-132e-7610-ae27-3b85d4529ec0.jsonl",
+        "nativeId": "01a2b41d-132e-7610-ae27-3b85d4529ec0",
+        "sha256": "87c91a24870bd2611a884c10bfa3ff74bc7f3413a8fcd1113e82b87f79ecdf8f",
+        "bytes": 1288428,
+        "rows": 319,
+        "firstUTC": "2026-12-26T20:48:57.530Z",
+        "lastUTC": "2026-12-26T21:00:32.331Z",
+        "userRows": {
+          "8": "instructions / environment",
+          "12": "Orca launch"
+        },
+        "fullTaskSpecInToolResultRowsAfterCRLFNormalization": [
+          19
+        ],
+        "hasBaseInstructions": true,
+        "tokenCountRowsWithInfo": 40,
+        "recordedProvider": [
+          "openai"
+        ],
+        "cliVersion": [
+          "0.177.4"
+        ],
+        "turnContextModel": [
+          "gpt-6.3-astra"
+        ],
+        "turnContextEffort": [
+          "ultra"
+        ],
+        "attachedThreadParentId": null,
+        "spawnEdgeParents": [],
+        "matchingLimitedView": {
+          "path": "evidence/plan2-orca.json",
+          "blob": "f27c9ead695449aa910cc166e59645daaf2b900c",
+          "orcaSessionId": "88234d7a-80ed-484c-bb55-68fec82c865d",
+          "idFoundInNativeAtRow": 98,
+          "limited": true
+        },
+        "predecessorHashMatches": true
+      },
+      "snapshotIndexes": [
+        {
+          "tip": "gameoflife-prov2",
+          "source": "evidence/results2.json#/sessions/3",
+          "sha256": "87c91a24870bd2611a884c10bfa3ff74bc7f3413a8fcd1113e82b87f79ecdf8f",
+          "matches": "native as observed"
+        },
+        {
+          "tip": "five-provenance",
+          "source": "evidence/gameoflife.json#/nativeLocatorsOnly/plan2",
+          "sha256": "87c91a24870bd2611a884c10bfa3ff74bc7f3413a8fcd1113e82b87f79ecdf8f",
+          "matches": "native as observed"
+        }
+      ]
+    },
+    {
+      "key": "gameoflife-prov",
+      "transferCommit": "629a3ab4442f917c4bb0968aa745ac43f5e649d4",
+      "dispatch": "ctx_852b18c41643",
+      "task": "task_3df8e03426cf",
+      "dispatchedShanghai": "2026-12-27T05:09:18+08:00",
+      "status": "completed",
+      "briefFetchedUTC": "2026-12-26T21:09:31.150Z",
+      "workerDone": [
+        {
+          "id": "msg_3f587a008d46",
+          "created_at": "2026-12-26 21:12:11",
+          "delivered_at": null
+        }
+      ],
+      "bridgeCorrelations": [
+        {
+          "line": 11281,
+          "endUTC": "2026-12-26T21:09:24.695Z",
+          "startUTC": "2026-12-26T21:09:18.284+00:00",
+          "specUtf16Units": 1466
+        }
+      ],
+      "native": {
+        "localPath": "$CODEX_HOME/sessions/2026/12/27/rollout-2026-12-27T05-09-21-01a2b42f-cd34-78d3-971d-2c76d5b111a6.jsonl",
+        "nativeId": "01a2b42f-cd34-78d3-971d-2c76d5b111a6",
+        "sha256": "b7bc9a26b481c717141a1423d900013d664e31dac0b256fd1342abff72ff5545",
+        "bytes": 388309,
+        "rows": 150,
+        "firstUTC": "2026-12-26T21:09:24.755Z",
+        "lastUTC": "2026-12-26T21:12:16.950Z",
+        "userRows": {
+          "8": "instructions / environment",
+          "12": "Orca launch"
+        },
+        "fullTaskSpecInToolResultRowsAfterCRLFNormalization": [
+          19
+        ],
+        "hasBaseInstructions": true,
+        "tokenCountRowsWithInfo": 23,
+        "recordedProvider": [
+          "openai"
+        ],
+        "cliVersion": [
+          "0.177.4"
+        ],
+        "turnContextModel": [
+          "gpt-6.3-astra"
+        ],
+        "turnContextEffort": [
+          "low"
+        ],
+        "attachedThreadParentId": null,
+        "spawnEdgeParents": [],
+        "matchingLimitedView": {
+          "path": "evidence/worker.json",
+          "blob": "25db2cf2892eb4369b6c596c46d03e6d7f10ef8b",
+          "orcaSessionId": "718ecf47-206b-47ca-8dca-ffef28516e68",
+          "idFoundInNativeAtRow": 105,
+          "limited": true
+        },
+        "predecessorHashMatches": true
+      },
+      "snapshotIndexes": []
+    },
+    {
+      "key": "gameoflife-prov2",
+      "transferCommit": "0f6433ef24a4b92dc9c5da879b60a2bd70221e06",
+      "dispatch": "ctx_78d1ab643b90",
+      "task": "task_929aa5c4b487",
+      "dispatchedShanghai": "2026-12-27T05:29:11+08:00",
+      "status": "completed",
+      "briefFetchedUTC": "2026-12-26T21:29:22.623Z",
+      "workerDone": [
+        {
+          "id": "msg_ef83aaa7ac48",
+          "created_at": "2026-12-26 21:32:05",
+          "delivered_at": null
+        }
+      ],
+      "bridgeCorrelations": [
+        {
+          "line": 11322,
+          "endUTC": "2026-12-26T21:29:17.288Z",
+          "startUTC": "2026-12-26T21:29:10.972+00:00",
+          "specUtf16Units": 1459
+        }
+      ],
+      "native": {
+        "localPath": "$CODEX_HOME/sessions/2026/12/27/rollout-2026-12-27T05-29-14-01a2b441-ffa5-70e3-9722-fe0b502be612.jsonl",
+        "nativeId": "01a2b441-ffa5-70e3-9722-fe0b502be612",
+        "sha256": "fbbebb6c9fb4d114cb4acebfdb5acc7af2eb8519ae6476566f5d3a2f570f9c72",
+        "bytes": 345042,
+        "rows": 144,
+        "firstUTC": "2026-12-26T21:29:17.343Z",
+        "lastUTC": "2026-12-26T21:32:10.676Z",
+        "userRows": {
+          "8": "instructions / environment",
+          "12": "Orca launch"
+        },
+        "fullTaskSpecInToolResultRowsAfterCRLFNormalization": [
+          24
+        ],
+        "hasBaseInstructions": true,
+        "tokenCountRowsWithInfo": 23,
+        "recordedProvider": [
+          "openai"
+        ],
+        "cliVersion": [
+          "0.177.4"
+        ],
+        "turnContextModel": [
+          "gpt-6.3-astra"
+        ],
+        "turnContextEffort": [
+          "low"
+        ],
+        "attachedThreadParentId": null,
+        "spawnEdgeParents": [],
+        "matchingLimitedView": {
+          "path": "evidence/worker2.json",
+          "blob": "48955e7275ec3cd4aedd3be91cfa7876d0533ba2",
+          "orcaSessionId": "f6872f3f-2985-4aae-995d-ae29a5d9fe3c",
+          "idFoundInNativeAtRow": 103,
+          "limited": true
+        },
+        "predecessorHashMatches": true
+      },
+      "snapshotIndexes": []
+    }
+  ]
+}

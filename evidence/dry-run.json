@@ -1,0 +1,66 @@
+{
+  "scope": "Offline argument validation only. Prior PROV2 session lists, including the in-progress WT prov2 snapshot, cited for reproduction only. No parent, no prompt, no archive. Never reuse as the final set.",
+  "cases": [
+    {
+      "title": "weightedtile",
+      "entry": "weightedtile-prov/entry",
+      "commit": "f3f79176e1054db55bf61be0a636e854e2595341",
+      "cliSHA256": "b0e9847d25bc3468688dab722a896b111394a1b41986608e53505efe27d48d01",
+      "utc": "2026-12-26T22:56:27+00:00",
+      "availableMiBBefore": 1695,
+      "originalResult": "962d3e3e877ad70fc3835b177c9ccdd7f16f5ae7:evidence2/bundle.log",
+      "inputIndex": "evidence2/sessions.sha256",
+      "inputBase": "weightedtile-prov2/sessions",
+      "inputsHashedAndMatched": 8,
+      "viaReusedForSyntaxCheckOnly": "Orca orchestration dispatched the WeightedTile workers",
+      "flags": [
+        "--repo",
+        "--prompt-origin other",
+        "--prompt-via",
+        "--dry-run",
+        "--session x8"
+      ],
+      "noPromptFile": true,
+      "noOutputPath": true,
+      "isolatedHome": true,
+      "exit": 1,
+      "stdoutBytes": 0,
+      "stderrBytes": 145,
+      "stderrSHA256": "fc43aea23c3f24d682dfd94f826cc184b0ecf3bb88a90b95cd6c31ea792fad5f",
+      "diagnostic": "makefun bundle: --prompt-origin other takes the person's words with --prompt-file <file>: bundle fills the prompt only from a message they typed",
+      "diagnosticMatches": true
+    },
+    {
+      "title": "gameoflife",
+      "entry": "gameoflife-prov2-20261227/entryLF",
+      "commit": "418984a9338689f64f93752d1ae0a12ef27a5adf",
+      "cliSHA256": "b0e9847d25bc3468688dab722a896b111394a1b41986608e53505efe27d48d01",
+      "utc": "2026-12-26T22:56:34+00:00",
+      "availableMiBBefore": 1644,
+      "originalResult": "0f6433ef24a4b92dc9c5da879b60a2bd70221e06:evidence/bundle2.err",
+      "inputIndex": "evidence/results2.json#/sessions",
+      "inputBase": "$CODEX_HOME/sessions/YYYY/MM/DD",
+      "inputsHashedAndMatched": 5,
+      "viaReusedForSyntaxCheckOnly": "Orca worker dispatch ctx_b5c57c27c2f5",
+      "flags": [
+        "--repo",
+        "--prompt-origin other",
+        "--prompt-via",
+        "--dry-run",
+        "--no-discover",
+        "--context $CODEX_HOME/AGENTS.md",
+        "--json",
+        "--session x5"
+      ],
+      "noPromptFile": true,
+      "noOutputPath": true,
+      "isolatedHome": true,
+      "exit": 1,
+      "stdoutBytes": 0,
+      "stderrBytes": 145,
+      "stderrSHA256": "fc43aea23c3f24d682dfd94f826cc184b0ecf3bb88a90b95cd6c31ea792fad5f",
+      "diagnostic": "makefun bundle: --prompt-origin other takes the person's words with --prompt-file <file>: bundle fills the prompt only from a message they typed",
+      "diagnosticMatches": true
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "observedUTC": "2026-12-26T23:01:49+00:00",
+  "scope": "Row numbers are one-based in the exact native files indexed beside this document. They locate calls and results, not a calculation of qualifying authored lines or accepted revisions.",
+  "titles": {
+    "weightedtile": {
+      "localEntry": "weightedtile-prov/entry",
+      "commit": "f3f79176e1054db55bf61be0a636e854e2595341",
+      "tree": "a28811c769ca9240a8c194ce2f2cde413945fa51",
+      "files": {
+        "LICENSE": {
+          "blob": "e80f5593912959b7b8c28a42f2fab0cc0227b3e0",
+          "bytes": 1083,
+          "sha256": "dbc8339b17795a3a954acdd02e06049c6cd5497b3f9f8d95bd6d9fde8cdbcc76"
+        },
+        "README.md": {
+          "blob": "bfd0e6af93a8fbd899591fd6b6822ef9c1983ae3",
+          "bytes": 1266,
+          "sha256": "6d683531e80b3d800fdd15520c54d0651d8926164ff5507d3ac9f71e509b03ee"
+        },
+        "main.py": {
+          "blob": "ca94d5e9dfb47aa0100936d4b90f12ff725023b4",
+          "bytes": 4056,
+          "sha256": "987233beb03a3d57a09c825601f496fcf7d1025a7f9626bcc9171ec24de379f6"
+        }
+      },
+      "reachableFromSurveyedTips": true,
+      "mainMatchesByTip": {
+        "transfer-20261227-weightedtile-build": [
+          "evidence/blind/B.py",
+          "main.py"
+        ],
+        "transfer-20261227-weightedtile-build2": [
+          "blind/B/main.py",
+          "main.py"
+        ],
+        "transfer-20261227-weightedtile-prov": [
+          "main.py"
+        ],
+        "transfer-20261227-weightedtile-prov2": [
+          "main.py"
+        ]
+      },
+      "localEntryHistory": [
+        {
+          "commit": "f3f79176e1054db55bf61be0a636e854e2595341",
+          "blobs": {
+            "LICENSE": "e80f5593912959b7b8c28a42f2fab0cc0227b3e0",
+            "README.md": "bfd0e6af93a8fbd899591fd6b6822ef9c1983ae3",
+            "main.py": "ca94d5e9dfb47aa0100936d4b90f12ff725023b4"
+          }
+        },
+        {
+          "commit": "1ef7615ae10a02eae17c5dafa1261fd01428e729",
+          "blobs": {
+            "LICENSE": "e80f5593912959b7b8c28a42f2fab0cc0227b3e0",
+            "main.py": "ca94d5e9dfb47aa0100936d4b90f12ff725023b4"
+          }
+        },
+        {
+          "commit": "b6a55620aa762c03c538b2f5bd553a981443ea10",
+          "blobs": {
+            "LICENSE": "e80f5593912959b7b8c28a42f2fab0cc0227b3e0",
+            "main.py": "cdef22c03feae651ec2517a083b3aabe46f9f2ed"
+          }
+        },
+        {
+          "commit": "bf5c77f2e2610ec3611c460602d37cc148b41316",
+          "blobs": {
+            "LICENSE": "e80f5593912959b7b8c28a42f2fab0cc0227b3e0",
+            "main.py": "2655c75374061492ce65d24f2dae5b0fa11a2e6a"
+          }
+        },
+        {
+          "commit": "ee4c9698e916310ba314394070c67bc751999c91",
+          "blobs": {
+            "LICENSE": "e80f5593912959b7b8c28a42f2fab0cc0227b3e0",
+            "main.py": "cdef22c03feae651ec2517a083b3aabe46f9f2ed"
+          }
+        },
+        {
+          "commit": "bd6c4935eee1321b8faae81e9ddd11bfae8f5b2d",
+          "blobs": {
+            "LICENSE": "e80f5593912959b7b8c28a42f2fab0cc0227b3e0",
+            "main.py": "ca94d5e9dfb47aa0100936d4b90f12ff725023b4"
+          }
+        },
+        {
+          "commit": "47cad9d05266459307f7129f375402f398dbde55",
+          "blobs": {
+            "LICENSE": "e80f5593912959b7b8c28a42f2fab0cc0227b3e0",
+            "main.py": "cdef22c03feae651ec2517a083b3aabe46f9f2ed"
+          }
+        },
+        {
+          "commit": "afe277f06149536b5f28272bba0f6662196fe429",
+          "blobs": {
+            "LICENSE": "e80f5593912959b7b8c28a42f2fab0cc0227b3e0",
+            "main.py": "ff570688d1386e120ba675a45d72f675fb1e8098"
+          }
+        },
+        {
+          "commit": "8ea3a25104f852e7be4033a655738af2e8026c42",
+          "blobs": {
+            "LICENSE": "e80f5593912959b7b8c28a42f2fab0cc0227b3e0",
+            "main.py": "dcc5fb08e53327c552e7bab2fc80a574629f2e46"
+          }
+        }
+      ],
+      "checkedPriorIndexRoles": [
+        "preRun",
+        "plan",
+        "build",
+        "blind",
+        "plan2"
+      ],
+      "kitFolder": "weightedtile-astra-20261226/kit",
+      "checkedKitFiles": {
+        "competition.yaml": "3e7aa0943a58775fb5f88d56f11255a74a26cd87b6a6ea024c9515842b29aef9",
+        "RULES.txt": "ee795bc9d514156ca8deebf973da78c26f080bcf043e014f3fd04439a6f61a9f",
+        "cli/makefun.mjs": "b0e9847d25bc3468688dab722a896b111394a1b41986608e53505efe27d48d01"
+      },
+      "rulesLines": {
+        "sessions": 145,
+        "record": 151,
+        "check": 123,
+        "provenance": 224,
+        "edits": 227,
+        "validation": 229
+      },
+      "closedSessionsChecked": 10,
+      "allWithNativeBaseInstructionsAndUsageEvents": true,
+      "allWithInstructionTextMatchingTrimmedCodexHomeAgentsMd": true,
+      "allMentionOrchestrationSkillPath": true,
+      "sourceAnchors": {
+        "weightedtile-prerun": [
+          {
+            "row": 175,
+            "action": "initial main.py"
+          },
+          {
+            "row": 182,
+            "action": "LICENSE copy and first commit"
+          },
+          {
+            "row": 185,
+            "action": "first commit output"
+          },
+          {
+            "row": 197,
+            "action": "first grade command"
+          },
+          {
+            "row": 232,
+            "action": "solver edit"
+          },
+          {
+            "row": 242,
+            "action": "second commit output"
+          },
+          {
+            "row": 299,
+            "action": "pre-run edit"
+          },
+          {
+            "row": 309,
+            "action": "baseline output"
+          }
+        ],
+        "weightedtile-build": [
+          {
+            "row": 320,
+            "action": "variant generation script"
+          },
+          {
+            "row": 331,
+            "action": "tag variant command"
+          },
+          {
+            "row": 334,
+            "action": "tag variant commit output"
+          },
+          {
+            "row": 336,
+            "action": "comparison script"
+          },
+          {
+            "row": 464,
+            "action": "restore tag, retain B"
+          },
+          {
+            "row": 467,
+            "action": "B commit output"
+          }
+        ],
+        "weightedtile-prov": [
+          {
+            "row": 101,
+            "action": "README write and commit"
+          },
+          {
+            "row": 103,
+            "action": "README commit output"
+          }
+        ]
+      }
+    },
+    "gameoflife": {
+      "localEntry": "gameoflife-prov2-20261227/entryLF",
+      "commit": "418984a9338689f64f93752d1ae0a12ef27a5adf",
+      "tree": "8b7d5cc55c2cc8e1f7783191a76e71bb8cc93ff0",
+      "files": {
+        "LICENSE": {
+          "blob": "e95760bd46f33a2b55654adc010985414955f8cd",
+          "bytes": 1081,
+          "sha256": "0c78ee678fba94ba0324b652f5144f590842ffdf3dfab81e94b8b0251574db2f"
+        },
+        "main.py": {
+          "blob": "59fb5bd79ef7aaadf4316000368cc0e39449d418",
+          "bytes": 7584,
+          "sha256": "939c10252d96aecb125dc56c881faeca41b7530c3f505e50fc3197f4d7a754df"
+        },
+        "verify.py": {
+          "blob": "ab41bc2340bbef67d3c33d8f721f9a066865f6de",
+          "bytes": 8676,
+          "sha256": "0ebe9bd4751efa8b75a37dde448b97858c1e25404b94130e379a6fcb3c0a955b"
+        }
+      },
+      "reachableFromSurveyedTips": false,
+      "mainMatchesByTip": {
+        "transfer-20261226-gameoflife-prerun": [
+          "main.py"
+        ],
+        "transfer-20261227-gameoflife-blind": [
+          "blind/B.py"
+        ],
+        "transfer-20261227-gameoflife-build": [
+          "evidence/blind/B.py",
+          "evidence/build/V.py",
+          "main.py"
+        ],
+        "transfer-20261227-gameoflife-plan": [
+          "main.py"
+        ],
+        "transfer-20261227-gameoflife-plan2": [
+          "blind/B.py"
+        ]
+      },
+      "localEntryHistory": [
+        {
+          "commit": "418984a9338689f64f93752d1ae0a12ef27a5adf",
+          "blobs": {
+            "LICENSE": "e95760bd46f33a2b55654adc010985414955f8cd",
+            "main.py": "59fb5bd79ef7aaadf4316000368cc0e39449d418",
+            "verify.py": "ab41bc2340bbef67d3c33d8f721f9a066865f6de"
+          }
+        },
+        {
+          "commit": "1b48d2b98a40a9b04ac18c0c46732bf80b9311c5",
+          "blobs": {
+            "LICENSE": "e95760bd46f33a2b55654adc010985414955f8cd",
+            "main.py": "59fb5bd79ef7aaadf4316000368cc0e39449d418",
+            "verify.py": "a04cb19db10bbd6c8650872e9b7afebc6ff6319e"
+          }
+        },
+        {
+          "commit": "a4e405bd909fd76f34f4ab7aaced99a89f56b3c6",
+          "blobs": {
+            "LICENSE": "e95760bd46f33a2b55654adc010985414955f8cd",
+            "main.py": "59fb5bd79ef7aaadf4316000368cc0e39449d418"
+          }
+        },
+        {
+          "commit": "641a96cb9d674660359468024450de8c03df3677",
+          "blobs": {
+            "LICENSE": "e95760bd46f33a2b55654adc010985414955f8cd",
+            "main.py": "ebd02c059fbebc466c3cb548edca46a0cdfce469"
+          }
+        }
+      ],
+      "checkedPriorIndexRoles": [
+        "preRun",
+        "plan",
+        "build"
+      ],
+      "kitFolder": "gameoflife-astra-20261226/kit",
+      "checkedKitFiles": {
+        "competition.yaml": "475a454ccf17a34ab302596d04214d0d9b11d82b34529d1bcc35ce887f1fea9c",
+        "RULES.txt": "9fd147134e26cb0758f1f40aa620c97885ffe502de2be35b219ddf11bf8ea638",
+        "cli/makefun.mjs": "b0e9847d25bc3468688dab722a896b111394a1b41986608e53505efe27d48d01"
+      },
+      "rulesLines": {
+        "sessions": 151,
+        "record": 157,
+        "check": 129,
+        "provenance": 230,
+        "edits": 233,
+        "validation": 235
+      },
+      "closedSessionsChecked": 7,
+      "allWithNativeBaseInstructionsAndUsageEvents": true,
+      "allWithInstructionTextMatchingTrimmedCodexHomeAgentsMd": true,
+      "allMentionOrchestrationSkillPath": true,
+      "sourceAnchors": {
+        "gameoflife-prerun": [
+          {
+            "row": 186,
+            "action": "initial main.py and LICENSE"
+          },
+          {
+            "row": 211,
+            "action": "initial commit output"
+          },
+          {
+            "row": 219,
+            "action": "verification script outside entry"
+          },
+          {
+            "row": 308,
+            "action": "version 2 rewrite and compare"
+          },
+          {
+            "row": 318,
+            "action": "edit main.py"
+          },
+          {
+            "row": 411,
+            "action": "edit verification script"
+          },
+          {
+            "row": 425,
+            "action": "edit main.py"
+          },
+          {
+            "row": 432,
+            "action": "verification command"
+          },
+          {
+            "row": 773,
+            "action": "copy verifier to entry"
+          },
+          {
+            "row": 826,
+            "action": "record entry changes"
+          },
+          {
+            "row": 830,
+            "action": "main and verifier commit history"
+          },
+          {
+            "row": 952,
+            "action": "revise verifier, test, commit"
+          },
+          {
+            "row": 956,
+            "action": "retained verifier commit output"
+          }
+        ],
+        "gameoflife-build": [
+          {
+            "row": 375,
+            "action": "baseline reference after trials"
+          },
+          {
+            "row": 407,
+            "action": "transfer source comparison"
+          }
+        ]
+      }
+    }
+  }
+}
