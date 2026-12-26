@@ -78,12 +78,11 @@ def corridor(board, p, s, g, prune):
             dest = pos + x
             if label[dest]:
                 dest = pos + y
-                if label[dest]:
-                    continue
-            if dest == g:
-                return label[pos]
-            label[dest] = label[pos] + 1
-            queue.append(dest)
+            if not label[dest]:
+                if dest == g:
+                    return label[pos]
+                label[dest] = label[pos] + 1
+                queue.append(dest)
         else:
             while options:
                 bit = options.bit_length() - 1
@@ -104,23 +103,24 @@ def distance(rows, width):
     flat = (b"#" * (pitch - width)).join(rows)
     start, goal = flat.index(83), flat.index(71)
     size = len(flat)
-    if size > 1000:
+    if size > 1000 and 2 * (vertices := size - flat.count(35)) < size:
+        # Most highly blocked boards have an isolated endpoint. Check
+        # the four symmetric pairs without having to pad the outer rows.
         offsets = pitch-2, pitch+2, 2*pitch-1, 2*pitch+1
-        for end in (goal, start):
-            for step in offsets:
-                if ((end >= step and flat[end-step] != 35) or
-                        (end + step < size and flat[end+step] != 35)):
-                    break
-            else:
-                return -1
-        vertices = size - flat.count(35)
-        if 2 * vertices < size:
-            # A rough average degree of two predicts narrow routes. Count
-            # each edge once. Either branch is correct for arbitrary graphs.
-            cells = int(flat.translate(OPEN), 2)
-            edges = sum((cells & (cells >> d)).bit_count() for d in offsets)
-            if vertices * 9 <= edges * 10 <= vertices * 11:
-                return corridor(flat, pitch, start, goal, 3 * vertices > size)
+        if vertices * 3 <= size:
+            for end in (start, goal):
+                for step in offsets:
+                    if ((end >= step and flat[end-step] != 35) or
+                            (end + step < size and flat[end+step] != 35)):
+                        break
+                else:
+                    return -1
+        # A rough average degree of two predicts narrow routes. Count
+        # each edge once. Either branch is correct for arbitrary graphs.
+        cells = int(flat.translate(OPEN), 2)
+        edges = sum((cells & (cells >> d)).bit_count() for d in offsets)
+        if vertices * 9 <= edges * 10 <= vertices * 11:
+            return corridor(flat, pitch, start, goal, 3 * vertices > size)
 
     # Orient the search from the endpoint nearer a low bit. Append a
     # guard if necessary so all candidate distances finish on even bits.
