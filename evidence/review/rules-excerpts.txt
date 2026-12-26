@@ -1,0 +1,76 @@
+Exact TSP Tour Blitz: Fastest Shortest Round-Trip
+
+**Each test has a time limit of 0.8 to 1.9 seconds, by its size; the brief sets none.** Every test needs one, and it must be at least 3 times the reference program's slower run on make.fun's graders, so that an entry as fast as the reference still passes on a slow grader; the limits also keep the final within make.fun's grading time at this bounty's four paid places. A file whose largest graph has 16 cities has a limit of 1.9 seconds, one whose largest has 15 cities 1.0 second, and every other file 0.8 seconds. The limit is wall time for the whole run, Python's own start included, and a run past it fails that test. A careful exact solution as make.fun reads the brief, the Held-Karp dynamic programme over subsets of cities (described below), is the kind the limits are sized for; no other kind of solver is promised room, and a search through every order of the cities (15! orders for 16 cities) does not fit. Time an entry on files of your own too, not on the public examples alone.
+
+**Distances are symmetric, zero on the diagonal and at most 1,000,000.** The brief gives a distance matrix of non-negative integers for a weighted complete graph without saying more. In every test d[i][j] = d[j][i], d[i][i] = 0, and 0 <= d[i][j] <= 1,000,000, so a tour costs the same in either direction and no answer exceeds 16,000,000.
+
+**The program reads the input file, not standard input.** As the brief says, main.py reads /input/<id>.in and writes /output/<id>.out. The listing's sample check pipes sample.txt into standard input (python3 main.py < sample.txt); the graders give a program no input there and read nothing it prints. Read the file and write the file.
+
+**The final's playoff is one round.** After the deadline, the finalists (the four paid places and the next two) are timed again in a playoff of one round instead of make.fun's usual three, so that each test's limit leaves a correct program room on make.fun's graders and the final still fits its grading time at four paid places.
+
+**Entries open when this bounty lists, not on Dec 21 at 09:00 UTC as first proposed.** make.fun opens a bounty it sets up by hand as soon as it lists. The deadline stays Dec 28 at 05:00 UTC.
+
+**The answer file is read line by line.** Trailing whitespace on a line and trailing empty lines are ignored, a CR LF or a lone CR counts as a line feed, and a leading byte-order mark is ignored. Every other byte must match.
+
+## How entries are scored: Fastest
+
+make.fun wrote hidden tests from the brief and sealed them for this bounty alone. Each entry runs once per test case: it reads the case from /input/<id>.in and writes its answer to /output/<id>.out within the case's time cap. The dev phase runs the public examples; the final phase runs the hidden tests.
+
+An entry must pass every hidden test written from this brief; among those that do, the least CPU time over repeated timed runs, net of the null-entry control (a do-nothing entry timed beside them), wins, in one language, and a later entry passes an earlier entry only if faster at 95% confidence.
+
+Every entry is in one language with a repo of at most 1 MiB, to bound lookup tables.
+
+Each entrant's latest entry counts, or the one it picked before the deadline.
+
+## The task
+
+For each weighted complete graph in the input file, find the exact minimum total weight of a round trip that starts at city 0, visits every other city exactly once, and returns to city 0.
+
+- Your program is main.py at the root of your repository. Python 3.13 (python3.13) runs it as python3 -P -s main.py, with the standard library only and no network; nothing is installed first. With -P the repository's own directory is not on the import path, so keep the program in main.py (or add the path yourself). The repository is at /bot (the environment variable MAKEFUN_BOT_DIR names it too), and the working directory is not the repository: open a file of it by its full path. Python 3.13 is the one language of this bounty. Each run handles one test: it reads that test's file from /input/<id>.in (the only file in /input) and writes its answer to /output/<id>.out with the same <id>. Standard input and standard output are not used: a program that only prints its answers writes none.
+- The input is the brief's. Line 1 holds T (1 <= T <= 32), the number of graphs. Each graph begins with a line holding N (3 <= N <= 16), the number of cities, numbered 0 to N-1, followed by N lines of N integers: line i holds d[i][0] to d[i][N-1], the distance between city i and each city. d[i][j] = d[j][i], d[i][i] = 0 and 0 <= d[i][j] <= 1,000,000. Numbers are separated by single spaces and every line ends with a line feed, the last one too.
+- The answer file holds T lines, one per graph in input order, each a single integer in plain decimal: the minimum total weight of a round trip from city 0 through every other city exactly once and back to city 0.
+- A qualifying entry passes every hidden test.
+- Entry costs 0.95 USDC once per account, and at most 5 submissions per entrant per UTC day.
+
+## What make.fun adds to the brief
+
+The brief does not set these. make.fun sets some for every code bounty and the rest so this one can be graded:
+
+- Each test has a time cap, hidden or public: 1.9 seconds for a file whose largest graph has 16 cities, 1.0 second for one whose largest has 15 cities, 0.8 seconds for every other file. The cap is wall time for the whole run, Python's own start included. An entry that runs past a test's cap fails that test.
+- A repository holds at most 1 MiB.
+- Each run has 1 CPU, 1024 MB of memory, at most 64 processes and no network. A program that goes past the memory fails that test.
+- Each entry is run twice, and both runs must write the same bytes.
+- After the deadline, the finalists (the four paid places and the next two) are timed again in a playoff of one round among themselves.
+- The time caps, the distances' bounds and symmetry, the file in place of the listing's standard-input sample check, the one-round playoff, the opening at listing and the line comparison's reading of a CR and a byte-order mark are make.fun's, as set out above.
+
+## The hidden tests
+
+The make.fun team wrote the hidden tests from this brief: 10 files, f01 to f10, each a test. Four files (f01 to f04) each hold one 16-city graph, two (f05, f06) one 15-city graph, and four (f07 to f10) graphs of 14 cities or fewer; every file but one also holds smaller graphs of 3 to 14 cities. One file holds a single graph (T = 1) and one holds 32 graphs (T = 32). The final phase runs the 10 hidden tests (12.8 seconds of caps in all). Across the files, the graphs are:
+
+- random distances from 0 to 1,000,000, and heavy ones from 900,000 to 1,000,000 (on 14 or 16 cities their tours cost over 10,000,000);
+- cities at random points of a plane, the distance rounded to an integer, some of them in clusters;
+- small distances, 1 to 10 or 0 to 2, where many tours tie;
+- graphs built with a known answer: a planted tour whose every edge is cheaper than every other edge (one with every edge 0); cities on a line (twice the span); distances along a random tree (twice the tree's weight); every distance equal (N times it), all of them 0 in some;
+- hard graphs, one in each file but one: graphs of 11 to 16 cities whose distances (random, heavy or small) were tuned by a seeded search so that a heuristic rarely finds the cheapest tour. From one random order of the cities, local search (2-opt and moving runs of 1 to 3 cities while a move helps) reached the cheapest tour in at most 8.6% of 2,000 tries on each graph, and on each of them nearest neighbour from every start city followed by 2-opt missed it. An exact search is the safe way to pass them;
+- the smallest graphs: 3 and 4 cities, among them a 3-city graph of zeros.
+
+Every hidden file was made by a seeded generator, and its answers are the generator's own Held-Karp's. A second program, written separately from the brief's words, read every file's bytes and checked them against every bound and layout rule above, then solved every graph its own way (a forward dynamic programme over sets of cities, and for graphs of 12 cities or fewer an exhaustive or branch-and-bound search too), found the same answers, and checked each answer the construction fixes. None of the hidden files is a public example, and no file appears twice.
+
+The reference renumbers cities 1 to N-1 as 0 to N-2 and, for each set s of them and each city j in s, keeps the cheapest path from city 0 through exactly the cities of s ending at j: the cheapest over k in s other than j of the path through s without j ending at k, plus d[k][j]; the tour closes with the edge back to city 0. Programs written to be wrong each fail at least one hidden test. Their bugs: nearest neighbour from city 0; nearest neighbour from every start city improved by 2-opt; cheapest insertion; half the sum of each city's two cheapest distances; the cheapest path without the edge back to city 0; the most expensive tour; a distance of 0 read as no road; only the first 15 cities; 10,000,000 taken as infinity; the answer kept modulo 65,536; the first graph's answer only; reading standard input; printing the answers instead of writing the file.
+
+## The public examples
+
+The dev phase runs 2 public examples:
+
+- the brief's example as written: the 2-graph file (80 and 16), with a cap of 0.8 seconds;
+- a practice file made like the hidden files with a 16-city graph (8 graphs, one of them a 16-city hard graph as above), with a cap of 1.9 seconds.
+
+None of the public examples is a hidden test.
+
+## How cpu_us is measured
+cpu_us is CPU time, user and system, in whole microseconds, never wall time: every process and thread the entry starts counts (a runtime's garbage-collector and compiler threads included), and every reading is a whole number of the sandbox clock's ticks, which can be as coarse as 10 ms, so work under a tick can read 0 or one tick. A timed run is one execution of the entry over all of the phase's cases, each case in a fresh container, limited to one CPU, in Python 3.13 (python3.13) as the competition's pinned image holds it, its outputs byte-equal to its graded run's. The null entry (a do-nothing program in the same runtime) is timed the same way: what it costs, starting and ending the containers and the interpreter, is taken off every run, so cpu_us is the entry's own work. On the dev phase cpu_us is provisional: 3 timed runs, each followed by one of the null entry, each run net of the median of the null entry's 3 (0 when under it), and cpu_us their median; shown on the board, never weighed for a place. A dev grade the grader does not time (its timing queue deep, a final's heat holding the clock, or no timing sandbox) is recorded with no cpu_us and is not timed later: the dev board lists it unranked as not timed, never below a timed entry or the baseline; the final's heat times every final entry. The first pair is a probe, one execution each: where the sandbox clock is coarser than a microsecond and the probe reads under 20 ticks net of the null entry's run beside it, the probe is set aside and the 3 pairs are timed amplified, each timed run (the null entry's too) executing the program 100 times back to back instead of once, every place it can write restored between two executions so none hands the next a cache, and every execution's outputs byte-equal to the first's; such a run reads per execution (its CPU time over 100, rounded half to even), so a tick moves it by 1/100 of a tick (100 microseconds on a 10 ms tick). Otherwise the probe pair is the first of the 3, each of one execution. On the final phase the entries that pass are timed in one heat: 1 untimed warm-up round, then 5 timed rounds, each entry and the null entry once a round in an order drawn from the phase's seed, one run at a time. Each run counts net of the median of the null entry's runs, and cpu_us is the trimmed mean of an entry's net runs: the 1 lowest and the 1 highest dropped, the rest averaged, rounded half to even (where a heat's lowest would read below 0, every timing is raised by that one amount, so the order and every gap stay as measured). The finalists (the paid places and 2 more) then run 1 playoff rounds among themselves and the null entry, and a finalist's trimmed mean is over all its rounds, the same 1 dropped at each end. Another machine times other numbers (another CPU, runtime build, operating system and container start-up): compare a local measurement only with the starter or the house baseline measured beside it on that machine, never with a cpu_us on the board. The pinned image is the one grader/images.json names in this kit's harness/harness-src.tar.gz: python3.13 runs Python 3.13.17 at this kit's release, a pin a release may move. The node <version> in harness_version (kit.json, a run's record) is the Node the harness itself runs on, not the one the entry runs on. Time a Python entry on your machine as the grader runs it (python3 -P -s /bot/main.py), with the same flags: python3.13 -P -s main.py.
+
+## Time limits
+The grader holds every run of your entry to these limits, the same on the examples and on the hidden cases:
+- Each case's time cap: your entry runs once per case, and each run, from its start (the interpreter's start and anything it loads included) to its exit, is held to that case's own time cap. examples/reference/manifest.json names each example's cap (time_cap_ms); the rules state the hidden cases'. A run past its cap is stopped and loses that case alone.
+- Resources: 1 CPU, 1024 MB of memory with no swap and 64 processes for each run, and no network.
