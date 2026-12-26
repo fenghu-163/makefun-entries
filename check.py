@@ -3,6 +3,7 @@ import collections
 import ctypes as ct
 import hashlib
 import io
+import itertools
 import json
 from pathlib import Path
 import runpy
@@ -17,6 +18,7 @@ DATA = Path('evidence')
 PUBLIC = ['ex1-worked', 'ex2-edges', 'p1-practice', 'p2-practice']
 PROXY = [f'{s}-f{i:02}' for s in (6122702, 6122703) for i in range(1, 11)]
 FRESH = [f'new-{i:02}' for i in range(1, 11)]
+DEEP = ['long-paths']
 LOW = 1 << 30
 
 
@@ -58,7 +60,7 @@ def paths(name):
     if name in PUBLIC:
         kit = next((SRC / 'local').glob('*-kit')) / 'examples'
         return kit / 'input' / (name + '.in'), kit / 'reference' / (name + '.out')
-    root = WORK if name in FRESH else SRC / 'local'
+    root = SRC / 'local' if name in PROXY else WORK
     return root / (name + '.in'), root / (name + '.out')
 
 
@@ -125,11 +127,49 @@ def check(name, raw, ref, solvers, oracle):
                 input_sha256=sha(raw), output_sha256=sha(ref))
 
 
+def exhaustive(solvers, oracle):
+    # Every placement of S, G and ten independent walls in a 3x4 window.
+    # Four widths receive 127, 128, 129 and 640 records, interleaved.
+    total = 0
+    signature = hashlib.sha256()
+    for turn, (s, g) in enumerate(itertools.permutations(range(12), 2)):
+        guard(True)
+        raw, out = bytearray(), bytearray()
+        for mask in range(1024):
+            if mask % 128 == 0:
+                raw.extend(b'128\n')
+            j = mask % 8
+            bucket = 2 if mask == 0 else j if j < 3 else 3
+            w = 12 + (turn + bucket) % 14
+            h = 12 + (turn + mask) % 14
+            a = 0 if mask & 1 else h-3
+            b = 0 if mask & 2 else w-4
+            rows = [bytearray(b'#' * w) for _ in range(h)]
+            it = iter(35 if mask >> k & 1 else 46 for k in range(10))
+            for i in range(12):
+                rows[a+i//4][b+i%4] = 83 if i == s else 71 if i == g else next(it)
+            raw.extend(b'%d %d\n' % (h, w) + b'\n'.join(rows) + b'\n')
+            grid = framed(rows)
+            cells = b''.join(grid)
+            out.extend(b'%d\n' % distances(grid, cells.index(b'S'))[0].get(cells.index(b'G'), -1))
+        result = check('window', bytes(raw), bytes(out), solvers, oracle)
+        total += result['boards']
+        signature.update(raw)
+        signature.update(out)
+    assert total == 135168
+    info = dict(boards=total, input_output_sha256=signature.hexdigest(), low_mib=LOW)
+    print(info)
+    (DATA / 'window.json').write_text(json.dumps(info, indent=1) + '\n')
+
+
 if __name__ == '__main__':
     solvers = prepare()
     oracle = runpy.run_path(str(WORK / 'oracle.py'))['check']
-    sets = {'public': PUBLIC, 'proxy': PROXY, 'fresh': FRESH}
+    sets = {'public': PUBLIC, 'proxy': PROXY, 'fresh': FRESH, 'deep': DEEP}
     for key in sys.argv[1:] or sets:
+        if key == 'window':
+            exhaustive(solvers, oracle)
+            continue
         results = []
         for name in sets[key]:
             ram = guard(True)
