@@ -1,82 +1,139 @@
-"""Exact whole-cage search for a batch of arithmetic Latin squares."""
+"""Solve arithmetic grids with exact-cover propagation on whole cages."""
 import os
-from itertools import product
-from math import prod
 
 
-def options(n, op, size):
-    by_target = {}
-    for digits in product(range(1, n + 1), repeat=size):
-        if op == b'+':
-            t = sum(digits)
-        elif op == b'*':
-            t = prod(digits)
-        elif op == b'-':
-            t = abs(digits[0] - digits[1])
-        else:
-            t, remainder = divmod(max(digits), min(digits))
-            if remainder:
-                continue
-        by_target.setdefault(t, []).append(digits)
-    return by_target
-
-
-def search(cages, used, board):
-    if not cages:
-        return True
-    rest = []
-    best = 100000
-    for cells, domain in cages:
-        remaining = [(mask, digits) for mask, digits in domain if not mask & used]
-        if not remaining:
+def search(domains, taken, all_bits, solution):
+    # Each bit is a (row, digit) or (column, digit) claim. Every bit in
+    # all_bits must be covered exactly once across the selected tuples.
+    singles = 0
+    forced = taken
+    for _, _, must, _ in domains:
+        if forced & must:
             return False
-        if len(remaining) < best:
-            best = len(remaining)
-            index = len(rest)
-        rest.append((cells, remaining))
-    cells, choices = rest.pop(index)
-    for mask, digits in choices:
-        if search(rest, used | mask, board):
-            for cell, digit in zip(cells, digits):
-                board[cell] = digit + 48
+        forced |= must
+    while domains:
+        new = []
+        changed = False
+        covered = taken
+        shared = 0
+        shortest = 100000
+        for index, masks, required, possible in domains:
+            banned = forced ^ required
+            needed = required | (singles & possible)
+            if possible & banned or needed != required:
+                if needed & banned:
+                    return False
+                if needed == required:
+                    masks = [x for x in masks if not x & banned]
+                else:
+                    test = banned | needed
+                    masks = [x for x in masks if x & test == needed]
+                if not masks:
+                    return False
+                possible = required = masks[0]
+                for x in masks:
+                    possible |= x
+                    required &= x
+                changed = True
+            if len(masks) == 1:
+                taken |= required
+                solution[index] = required
+                changed = True
+            else:
+                if len(masks) < shortest:
+                    shortest = len(masks)
+                    pivot = len(new)
+                new.append((index, masks, required, possible))
+            forced |= required
+            shared |= covered & possible
+            covered |= possible
+        if covered != all_bits:
+            return False
+        unique = covered ^ shared
+        if not changed and unique == singles:
+            break
+        singles = unique
+        domains = new
+    if not domains:
+        return True
+    index, choices, _, _ = new.pop(pivot)
+    for mask in choices:
+        if search(new, taken | mask, all_bits, solution):
+            solution[index] = mask
             return True
     return False
 
 
 def solve(data):
+    with open(os.path.join(os.path.dirname(__file__), 'domains.txt'), 'rb') as stream:
+        pairs = iter(stream.read().split())
+        table = dict(zip(pairs, pairs))
+    weights = [(1 << (8*r)) | (1 << (64+8*c)) for r in range(8) for c in range(8)]
+    digits = bytes.maketrans(b'12345678', bytes([1, 2, 4, 8, 16, 32, 64, 128]))
     lines = iter(data.splitlines())
-    cache = {}
     results = []
     for _ in range(int(next(lines))):
-        n, count = map(int, next(lines).split())
-        board = bytearray(n * n)
+        header = next(lines)
+        n = header[0] - 48
+        key = header[:1]
+        board = bytearray(64)
+        complete = ((1 << n) - 1) * (((1 << (8*n))-1)//255)
+        complete |= complete << 64
         used = 0
         cages = []
-        for _ in range(count):
-            line = next(lines).split()
-            op = line[0]
-            target, size, *xy = map(int, line[1:])
-            cells = [r*n+c for r, c in zip(xy[::2], xy[1::2])]
-            weights = [(1 << (8*r)) | (1 << (8*(n+c)))
-                       for r, c in zip(xy[::2], xy[1::2])]
-            if op == b'=':
-                used |= weights[0] << (target - 1)
-                board[cells[0]] = target + 48
+        for _ in range(int(header[2:])):
+            line = next(lines)
+            if line[0] == 61:
+                cell = line[6]*8 + line[8] - 432
+                board[cell] = line[2]
+                used |= weights[cell] << (line[2]-49)
                 continue
-            key = n, op, size
-            if key not in cache:
-                cache[key] = options(n, op, size)
-            domain = []
-            for digits in cache[key][target]:
-                mask = 0
-                for weight, digit in zip(weights, digits):
-                    mask |= weight << (digit - 1)
-                if mask.bit_count() == size * 2 and not mask & used:
-                    domain.append((mask, digits))
-            cages.append((cells, domain))
-        if not search(cages, used, board):
+            i = line.index(32, 2)
+            cells = [line[j]*8 + line[j+2] - 432 for j in range(i+3, len(line), 4)]
+            raw = table[key + line[i+1:i+2] + line[:1] + line[2:i]]
+            cages.append((len(raw), cells, raw))
+        cages.sort()
+        domains = []
+        lookup = []
+        for _, cells, raw in cages:
+            m = len(cells)
+            cols = raw.translate(digits)
+            a, b, *rest = (weights[cell] for cell in cells)
+            if m == 2:
+                masks = [a*x | b*y for x, y in zip(cols[::2], cols[1::2])]
+            elif m == 3:
+                c, = rest
+                masks = [a*x | b*y | c*z for x, y, z in zip(cols[::3], cols[1::3], cols[2::3])]
+            elif m == 4:
+                c, d = rest
+                masks = [a*x | b*y | c*z | d*w for x, y, z, w in
+                         zip(cols[::4], cols[1::4], cols[2::4], cols[3::4])]
+            else:
+                c, d, e = rest
+                masks = [a*x | b*y | c*z | d*w | e*v for x, y, z, w, v in
+                         zip(cols[::5], cols[1::5], cols[2::5], cols[3::5], cols[4::5])]
+            valid = [x for x in masks if not used & x and x.bit_count() == 2*m]
+            if len(valid) == 1:
+                used |= valid[0]
+                pos = masks.index(valid[0]) * m
+                for cell, value in zip(cells, raw[pos:pos+m]):
+                    board[cell] = value
+                continue
+            must = can = valid[0]
+            for x in valid:
+                must &= x
+                can |= x
+            domains.append((len(lookup), valid, must, can))
+            lookup.append((cells, masks, raw))
+        solution = [0] * len(domains)
+        if not search(domains, used, complete, solution):
             raise ValueError("no solution")
-        results.append(board)
+        for (cells, masks, raw), selected in zip(lookup, solution):
+            m = len(cells)
+            pos = masks.index(selected)*m
+            for cell, value in zip(cells, raw[pos:pos+m]):
+                board[cell] = value
+        results.append(b''.join(board[j:j+n] for j in range(0, 8*n, 8)))
     return b'\n'.join(results) + b'\n'
 
 
