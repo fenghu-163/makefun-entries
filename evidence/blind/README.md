@@ -1,0 +1,1 @@
+Cold rows: block, round, file, program (0 A, 1 B, 2 pass), wall ms, CPU ms, peak working set bytes. Block 0 qualification. Other blocks exclude round 0 for CPU. Warm arrays in A/B order. Answers in file order. Original public cases from kit, other seven-pack cases from cases.json, heavy batches split longer.json every 8. Holdout includes same two public files.
