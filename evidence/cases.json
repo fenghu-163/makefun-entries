@@ -1,0 +1,224 @@
+{
+  "blind": [
+    "fddc499f52fb993e7be10a4ca1c18874a3288f5b",
+    "05806416ae4f155cf135e30dbb0fc0428c76fa83"
+  ],
+  "source": "2fd41ef24e4e5f3953c9ac209fa950088f9f4f41:evidence/blind/",
+  "initialMiB": 1880,
+  "fixed": [
+    {
+      "name": "synthetic01",
+      "count": 50,
+      "input": "e7892e7f824a57e539e658754f581b94535b187c458e115a7c4dcc794339c34f",
+      "output": "8e1c7787c1ed0ec3f75e3d5775c4a0fa03f8938bcd70dd5cfe4459c469279601",
+      "ramMiB": 1598
+    },
+    {
+      "name": "synthetic02",
+      "count": 64,
+      "input": "59b15fac222695c49f2396b0a5df1ae029bdf254fb63a2f0d61a4c57fe5d114e",
+      "output": "93eecceeb4bb201703c7c1fd8417f01b39de86e104114641305b02801b2df911",
+      "ramMiB": 1602
+    },
+    {
+      "name": "synthetic03",
+      "count": 42,
+      "input": "281304ec9468f033d2f86912c2d261b768a846fe549b2d6d20ad4bab36dde816",
+      "output": "6ef3a7d0e0e1a985ad7df18e9eb1977ea3c49f4003f0c6c0084d82a1f21ce309",
+      "ramMiB": 1582
+    },
+    {
+      "name": "synthetic04",
+      "count": 64,
+      "input": "69cd9a5326dcfbccec86d26ebf084c24d8d238c8d4a05dddc007d532b99a5491",
+      "output": "000b2d98459af35fe7e966aaa7040f5b1fbe49e5a4c194378d61d5d39017b9a7",
+      "ramMiB": 1613
+    },
+    {
+      "name": "synthetic05",
+      "count": 44,
+      "input": "81c231a4eb88f765604b82a8c39c2794ab0b9d782b27078603f80f8595639e75",
+      "output": "b8cff751ed39d3ff7d3ea8e99ca1c640e88098efe0034a2b7d67b61b6d4f1e8b",
+      "ramMiB": 1618
+    },
+    {
+      "name": "synthetic06",
+      "count": 47,
+      "input": "69e11cba81dc959f1812d05157341e5c5b6f4ba76ed55bb32b2de70e0ee9c7bd",
+      "output": "f41f66381a9ec39fcda7c357866faa5073b1d93948dda5f6556f22b9bc13b576",
+      "ramMiB": 1626
+    },
+    {
+      "name": "synthetic07",
+      "count": 64,
+      "input": "3b56302637e9f73a228b4bfe969c38c6630853a0f6a347d3367a540df471e1ce",
+      "output": "b4c7087eca4130708efbbe886fd471c168b5388b7782cc192119f02f56905562",
+      "ramMiB": 1626
+    },
+    {
+      "name": "synthetic08",
+      "count": 33,
+      "input": "119068d9337d309c25c79186e35a6db4947a0034ac0bb347b4f9ef08b4970975",
+      "output": "e45d12cc8bfe7a5f55450e67cd5bcb0074147cf0676da5b36acce105c6cd8467",
+      "ramMiB": 1601
+    },
+    {
+      "name": "synthetic09",
+      "count": 62,
+      "input": "c9d19b63aad9976f23f8097dbd7f3b99f6b4865f6018b45e0f6b10ac8e9805cf",
+      "output": "0f3a030b60c06c2c369ecbe5a30846b4ec2083c0f6f93cc71dd08b309beb7a4b",
+      "ramMiB": 1625
+    },
+    {
+      "name": "synthetic10",
+      "count": 64,
+      "input": "5a6e8d90eda29ae8c8b6faa8428014b5f765dc70b4ced05bf1375f4d7128ecc1",
+      "output": "edb899f3a516c0a1ed72a0ed0832e83fd57255de95515aa5c936cd4f8ab0d036",
+      "ramMiB": 1635
+    },
+    {
+      "name": "ex1-brief",
+      "count": 1,
+      "input": "1ef74ccca891dd2709ce518861be9baf200dfea02df98c269cc63d79d91adb03",
+      "output": "6e354b8f80136f50b2aceb7e381aa186fe0fa696a38a392cb05a4a53f4e372d8",
+      "ramMiB": 1607
+    },
+    {
+      "name": "ex2-edges",
+      "count": 12,
+      "input": "3c54a8b506488ded125e0e86049cc5a54896b95f6623e4519cbb57d7d03f54f2",
+      "output": "57df46d4b73010dcf8f86b211d16ada4d98d326426c61d5d4b0277328ea7fd27",
+      "ramMiB": 1630
+    },
+    {
+      "name": "p1-practice",
+      "count": 46,
+      "input": "3555557a11b60aee8980f7fde0ad42bfa46b63d4be6ca760e29da2b38ad9497b",
+      "output": "38a12a4b25bf0fe7caaca21e93ec641c7b943990a8ae71cd2cfc552c4bba8469",
+      "ramMiB": 1627
+    },
+    {
+      "name": "large-0",
+      "count": 64,
+      "input": "07ac4284361ba9b024158e786bbecefce22cb1ec4a757829482bff765b147d86",
+      "output": "fd0c01d63fd178d1cf2660f5dbcbe421dd71d0e78800d2c7b06751c246802efb",
+      "ramMiB": 1634
+    },
+    {
+      "name": "loose-0",
+      "count": 64,
+      "input": "e1cebab41011adab6a2669bd37741a0923b81d942c226a2f7a8140b1b4a06b9b",
+      "output": "b4012271846e60c1c9755049bc83f1f271ad4079d2e1b5a0d5421a933f701c73",
+      "ramMiB": 1659
+    },
+    {
+      "name": "mixed-0",
+      "count": 64,
+      "input": "e20cd06109b5d691310f08f8e2a0c8160905f79c268f2d5ba112c4130d49cb77",
+      "output": "93443a019ec6d83cb944542865a8c333d6e4196d29379d9c57e1ff3aadea13e0",
+      "ramMiB": 1664
+    },
+    {
+      "name": "pairs-0",
+      "count": 64,
+      "input": "9c2223871a6b2e0e8dac2255492d8e7f9f0851dd4077a31f97861c71fa15db7c",
+      "output": "e6926d2bda218ab0752581fd4588b72b49b765edd84e2297b2fb3cbca500e4d5",
+      "ramMiB": 1667
+    }
+  ],
+  "boundary": [
+    {
+      "name": "single0",
+      "count": 1,
+      "input": "86774c31b17a047501fa53318c73efb86c740557a42089d338d589766b9f8cc3",
+      "output": "93f67509f073c34b857c8b2423a05aa6e5df4072d732d90a9b607b6ef494a72c",
+      "ramMiB": 1675
+    },
+    {
+      "name": "single1",
+      "count": 1,
+      "input": "492a1da70a3c0c514b4cdf35c018a3bb6051d72b5543d1af7c121db958a9fb09",
+      "output": "9002d75fe9161393786e90e3d39eae068fe30115ec274de8b8b52c462b66b3ae",
+      "ramMiB": 1673
+    },
+    {
+      "name": "single2",
+      "count": 1,
+      "input": "e626e1728bd749af0c048201528855651ca8a65a3c9f71f411f1b1353e1abc35",
+      "output": "91ba003d2a62ba6d1829b6f34d72e681f359e4a5cd6808f70ee4626189dd8495",
+      "ramMiB": 1673
+    },
+    {
+      "name": "single3",
+      "count": 1,
+      "input": "0efb7c7bf6c490ec2f89878acb1c39770c4a1141972804fcb679ba6982733c25",
+      "output": "ea6d5bb6cd6a40e2ba6668d2ebbd5e2cad2913fc14360d565e8865576ac21983",
+      "ramMiB": 1675
+    },
+    {
+      "name": "single4",
+      "count": 1,
+      "input": "40d1fd7fbbb0376b405be1fee69993dcde8ad7279d6146b950a731d42c1bf10d",
+      "output": "f8df6962d80b29721e9ea0e8ba7ea4c8d652da27afe433965b155a878a40fc1b",
+      "ramMiB": 1676
+    },
+    {
+      "name": "single5",
+      "count": 1,
+      "input": "fa788dfed76a7b08f291d0de4da459da8426c46b0ccafc1eb3c82c94d55ae9fd",
+      "output": "b91501e8835c6ddd5d1438bfcc1110ba9a4e9562f00cb2ecff3993bc85b81520",
+      "ramMiB": 1669
+    },
+    {
+      "name": "single6",
+      "count": 1,
+      "input": "fba5a0ef90535e57026e006259f0a0f510d04afee545e528a179dca3e0b415e7",
+      "output": "b77c570078d239bd0db7a05566107fe4415be98651d6ff307def8114c62d7151",
+      "ramMiB": 1665
+    },
+    {
+      "name": "single7",
+      "count": 1,
+      "input": "6abe2d53220de9a0ca75d16fcf01add49ca552948a54c9449baefed442849910",
+      "output": "d699a75d44e773fe93b1e80a034609e34a692143d37077df8eb71801e95532eb",
+      "ramMiB": 1669
+    },
+    {
+      "name": "special",
+      "count": 11,
+      "input": "00d3c071ed7f08be2affa497f1de92e667c95e4ec4a9ae753cbb99523b50ad78",
+      "output": "f268a14cc651418476d85ec2c238e8b4802db8c7e30d1e45d1c60948ae3b379b",
+      "ramMiB": 1660
+    },
+    {
+      "name": "transpose",
+      "count": 64,
+      "input": "b287b0911de7a1d432229106aaf3b80613df913493581442a19531339771edb9",
+      "output": "672b49f9b23ca58142eb555c12ccf9e8cfea552a9d1ab32c233f53f5ded2d8d4",
+      "ramMiB": 1658
+    }
+  ],
+  "holdout": [
+    {
+      "name": "large",
+      "count": 64,
+      "input": "81fb4fc26ef5d8a4ddf894246c2dad7c6cf5ecee20fc4e2603e3b53241932860",
+      "output": "338a58a846530da82dce7c812281f3c6eb25e6d391c2496e1b0f29feec96fdbc",
+      "ramMiB": 1660
+    },
+    {
+      "name": "loose",
+      "count": 64,
+      "input": "18b31e8fc593311e9c50ec5a8c2ddf5e59058772a6d53b13ad26309bc47948ed",
+      "output": "ca42d3f2f14c6468220d29f2581e5fcc5df404bcd6fe7e3641ef050049430293",
+      "ramMiB": 1661
+    },
+    {
+      "name": "pairs",
+      "count": 64,
+      "input": "013b5938928c1d26b54be11c8fbc6b55679ea9b8d2e709ac6547bb25086f234b",
+      "output": "000522a2103c1275cc53bea1752dc534a502c15e18d3076bcb34cf9c0aec3cff",
+      "ramMiB": 1668
+    }
+  ]
+}
