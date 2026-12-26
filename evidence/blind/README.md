@@ -1,0 +1,4 @@
+Compare the two anonymous Python 3.13 programs on exact minimum knight distances.
+Input and answer strings are keyed by file stem. The locked hashes cover the 12 screening files and three new files. Extra target and single cases are correctness probes.
+finalwarm has 22 wall samples per file in ms including one initial warmup, seven CPU pairs in ms per 12-file suite (28 repetitions each), and two fresh-process IO probes per size.
+cold0 is a pilot with eight measured rounds. cold1 through cold4 and cold5 through cold8 are two blocks of four batches. Skip round zero in every batch. Each file has [CPU ms, wall ms]. Sum CPU per program per round, subtract the median null suite CPU, then drop one high and one low per program and average. Compare the mean of the first two measured wall totals. Windows CPU resolution is 15.625 ms. All timed outputs checked exactly outside timing for individual wall samples and cold processes. CPU loops use the same prechecked inputs.

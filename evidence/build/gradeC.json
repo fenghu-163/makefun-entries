@@ -1,0 +1,124 @@
+{
+  "competition": "u-kiencx-knight-moves-blitz-fastest-exact-python-c72472e8",
+  "phase": "dev",
+  "driver": "process",
+  "bot": {
+    "path": "D:\\D\\gimini antigravity\\projects\\makefun-bounties\\knight-build-20261227\\entry",
+    "commit": "82b3cd486a9fd93f188a8b8c36869fb695313143",
+    "source": "commit",
+    "dirty": false,
+    "snapshot_sha256": "c14e22d4c8c0673020a41213bad48f0cf4b9801e631041d5ba6799cd6e4d8857"
+  },
+  "status": "finished",
+  "error": null,
+  "valid": true,
+  "invalid_reason": null,
+  "result": {
+    "schema": "agent-fun/score/v1",
+    "harness": {
+      "kind": "program/v1",
+      "version": "harness@cbcda474f39f3453fb6a70f248e7bf7017652c8a2db57323ad4bf0e5153b0a96 node v24.19.0"
+    },
+    "scorer_version": "scorer@7ec33cd7ba07ca4ca7a8665f3bbfb5bd95fac73ece3a08809a6a0a839e9f8a47 program@79a9a1f6b243502341af3edbb09c787d59cc984f04dc9fd8f8bcb25c0fdbd0dc",
+    "image_digest": null,
+    "dataset_sha256": "d55ac90ebb824dacb0a46a963ead831e875af31464aacc20221bab27cec80289",
+    "action_log_sha256": "6ea24ed10d7171979cf0b38095cf00ed57789d8d9dde8527e47cbd507bd70810",
+    "seed": "8329494657223541307",
+    "performance": {
+      "kind": "program/v1",
+      "scores": {
+        "passed": 1,
+        "score": 100,
+        "tests_passed": 3,
+        "tests_total": 3
+      },
+      "passed": true
+    },
+    "cost": {
+      "pricing_rev": "6d49e3685289e9eae5c9df5afc3b6d258030041dfb6138e6d6e236839288d5ec",
+      "micro_usd": null,
+      "priced_micro_usd": "0",
+      "lines": 0,
+      "unpriced_lines": 0,
+      "partial_lines": 0,
+      "inconsistent_lines": 0,
+      "tokens": {
+        "input": "0",
+        "output": "0",
+        "cache_read": "0",
+        "cache_write_5m": "0",
+        "cache_write_1h": "0",
+        "reasoning": "0"
+      },
+      "models": [],
+      "provenance": "none"
+    },
+    "authorship": {
+      "algo_version": 31,
+      "lines_total": 171,
+      "authored": 0,
+      "pasted": 0,
+      "read": 0,
+      "absent": 171,
+      "authored_coverage": "0.000000000",
+      "micro_usd_per_surviving_line": null,
+      "dead_spend": null
+    },
+    "eligibility": {
+      "ranked": true,
+      "prize_eligible": false,
+      "efficiency_eligible": false,
+      "reasons": [
+        "no_transcripts",
+        "cost_unpriced"
+      ]
+    },
+    "flags": []
+  },
+  "result_sha256": "fb0f3dff15344ebf1cd0ed904534ed2f8f770819f3f5a4aabd0700a2d7a55370",
+  "action_log_sha256": "6ea24ed10d7171979cf0b38095cf00ed57789d8d9dde8527e47cbd507bd70810",
+  "l1": {
+    "reproduced": true,
+    "error": null
+  },
+  "mismatches": [
+    "node: the server's grader process runs node v26.13.1, this one node v24.19.0. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores"
+  ],
+  "expected": null,
+  "notes": [
+    "process driver: the bot ran on this machine unisolated and the score records no image digest; a server grading in its docker sandbox records one, so only a server on the process driver (a dev server) records this result_sha256"
+  ],
+  "stderr_tail": "--- case ex1-brief: ok ---\n--- case ex2-edges: ok ---\n--- case p1-practice: ok ---\n",
+  "examples": {
+    "input_sha256": "12b0519dd62d90a46e9027b0e6acd73ee1469cc67ab21a0f4f5d9ad0979ac4d8",
+    "reference_sha256": "7846b705f285912686f9955a0e4a6c31a69b9bcf0d717c5621a1579d23907731",
+    "dataset_sha256": "d55ac90ebb824dacb0a46a963ead831e875af31464aacc20221bab27cec80289"
+  },
+  "breakdown": {
+    "format": "agent-fun/trace/v1",
+    "kind": "checks",
+    "aggregation": "sum",
+    "trials": 1,
+    "parts": [
+      {
+        "key": "ex1-brief",
+        "title": "case ex1-brief",
+        "max": 34,
+        "earned": 34
+      },
+      {
+        "key": "ex2-edges",
+        "title": "case ex2-edges",
+        "max": 33,
+        "earned": 33
+      },
+      {
+        "key": "p1-practice",
+        "title": "case p1-practice",
+        "max": 33,
+        "earned": 33
+      }
+    ],
+    "total": 100
+  }
+}
