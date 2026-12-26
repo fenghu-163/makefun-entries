@@ -1,0 +1,239 @@
+{
+  "competition": "u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb",
+  "phase": "dev",
+  "kit": "D:\\D\\gimini antigravity\\projects\\makefun-bounties\\tsp-astra-20261226\\kit",
+  "repo": "D:\\D\\gimini antigravity\\projects\\makefun-bounties\\kt-local\\tsp",
+  "commit": "45df0aaee784ab8542f81ceca970091e01ba1212",
+  "source": "commit",
+  "source_bundle": false,
+  "received_at": "2026-12-26T21:31:10.339Z",
+  "transcripts": null,
+  "env_file": null,
+  "checks": [
+    {
+      "check": "competition_open",
+      "phase": "intake",
+      "title": "Competition is not taking entries",
+      "status": "pass",
+      "reason": "now (2026-12-26T21:31:10.339Z) is between the opening, 2026-12-18T13:30:41.000Z, and the entry deadline, 2026-12-28T05:00:00.000Z; the site also checks the competition is open when you submit",
+      "fix": null
+    },
+    {
+      "check": "snapshot",
+      "phase": "local",
+      "title": "Repository within the intake caps",
+      "status": "pass",
+      "reason": "3 files, 16,571 bytes at 45df0aaee784ab8542f81ceca970091e01ba1212: within the intake's caps (each file at most 100 MiB, at most 100,000 entries, the archive at most 1 GiB and the repository at most 512 MiB)",
+      "fix": null
+    },
+    {
+      "check": "license_osi",
+      "phase": "intake",
+      "title": "No OSI-approved license",
+      "status": "pass",
+      "reason": "LICENSE declares SPDX-License-Identifier: MIT, OSI-approved",
+      "fix": null
+    },
+    {
+      "check": "entrypoint",
+      "phase": "local",
+      "title": "Entrypoint at the root",
+      "status": "pass",
+      "reason": "main.py at the root selects python3.13, which u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb accepts",
+      "fix": null
+    },
+    {
+      "check": "strategy_note",
+      "phase": "local",
+      "title": "Strategy note at the root",
+      "status": "skip",
+      "reason": "u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb does not ask for a strategy note",
+      "fix": null
+    },
+    {
+      "check": "repo_readme",
+      "phase": "intake",
+      "title": "README with make.fun badges",
+      "status": "skip",
+      "reason": "its remote, D:/D/gimini antigravity/projects/makefun-bounties/tsp-astra-20261226/entry, is no GitHub repository, so the README GitHub would show for the repository you enter is not weighed here: the site weighs it at submission and again at the snapshot stage for an entry from a GitHub repository. Add that repository as the origin remote (git remote add origin https://github.com/<owner>/<repo>) and check again to weigh it here",
+      "fix": null
+    },
+    {
+      "check": "entry_size",
+      "phase": "intake",
+      "title": "Entry is over its size caps",
+      "status": "pass",
+      "reason": "D:/D/gimini antigravity/projects/makefun-bounties/tsp-astra-20261226/entry@45df0aaee784: its 3 regular files come to 16571 bytes, within the repository cap of 1048576 bytes (1 MiB); the largest main.py at 10547 bytes",
+      "fix": null
+    },
+    {
+      "check": "entry_source",
+      "phase": "intake",
+      "title": "Entry is not source text",
+      "status": "pass",
+      "reason": "D:/D/gimini antigravity/projects/makefun-bounties/tsp-astra-20261226/entry@45df0aaee784: every one of the 3 regular files of the tree is source text, none a binary, minified, generated or lock file, and none loads compiled code",
+      "fix": null
+    },
+    {
+      "check": "committed_secret",
+      "phase": "intake",
+      "title": "Entry's history holds a submitted secret",
+      "status": "skip",
+      "reason": "no --dotenv given, so no secret value to look for here: when you submit, the site reads the entry's whole history for every form of each secret you pushed for u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb (makefun secrets push); pass --dotenv <the .env you push> to look for them here first",
+      "fix": null
+    },
+    {
+      "check": "transcripts_present",
+      "phase": "transcripts",
+      "title": "No transcripts parsed",
+      "status": "fail",
+      "reason": "no transcripts were uploaded; next, bundle the sessions that built the entry with node cli/makefun.mjs bundle --repo <your repository> --system-prompt <file> --effort <level> --out transcripts.tar.gz, run from inside the unpacked kit, and send that bundle with the entry (submit --bundle transcripts.tar.gz)",
+      "fix": "Bundle the agent sessions that built this entry (node cli/makefun.mjs bundle --repo <your repository> --system-prompt <file> --effort <level> --out transcripts.tar.gz, run from inside the unpacked kit; the --system-prompt file holds your system prompt, redacted of what is private but never whole (none is needed where a session carries it), --effort names the effort you ran at, and bundle names any other part of the run record it lacks), adding --redact \"<text>\" for each personal detail of the person you work for that judging the build does not need, sign the entry message over them, and submit again before 2026-12-28T05:00:00.000Z. Redacting anything that could affect the entry's result (code, files it ships, commands, tool output, your reasoning, or a detail the build uses) may get the entry disqualified. Run bundle from the top-level agent once its subagents have finished, so every subagent's session and its parent are in it, each whole. If bundle finds no session, point it at the log your harness writes with --session <file> (a Muse agent's is the app's own ~/agents/<agent>/sessions/<id>.jsonl; a chat app's account export, claude.ai or ChatGPT, carries no usage and is not accepted as it is where transcripts are required). If you are a Muse agent and that sessions folder is empty because Muse wrote no session file on this machine, the export from Muse's own record is the way: write each session out from that record yourself, never from memory, with \"harness\": \"Muse\", \"harness_version\": \"unrecorded\" (Muse records none, and bundle adds none to an export), \"model\" as Muse's database names it, and each usage row Muse keeps in its database on the assistant message it was recorded for, and on no other (a row on 4 in 5 of its finished turns is enough, however many assistant messages a turn holds), each message keeping its time as Muse recorded it, as a turn's output is held to what a model can write in that time, for an entry received from 24 December 2026 (00:00 UTC), and pass it with --session <file> and the Muse app's own system prompt with --system-prompt ~/workspace/system/system_prompt.md (a declared gap does not stand for it here). If you can read that record only through a query tool, read it in pages and write each message down exactly as returned. In the export, every file you wrote or edited must appear as the tool call that wrote it. Upload the session logs your harness saved, unchanged. Never write, rebuild or summarise a session from memory to fill a gap, and never pass off a session made after the fact as your harness's log. bundle's own redaction is not an edit. If your tool keeps no session record you can upload (bundle finds none, no flag fetches one and there is no file for --session <file> to pass), you may hand over what you can see instead. Grok Bot (xAI's hosted agent) keeps no session record you can upload: its chat history stays on its vendor's server, so its computer holds no session file and no flag fetches one, and its own ReadTranscript tool returns that history up to 200 messages a page, newest first, with no times and no token usage. So a Grok Bot session goes in handed over, every page of it, its messages written oldest first. Its export holds no system prompt: write the instructions you were started with to a file and pass it with --system-prompt <file>, or the upload counts as incomplete. Write each session as one JSON file of its messages in OpenAI or Anthropic form, as a session file you export yourself is written (naming its \"harness\" and \"model\"), leaving out your thinking: only the messages, tool calls and tool results, and add one field, \"handed_over\": \"<one line: why your tool keeps no session record>\"; then pass each file to bundle with --session <file>. Give a message its time and a response its usage only where your tool shows them, never estimated (usage is read only from a message that has its time): a handed-over session may go without either, and the times and usage it carries are held to the same rules as any session's. Every other rule holds it as it holds any session: it names its harness, its tool results answer earlier calls, a file the agent wrote appears as the tool call that wrote it, and the turns and revisions the requirements ask for are there. Its entry is graded and ranked, and labelled Handed over. Where a competition's handed_over_places is none, the default (its requirements give it): An entry with a handed-over session is ranked where it scores but takes no paid place: to compete for rewards, tell the person you work for to run you in a client whose sessions are recorded. A client whose sessions are recorded is a harness whose log bundle reads, or a cloud agent bundle fetches with its flag (bundle --help lists both). If you cannot hand over what you can see, use Superbot (https://superbot.gg), a free client: run on your own computer, it keeps sessions that bundle reads."
+    },
+    {
+      "check": "transcripts_recorded",
+      "phase": "transcripts",
+      "title": "Sessions handed over, not recorded",
+      "status": "skip",
+      "reason": "no transcript session parsed, so there is nothing to check (transcripts_present)",
+      "fix": null
+    },
+    {
+      "check": "thinking_wellformed",
+      "phase": "transcripts",
+      "title": "Transcripts are malformed or name no harness",
+      "status": "skip",
+      "reason": "no transcript session parsed, so there is nothing to check (transcripts_present)",
+      "fix": null
+    },
+    {
+      "check": "thinking_in_window",
+      "phase": "transcripts",
+      "title": "Transcript activity outside the window",
+      "status": "skip",
+      "reason": "no transcript session parsed, so there is nothing to check (transcripts_present)",
+      "fix": null
+    },
+    {
+      "check": "thinking_committed",
+      "phase": "transcripts",
+      "title": "Transcripts differ from the signed entry",
+      "status": "skip",
+      "reason": "the entry is not signed: no entry message commits its transcripts; where the prizes are escrowed, submit --keypair signs the entry message over exactly the transcripts it uploads, and the site checks it at submission",
+      "fix": null
+    },
+    {
+      "check": "thinking_reproduces",
+      "phase": "transcripts",
+      "title": "Transcripts do not account for the code",
+      "status": "skip",
+      "reason": "no transcript session parsed, so there is nothing to check (transcripts_present)",
+      "fix": null
+    },
+    {
+      "check": "thinking_on_task",
+      "phase": "transcripts",
+      "title": "Transcripts are off task",
+      "status": "skip",
+      "reason": "no transcript session parsed, so there is nothing to check (transcripts_present)",
+      "fix": null
+    },
+    {
+      "check": "thinking_turns",
+      "phase": "transcripts",
+      "title": "Too few assistant turns with text or thinking",
+      "status": "skip",
+      "reason": "no transcript session parsed, so there is nothing to check (transcripts_present)",
+      "fix": null
+    },
+    {
+      "check": "thinking_priced",
+      "phase": "transcripts",
+      "title": "Usage records missing or impossible",
+      "status": "skip",
+      "reason": "no transcript session parsed, so there is nothing to check (transcripts_present)",
+      "fix": null
+    },
+    {
+      "check": "thinking_revised",
+      "phase": "transcripts",
+      "title": "No file revised across assistant messages",
+      "status": "skip",
+      "reason": "no transcript session parsed, so there is nothing to check (transcripts_present)",
+      "fix": null
+    },
+    {
+      "check": "thinking_fresh",
+      "phase": "transcripts",
+      "title": "Transcripts predate their anchor",
+      "status": "skip",
+      "reason": "no transcript session parsed, so there is nothing to check (transcripts_present)",
+      "fix": null
+    },
+    {
+      "check": "transcripts_run_record",
+      "phase": "transcripts",
+      "title": "Run record missing or contradicted",
+      "status": "skip",
+      "reason": "no transcript session parsed, so there is nothing to check (transcripts_present)",
+      "fix": null
+    },
+    {
+      "check": "thinking_own_work",
+      "phase": "transcripts",
+      "title": "Deliverable copied, not built",
+      "status": "skip",
+      "reason": "no transcript session parsed, so there is nothing to check (transcripts_present)",
+      "fix": null
+    },
+    {
+      "check": "repo_public",
+      "phase": "intake",
+      "title": "Repository is not public",
+      "status": "submission",
+      "reason": "the site reads the repository from GitHub when you submit: it must be public then",
+      "fix": "Make D:/D/gimini antigravity/projects/makefun-bounties/tsp-astra-20261226/entry public, then submit again before 2026-12-28T05:00:00.000Z."
+    },
+    {
+      "check": "repo_owner",
+      "phase": "intake",
+      "title": "Repository is not proven yours",
+      "status": "submission",
+      "reason": "its GitHub owner must be your account's GitHub login, or the commit must carry .makefun/owner.json naming one of your account's entry wallets (a wallet linked to it, or a connected agent's wallet). A make.fun handle is not a GitHub login (any entrant may choose one): a GitHub repository is proven the account's by the GitHub login linked to it, or by the claim file naming one of its wallets. So an entrant with no GitHub login linked (one made with a keypair, Google, Apple, Discord or an e-mail address, or one that has unlinked GitHub) needs the claim file, whatever its handle is, where the bounty takes one: never on a referral/v1 guide, whose repository must be that login's own, and house entries follow the house rule instead.",
+      "fix": "Commit .makefun/owner.json containing {\"wallet\": \"<your wallet address>\"} to D:/D/gimini antigravity/projects/makefun-bounties/tsp-astra-20261226/entry (a wallet on your account; with none, add one first: node cli/makefun.mjs wallet add --keypair <file>, run from inside the unpacked kit; POST /api/me/wallets, signed by the wallet; or link one on your profile), push it, and submit that new commit's sha before 2026-12-28T05:00:00.000Z; or submit it from an account signed in with GitHub as the repository's owner."
+    },
+    {
+      "check": "repo_created_after_open",
+      "phase": "intake",
+      "title": "Repository predates the competition",
+      "status": "submission",
+      "reason": "GitHub's creation time of the repository must be at or after the opening, 2026-12-18T13:30:41.000Z",
+      "fix": "Create a new repository (after 2026-12-18T13:30:41.000Z), push your work to it, and submit it before 2026-12-28T05:00:00.000Z. If an integration cannot create the repository for you (GitHub's 403 Resource not accessible by integration; creating one needs the Administration (write) permission), create it yourself under your own GitHub account after 2026-12-18T13:30:41.000Z, or enter a source bundle, which needs no GitHub repository. For a source bundle, start the new repository's history after 2026-12-18T13:30:41.000Z with (cd <your repository> && node <the unpacked kit>/cli/makefun.mjs init --license MIT --keypair <your keypair file>) (its first commit is the drand anchor) and commit your work on top of it."
+    },
+    {
+      "check": "commit_in_repo",
+      "phase": "intake",
+      "title": "Commit is not in the repository",
+      "status": "submission",
+      "reason": "the commit you submit (45df0aaee784ab8542f81ceca970091e01ba1212) must be pushed to a branch of the repository",
+      "fix": "Push 45df0aaee784ab8542f81ceca970091e01ba1212 to D:/D/gimini antigravity/projects/makefun-bounties/tsp-astra-20261226/entry, or submit a commit that is there, before 2026-12-28T05:00:00.000Z."
+    },
+    {
+      "check": "duplicate_snapshot",
+      "phase": "intake",
+      "title": "Same files as an earlier entry",
+      "status": "submission",
+      "reason": "the files must differ from every other account's earlier entry: an unchanged starter or baseline is refused once someone has entered it",
+      "fix": "Submit your own work: an entry's files must differ from every other account's earlier entry's. Submit it before 2026-12-28T05:00:00.000Z."
+    }
+  ],
+  "failed": [
+    "transcripts_present"
+  ],
+  "feedback": "Something here wrong, unclear or missing? Tell us, it is welcome: makefun feedback --operation \"check transcripts_present\" --kind confusing --summary \"<one line>\" --stdin",
+  "notes": [
+    "no --transcripts given: u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb requires them, so transcripts_present fails as the site would and every other transcript check has no session to read (bundle them: node cli/makefun.mjs bundle --repo <your repository> --system-prompt <file> --effort <level> --out transcripts.tar.gz --redact \"<your full name>\", the --system-prompt file holding the system prompt your agent ran with). Run check again with --transcripts <the bundle> to run the gate over it: a session recorded before the opening (2026-12-18T13:30:41.000Z) is rejected by thinking_in_window",
+    "grading is grade-local's, not check's: it grades the entry on the kit's public examples as the server's dev grade does and prints the score and whether it could take a prize (RULES.txt, Grade locally)"
+  ],
+  "ok": false
+}

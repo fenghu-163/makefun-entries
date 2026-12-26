@@ -1,0 +1,1 @@
+makefun bundle: --prompt-origin other takes the person's words with --prompt-file <file>: bundle fills the prompt only from a message they typed

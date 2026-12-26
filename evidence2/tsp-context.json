@@ -1,0 +1,82 @@
+{
+  "preRun": {
+    "file": "rollout-2026-12-26T22-09-49-01a2b2af-b414-72a3-964f-775a2e1aeee4.jsonl",
+    "dispatch": [
+      "ctx_82c9d0d0bd5c"
+    ],
+    "run": "run_5706b591f0cc",
+    "agents": [
+      8
+    ],
+    "worker": [
+      12
+    ],
+    "usage": 97,
+    "baseChars": 18557,
+    "parent": null
+  },
+  "plan": {
+    "file": "rollout-2026-12-27T03-48-59-01a2b3e6-377f-79d1-b648-3499b0547200.jsonl",
+    "dispatch": [
+      "ctx_c59423ca36e5"
+    ],
+    "run": "run_5706b591f0cc",
+    "agents": [
+      8
+    ],
+    "worker": [
+      12
+    ],
+    "usage": 45,
+    "baseChars": 18557,
+    "parent": null
+  },
+  "build": {
+    "file": "rollout-2026-12-27T04-09-43-01a2b3f9-3672-7da1-b427-bb175b8467ea.jsonl",
+    "dispatch": [
+      "ctx_67ea0f684e1a"
+    ],
+    "run": "run_5706b591f0cc",
+    "agents": [
+      8
+    ],
+    "worker": [
+      12
+    ],
+    "usage": 43,
+    "baseChars": 18557,
+    "parent": null
+  },
+  "plan2": {
+    "file": "rollout-2026-12-27T04-49-17-01a2b41d-6cc8-79f0-bd99-934acb7f380a.jsonl",
+    "dispatch": [
+      "ctx_8885e66c8aee"
+    ],
+    "run": "run_5706b591f0cc",
+    "agents": [
+      8
+    ],
+    "worker": [
+      12
+    ],
+    "usage": 48,
+    "baseChars": 18557,
+    "parent": null
+  },
+  "blind": {
+    "file": "rollout-2026-12-27T04-29-33-01a2b40b-5e42-7720-af6e-cfe9edd2152e.jsonl",
+    "dispatch": [
+      "ctx_56a2f36ebeaa"
+    ],
+    "run": "run_5706b591f0cc",
+    "agents": [
+      8
+    ],
+    "worker": [
+      12
+    ],
+    "usage": 84,
+    "baseChars": 18557,
+    "parent": null
+  }
+}
