@@ -29,6 +29,25 @@ The first version ended with “before somebody asked a question.” It left the
 
 `main.py` writes one nonblank line without a trailing newline. The tests used separate `OUTPUT_PATH` files and checked the default destination `/output/entry.txt` with a mocked write. This competition offers no local humor score.
 
-## Handoff
+## Astra handoff and privacy check
 
-The entry commit contains `main.py`, `LICENSE` and this report. Only the separate transfer commit may carry `transcripts.tar.gz`. The cloud operator handles the official submission and account checks.
+The local entry commit contains `main.py`, `LICENSE` and this report. The separate transfer commit on `transfer-20261226-falling-astra` adds only `transcripts.tar.gz`. This is a transport archive with one real Codex JSONL under `sessions/codex/`. It has no make.fun manifest or run record. The original rollout stays on the build machine.
+
+The privacy self-check passed on the three tracked files and the single-session transfer copy. The copy uses the kit's privacy filter and masks account identifiers, private preferences and opaque runtime reasoning fields. The check compared source and copy event order, timestamps, session and call identifiers, and recorded usage. The two edits to the program are preserved. The scan found no remaining personal names from the supplied list, account identifiers, personal home paths, email addresses or matching credential patterns.
+
+## Official kit results
+
+`bundle` exited 1. The worker received an Orca handoff. The originating user's verbatim message and the parent chat are held by the cloud coordinator. The following lines are from the official CLI.
+
+```text
+makefun bundle: the run record is not whole, so no bundle was written (bundle --dry-run prints the record as it stands):
+  the prompt: the first message of the earliest session, sessions/codex/rollout-2026-12-26T20-30-04-01a2b254-61d1-7730-80ce-23b487501c1a.jsonl, reads as a brief an agent wrote for a worker ("You are a worker"), so bundle does not record it as the prompt the person typed: the prompt is what the person wrote to the agent that sent the brief, so put that message, whole and word for word, in a file and pass --prompt-file <file> --prompt-origin handed-off --prompt-via "<what started this session>", with that agent's own chat as --parent-session <its session file> where bundle did not find it (any message the person typed in that chat counts, not only its first); if the person typed this very message themselves, put it in a file and pass --prompt-file <file> --prompt-origin typed
+```
+
+`check --json` on the entry and loose redacted JSONL exited 1. The results were 13 pass, 6 skip, 5 submission and 1 fail. The sole failure was `transcripts_run_record`. The official reason was
+
+```text
+the upload carries no run record (a bundle's manifest.run, or makefun-run.json beside loose transcripts), which an entry received from 17 November 2026 (00:00 UTC) must
+```
+
+The authorship, revision, timestamp and recorded-session checks passed. The kit reported unpriced usage as a warning. The cloud operator must supply the genuine originating prompt and parent chat, declare the handed-off origin, assemble the official bundle and recheck it before submission. No payment, registration or submission was made here.
