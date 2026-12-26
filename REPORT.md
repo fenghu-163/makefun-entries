@@ -26,3 +26,30 @@ The first draft gave the sleeper nine extra minutes per finger for slapping snoo
 Python 3.13.16 ran `main.py` with `-P -s` in two isolated working directories. Each run replaced a prefilled output file with the same 127 bytes, with no extra files, stdout, stderr or trailing newline. The result is one nonblank UTF-8 line of 127 characters within the 1–200 limit. A separate test intercepted the default write and verified the destination `/output/entry.txt` and the same bytes with `OUTPUT_PATH` unset.
 
 Output SHA-256 is `deb9a206971f44df69efb76e845025f45395a279fe60314eab84fe1c875412c8`. Local checks cover the program and evidence. The online comedy judge has not scored the line.
+
+## Local evidence and cloud handoff
+
+The Astra route used the official CLI from the verified kit. The local worker was dispatched by Orca. The initiating human message and the parent chat chain reside with the cloud coordinator. The local worker has neither and supplied no substitute.
+
+The official `bundle` command exited 1. Its diagnostic begins with the following text.
+
+```text
+makefun bundle: the run record is not whole, so no bundle was written (bundle --dry-run prints the record as it stands):
+```
+
+The sole missing part in the official dry run was `prompt`. The CLI gave this reason for requiring the handoff evidence.
+
+```text
+the first message of the earliest session, sessions/codex/rollout-2026-12-26T20-30-29-01a2b254-c3be-72d1-8209-cd00f7f5d6dc.jsonl, reads as a brief an agent wrote for a worker ("You are a worker"), so bundle does not record it as the prompt the person typed: the prompt is what the person wrote to the agent that sent the brief, so put that message, whole and word for word, in a file and pass --prompt-file <file> --prompt-origin handed-off --prompt-via "<what started this session>", with that agent's own chat as --parent-session <its session file> where bundle did not find it (any message the person typed in that chat counts, not only its first)
+```
+
+Official `check` on the loose Codex session exited 1. It reported 13 passes, 6 skips, 5 submission-time checks and one failure. The model pricing warning did not block any check. The failed check and its exact reason follow.
+
+```text
+transcripts_run_record
+the upload carries no run record (a bundle's manifest.run, or makefun-run.json beside loose transcripts), which an entry received from 17 November 2026 (00:00 UTC) must
+```
+
+The privacy self-check found no personal names from the redaction list, unmasked home usernames, email addresses or recognized secret patterns in the three entry files or the sanitized session copy. Personal identifiers, email addresses and private summary fields in the copy are masked. The original log remains unchanged. All events retain their order and timestamps.
+
+The transfer-only `transcripts.tar.gz` contains a single loose Codex JSONL file. The entry commit is the transfer commit's first parent. The cloud coordinator must assemble the official bundle with the genuine parent chain, verify the redactions and rerun the gate before submission. The site's treatment of the public copy is unverified.
