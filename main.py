@@ -2,9 +2,11 @@
 import os
 
 
-# Each forward word swaps cell i with the hub, then the hub with its
-# buffer. The inverse words perform those swaps in the opposite order.
-# In particular swapping against the buffer itself needs no moves.
+# With the blank home the pivot is just to its left. Its buffer is one
+# row above the pivot (5 or 11). Forward word i swaps i with the pivot,
+# then swaps the pivot and buffer. The reverse word undoes both swaps.
+# These are legal walks to a square, around it, and back, with immediate
+# reversals removed. An empty word still changes which table comes next.
 SMALL = (
     ('', 'UULDDLURULDDRUURDD', 'LUURDDLURULDDR', 'LURULDRDLUURDLDR',
      'LULURRDDLURULLDRDR', '', 'LURD', 'UULLDDRULURRDD'),
@@ -37,6 +39,8 @@ def solve(n, board):
     board[1:gap + 1] = board[:gap]
     result = ['D' * rows, 'R' * cols]
 
+    # The remaining permutation is even, so alternating the two tables
+    # cancels every auxiliary swap in adjacent pairs.
     # The first cycle starts with the tile already in the pivot.
     # Each later cycle borrows the pivot and returns it at the end.
     turn, back = SMALL if n == 3 else LARGE
@@ -56,10 +60,12 @@ def solve(n, board):
 
 
 if __name__ == '__main__':
-    inputs = os.getenv('MAKEFUN_INPUT_DIR', '/input') + '/'
-    outputs = os.getenv('MAKEFUN_OUTPUT_DIR', '/output') + '/'
-    name, = os.listdir(inputs)
-    with open(inputs + name, 'rb') as source:
-        n, *cells = map(int, source.read().split())
-    with open(outputs + name[:-3] + '.out', 'wb') as target:
-        target.write((solve(n, cells) + '\n').encode())
+    incoming = os.environ.get('MAKEFUN_INPUT_DIR', '/input')
+    outgoing = os.environ.get('MAKEFUN_OUTPUT_DIR', '/output')
+    filename, = os.listdir(incoming)
+    # Each board fits in 40 bytes. Read it all without a buffered reader.
+    with open(incoming + '/' + filename, 'rb', buffering=0) as puzzle:
+        width, *tiles = map(int, puzzle.read().split())
+    line = solve(width, tiles) + '\n'
+    with open(outgoing + '/' + filename[:-3] + '.out', 'wb') as answer:
+        answer.write(line.encode())
