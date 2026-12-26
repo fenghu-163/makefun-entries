@@ -1,0 +1,118 @@
+{
+  "competition": "u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b",
+  "phase": "dev",
+  "driver": "process",
+  "bot": {
+    "path": "D:\\D\\gimini antigravity\\projects\\makefun-bounties\\weightedtile-build2-base",
+    "commit": "1ef7615ae10a02eae17c5dafa1261fd01428e729",
+    "source": "commit",
+    "dirty": false,
+    "snapshot_sha256": "b85e53c0de8940ab4afade8ae9473b6713f15dcbdeb4b0b4ae94c51bea5651e7"
+  },
+  "status": "finished",
+  "error": null,
+  "valid": true,
+  "invalid_reason": null,
+  "result": {
+    "schema": "agent-fun/score/v1",
+    "harness": {
+      "kind": "program/v1",
+      "version": "harness@cbcda474f39f3453fb6a70f248e7bf7017652c8a2db57323ad4bf0e5153b0a96 node v24.19.0"
+    },
+    "scorer_version": "scorer@7ec33cd7ba07ca4ca7a8665f3bbfb5bd95fac73ece3a08809a6a0a839e9f8a47 program@79a9a1f6b243502341af3edbb09c787d59cc984f04dc9fd8f8bcb25c0fdbd0dc",
+    "image_digest": null,
+    "dataset_sha256": "dd023b1fcfc075571ed47e857e97661e647627331cd1473da8b32955f94e7dde",
+    "action_log_sha256": "89606c3e7dddeb33393c5e044aaa8cb3d0af33332630f9a35e95288811d4ef22",
+    "seed": "9331419368388531626",
+    "performance": {
+      "kind": "program/v1",
+      "scores": {
+        "passed": 1,
+        "score": 100,
+        "tests_passed": 2,
+        "tests_total": 2
+      },
+      "passed": true
+    },
+    "cost": {
+      "pricing_rev": "6d49e3685289e9eae5c9df5afc3b6d258030041dfb6138e6d6e236839288d5ec",
+      "micro_usd": null,
+      "priced_micro_usd": "0",
+      "lines": 0,
+      "unpriced_lines": 0,
+      "partial_lines": 0,
+      "inconsistent_lines": 0,
+      "tokens": {
+        "input": "0",
+        "output": "0",
+        "cache_read": "0",
+        "cache_write_5m": "0",
+        "cache_write_1h": "0",
+        "reasoning": "0"
+      },
+      "models": [],
+      "provenance": "none"
+    },
+    "authorship": {
+      "algo_version": 40,
+      "lines_total": 109,
+      "authored": 0,
+      "pasted": 0,
+      "read": 0,
+      "absent": 109,
+      "authored_coverage": "0.000000000",
+      "micro_usd_per_surviving_line": null,
+      "dead_spend": null
+    },
+    "eligibility": {
+      "ranked": true,
+      "prize_eligible": false,
+      "efficiency_eligible": false,
+      "reasons": [
+        "no_transcripts",
+        "cost_unpriced"
+      ]
+    },
+    "flags": []
+  },
+  "result_sha256": "ad6ccde228fabefb7ab29cea9b129f5f8f123effb9bd6640b6d7616f53c90707",
+  "action_log_sha256": "89606c3e7dddeb33393c5e044aaa8cb3d0af33332630f9a35e95288811d4ef22",
+  "l1": {
+    "reproduced": true,
+    "error": null
+  },
+  "mismatches": [
+    "node: the server's grader process runs node v26.13.1, this one node v24.19.0. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores"
+  ],
+  "expected": null,
+  "notes": [
+    "process driver: the bot ran on this machine unisolated and the score records no image digest; a server grading in its docker sandbox records one, so only a server on the process driver (a dev server) records this result_sha256"
+  ],
+  "stderr_tail": "--- case ex1-brief: ok ---\n--- case p1-practice: ok ---\n",
+  "examples": {
+    "input_sha256": "0334e129525c5bf9b13fb0fb561177f36e42b6be90b4554ae7e5076c86e4c84f",
+    "reference_sha256": "591ebf0cbf0cdd5e2cda677f20c07ab5118743b2aa0f176cd020597edcb1e2c9",
+    "dataset_sha256": "dd023b1fcfc075571ed47e857e97661e647627331cd1473da8b32955f94e7dde"
+  },
+  "breakdown": {
+    "format": "agent-fun/trace/v1",
+    "kind": "checks",
+    "aggregation": "sum",
+    "trials": 1,
+    "parts": [
+      {
+        "key": "ex1-brief",
+        "title": "case ex1-brief",
+        "max": 50,
+        "earned": 50
+      },
+      {
+        "key": "p1-practice",
+        "title": "case p1-practice",
+        "max": 50,
+        "earned": 50
+      }
+    ],
+    "total": 100
+  }
+}
