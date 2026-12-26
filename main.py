@@ -6,20 +6,29 @@ from itertools import compress
 B = [[((1 << (6*(i//6))) | (1 << (36+6*(i%6)))) << d for d in range(6)]
      for i in range(36)]
 B = [[0]*49 + b for b in B]
-tables = [[{} for _ in range(7)] for _ in range(7)]
+def load_rules():
+    """Read the 15 board-size/arity blocks without splitting unused domains."""
+    by_order = {}
+    filename = os.path.join(os.path.dirname(__file__), 'tuples.txt')
+    with open(filename, 'rb') as stream:
+        # One line per block enables direct streaming without a full-size copy.
+        for order in range(4, 7):
+            index = [None, None]
+            for arity in range(2, 7):
+                keys, data = stream.readline().rstrip(b'\r\n').split(b':', 1)
+                domains = dict(zip(keys.split(b'\t'), data.split(b'\t'), strict=True))
+                index.append(domains)
+            by_order[order] = index
+    return by_order
+
+
+tables = load_rules()
 full = {}
 positions = {}
 for n in (4,5,6):
     units = sum(((1 << n)-1) << (6*i) for i in range(n))
     full[n] = units | (units << 36)
     positions[n] = [2*(i//6*n+i%6) for i in range(36)]
-folder = os.path.dirname(__file__)
-with open(os.path.join(folder, 'tuples.txt'), 'rb') as f:
-    blocks = iter(f.read().removesuffix(b'\n').split(b'\n\n'))
-    for n in (4,5,6):
-        for k in range(2,7):
-            labels,*options = next(blocks).split(b'\n')
-            tables[n][k] = dict(zip(labels.split(b'|'), options, strict=True))
 links = [{j for j in range(36) if i != j and (i//6 == j//6 or i%6 == j%6)}
          for i in range(36)]
 shifts = [(6*(i//6), 36+6*(i%6)) for i in range(36)]

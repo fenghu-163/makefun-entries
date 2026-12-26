@@ -22,13 +22,11 @@ def build():
                         add('-', abs(a-b), digits)
                         if max(a,b) % min(a,b) == 0:
                             add('/', max(a,b)//min(a,b), digits)
-                # Each (board size, cage size) block holds a key line followed
-                # by one line of candidate strings per key, in the same order.
-                f.write(b'|'.join(by_rule) + b'\n')
-                for records in by_rule.values():
-                    f.write(b' '.join(records) + b'\n')
-                if n < 6 or k < 6:
-                    f.write(b'\n')
+                # Read one board/arity combination at a time. A line has a
+                # tab-separated index and equally many domains after the colon.
+                labels = b'\t'.join(by_rule)
+                fields = b'\t'.join(b' '.join(domain) for domain in by_rule.values())
+                f.write(labels + b':' + fields + b'\n')
 
 if __name__ == '__main__':
     build()
