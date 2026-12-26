@@ -1,21 +1,21 @@
 import { BPS, runBars, type OrderInput } from './vendor/makefun-bars.ts';
 
-// Each market casts one vote. Require agreement over both a quarter day
-// and a half day so a single sharp bounce need not restart the whole book.
-const FAST = 6;
-const SLOW = 12;
+// Each market casts one vote. Compare a quarter day with the trailing
+// day (or the history available so far) to screen out countertrend moves.
+const STEP = 6;
+const DAY = 24;
+const SLICE = 300n;
 const prices = new Map<string, bigint[]>();
-let riskOn = false;
 let peak = 0n;
 let stopped = false;
 
 function trend(symbol: string, close: bigint): number {
   const path = prices.get(symbol) ?? [];
   path.push(close);
-  if (path.length > SLOW + 1) path.shift();
+  if (path.length > DAY + 1) path.shift();
   prices.set(symbol, path);
-  if (path.length <= FAST) return 0;
-  const base = path[path.length - 1 - FAST];
+  if (path.length <= STEP) return 0;
+  const base = path[path.length - 1 - STEP];
   const move = BPS * (close - base) / base;
   // The one percent band leaves room for two fees, slippage and impact.
   if (move >= 100n && close > path[0]) return 1;
@@ -36,28 +36,29 @@ await runBars({
     if (state.warmingUp) return [];
     const quorum = Math.ceil(2 * state.hello.symbols.length / 3);
     const signals = [...votes.values()];
-    if (signals.filter(x => x > 0).length >= quorum) riskOn = true;
-    if (signals.filter(x => x < 0).length >= quorum) riskOn = false;
+    const broadRise = signals.filter(x => x > 0).length >= quorum;
+    const broadFall = signals.filter(x => x < 0).length >= quorum;
     if (state.equity > peak) peak = state.equity;
     if (state.equity * 10n <= peak * 9n) stopped = true;
 
     for (const [symbol, vote] of votes) {
       if (orders.length >= caps.max_orders_per_bar) break;
       const held = state.positions.get(symbol)?.qty ?? 0n;
-      // A small initial basket participates before there is enough history.
-      // Once the slow window is full, a weak market goes to cash.
-      if (stopped || vote < 0 || (!riskOn && hour >= SLOW)) {
+      // Reassess exits every hour, including between entry checkpoints.
+      if (stopped || vote < 0 || broadFall) {
         if (held) orders.push({ symbol, side: 'sell', qty: held, max_slippage_bps: 1000 });
         continue;
       }
-      if (hour > 1 && !(riskOn && vote > 0)) continue;
-      const fraction = hour === 0 ? 150n : hour === 1 ? 300n : 1400n;
-      const target = state.equity * fraction / BPS;
+      // Split one starter slice over two opens. Further slices each need
+      // fresh agreement across the basket, one at most per quarter day.
+      if (hour > 1 && (hour % STEP !== 0 || !broadRise || vote <= 0)) continue;
+      const slice = state.equity * SLICE / BPS;
+      const target = hour === 0 ? slice / 2n : hour === 1 ? slice : slice * 4n;
       const gap = target - state.value(symbol, held);
-      // Let winners run and do not pay the spread just to correct drift.
-      if (gap < target / 4n) continue;
+      if (gap < slice / 4n) continue;
       const room = state.weightRoom(symbol);
-      const size = gap < room ? gap : room;
+      const add = gap < slice ? gap : slice;
+      const size = add < room ? add : room;
       // Sales settle on the next open and cannot fund this batch.
       const spend = size < cash ? size : cash;
       if (spend < BigInt(fees.min_notional_quote_units)) continue;
