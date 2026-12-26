@@ -1,0 +1,246 @@
+{
+  "scope": "Historical public snapshots + offline rehearsal only. No account, live quote, fresh grade, bundle, payment or submission.",
+  "sources": [
+    {
+      "url": "https://github.com/fenghu-163/makefun-entries/blob/e080e5c2da2a800d39adef4c8a23a6e9b3233042/RUNBOOK.md",
+      "sha256": "028f20f4ea9d46421c315f3e0ce2e259ab5b13a957f731a2dce43dc2b62df8e4",
+      "bytes": 12787
+    },
+    {
+      "url": "https://github.com/fenghu-163/makefun-entries/blob/e080e5c2da2a800d39adef4c8a23a6e9b3233042/evidence/official.json",
+      "sha256": "1e85cfbf38ced4674d9d208e7b63ca78a051f61ce780d648c77e4fa9cc1427e4",
+      "bytes": 48561
+    },
+    {
+      "url": "https://github.com/fenghu-163/makefun-entries/blob/e080e5c2da2a800d39adef4c8a23a6e9b3233042/evidence/versions.json",
+      "sha256": "745effadb0021ebe6f73d1a443fdc416abe4b586546c09ac48054b03a4615695",
+      "bytes": 18688
+    },
+    {
+      "url": "https://github.com/fenghu-163/makefun-entries/blob/e080e5c2da2a800d39adef4c8a23a6e9b3233042/evidence/refresh.json",
+      "sha256": "aff40b921f833c72592f77d1b3107c809be0b2e7f963e72e23644e99a3993442",
+      "bytes": 2352
+    },
+    {
+      "url": "https://github.com/fenghu-163/makefun-entries/blob/c736d0679035eff5397a00830efef8f9f1118cda/BLIND.md",
+      "sha256": "2971dae86b2f80bb77472d0d107c24e7de795081009e1ced004eb9fdbe8dd2ad",
+      "bytes": 9714
+    },
+    {
+      "url": "https://github.com/fenghu-163/makefun-entries/blob/c736d0679035eff5397a00830efef8f9f1118cda/evidence/official.json",
+      "sha256": "0b76fe0ef372c87fb8f27db6ebac8202bf3bb1cbab0bc762fcb5afa4a8c36c4f",
+      "bytes": 21305
+    },
+    {
+      "url": "https://github.com/fenghu-163/makefun-entries/blob/c736d0679035eff5397a00830efef8f9f1118cda/evidence/gates.json",
+      "sha256": "b03a65cf7720fefac9a81aafc7ed6f08c849b2d22f35108c0775cd29251ed3ee",
+      "bytes": 16464
+    }
+  ],
+  "entriesClose": "2026-12-28T13:00+08:00",
+  "internalStopNewPayments": "2026-12-28T11:00+08:00",
+  "slotMinutes": 90,
+  "openingUSDC": "5.00",
+  "maxEntryFeesUSDC": "2.70",
+  "minBalanceUSDC": "2.30",
+  "commonBlock": "--prompt-file",
+  "payableOfOriginalFive": 0,
+  "queue": {
+    "WeightedTile": {
+      "page": "https://make.fun/bounty/u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b",
+      "refreshBjt": "2026-12-27T05:37:30+08:00",
+      "priorSubmissions": 17,
+      "blindSubmissions": 17,
+      "blindPayers": 9,
+      "kitSha256": "d9f1d37bc19f382f655b42f2967d3a4a30280aa8bb7c5f6828eb121d1123ad8d",
+      "candidate": "f3f79176e1054db55bf61be0a636e854e2595341",
+      "sourceTreeBytes": 6405,
+      "mainSha256": "987233beb03a3d57a09c825601f496fcf7d1025a7f9626bcc9171ec24de379f6",
+      "reference": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/962d3e3e877ad70fc3835b177c9ccdd7f16f5ae7/PROV2.md",
+        "sha256": "10b8be4292fe768bc71236a97ba4453403ca1126dbc78790f9f0248dd9f2b3ca",
+        "bytes": 4173
+      },
+      "previousGrade": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/962d3e3e877ad70fc3835b177c9ccdd7f16f5ae7/evidence/grade.out",
+        "sha256": "1f61825ce5d9d13897edf3eee8158326c254dd49a5e448b93f493c37cd011da2",
+        "bytes": 4081,
+        "scores": {
+          "passed": 1,
+          "score": 100,
+          "tests_passed": 2,
+          "tests_total": 2
+        }
+      },
+      "dryRun": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/962d3e3e877ad70fc3835b177c9ccdd7f16f5ae7/evidence2/bundle.log",
+        "sha256": "c9447505cb685f5ad01de46a194324b7592a8a1398738610c88f8446848afb65",
+        "bytes": 152
+      },
+      "diagnostic": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/962d3e3e877ad70fc3835b177c9ccdd7f16f5ae7/evidence2/check.log",
+        "sha256": "16671bb2e27859fbf73275c02f30f74840ecd72cb8bc0a1b2c0790d3230fff03",
+        "bytes": 13499,
+        "input": "noTranscripts",
+        "fail": [
+          "transcripts_present"
+        ],
+        "readme": "pass"
+      },
+      "provenance": "NO-GO",
+      "slotStart": "2026-12-27T19:00+08:00",
+      "slotEnd": "2026-12-27T20:30+08:00",
+      "minutesToClose": 1080,
+      "fee": "0.40",
+      "cumulative": "0.40",
+      "remaining": "4.60"
+    },
+    "GameOfLife": {
+      "page": "https://make.fun/bounty/u-zbgdsb-game-of-life-sprint-fastest-sparse-and-dense-0965d356",
+      "refreshBjt": "2026-12-27T05:37:31+08:00",
+      "priorSubmissions": 15,
+      "blindSubmissions": 15,
+      "blindPayers": 11,
+      "kitSha256": "c60d5427caa8b813cf55fa0de973504d3a85a76810f65f6a40ed2047dffff4ed",
+      "candidate": "418984a9338689f64f93752d1ae0a12ef27a5adf",
+      "sourceTreeBytes": 17341,
+      "mainSha256": "939c10252d96aecb125dc56c881faeca41b7530c3f505e50fc3197f4d7a754df",
+      "reference": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/0f6433ef24a4b92dc9c5da879b60a2bd70221e06/PROV2.md",
+        "sha256": "a640ceecd02f92de616f2f94a5cf2ad90f213e1e9ef80950f891bb7654527e73",
+        "bytes": 3583
+      },
+      "previousGrade": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/0f6433ef24a4b92dc9c5da879b60a2bd70221e06/evidence/results2.json",
+        "sha256": "ee5ed8d6a5e35c0329e0d2b68745c49c93f26f01c78e63a2876647051c5beee0",
+        "bytes": 4717,
+        "scores": {
+          "passed": 1,
+          "score": 100,
+          "tests_passed": 2,
+          "tests_total": 2
+        }
+      },
+      "dryRun": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/0f6433ef24a4b92dc9c5da879b60a2bd70221e06/evidence/bundle2.err",
+        "sha256": "fc43aea23c3f24d682dfd94f826cc184b0ecf3bb88a90b95cd6c31ea792fad5f",
+        "bytes": 145
+      },
+      "diagnostic": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/0f6433ef24a4b92dc9c5da879b60a2bd70221e06/evidence/results2.json",
+        "sha256": "ee5ed8d6a5e35c0329e0d2b68745c49c93f26f01c78e63a2876647051c5beee0",
+        "bytes": 4717,
+        "input": "legacyOnly",
+        "fail": [
+          "transcripts_run_record"
+        ],
+        "readme": "skip"
+      },
+      "provenance": "NO-GO",
+      "slotStart": "2026-12-27T20:30+08:00",
+      "slotEnd": "2026-12-27T22:00+08:00",
+      "minutesToClose": 990,
+      "fee": "0.40",
+      "cumulative": "0.80",
+      "remaining": "4.20"
+    },
+    "KenKen": {
+      "page": "https://make.fun/bounty/u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530",
+      "refreshBjt": "2026-12-27T05:37:32+08:00",
+      "priorSubmissions": 28,
+      "blindSubmissions": 28,
+      "blindPayers": 10,
+      "kitSha256": "248720ce33f9aa3adbb8aad6d0b62b7968059051e8877a3646d81bb565379ffa",
+      "candidate": "5dbb7e493063e9f7e5fa08bb61a157bfbe792e64",
+      "sourceTreeBytes": 723228,
+      "mainSha256": "01c25622fe69c139b9efde388e24e8e10f76f151fb1e9acf19f73f8e22a8f442",
+      "reference": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/ce930f8651365968abb499c05402ddf5ca833cfd/PROV2.md",
+        "sha256": "3e98db0df091a2f271a7b571ed04136c93dd67a5c7c6a807447bbfe5c3706348",
+        "bytes": 4091
+      },
+      "previousGrade": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/ce930f8651365968abb499c05402ddf5ca833cfd/evidence2/kenkencage-grade-local.out",
+        "sha256": "7869855c748a1d101015c00bc0d462fc6e8393920b23dcae38b183cf5140e78b",
+        "bytes": 4226,
+        "scores": {
+          "passed": 1,
+          "score": 100,
+          "tests_passed": 3,
+          "tests_total": 3
+        }
+      },
+      "dryRun": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/ce930f8651365968abb499c05402ddf5ca833cfd/evidence2/kenkencage-bundle.err",
+        "sha256": "fc43aea23c3f24d682dfd94f826cc184b0ecf3bb88a90b95cd6c31ea792fad5f",
+        "bytes": 145
+      },
+      "diagnostic": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/ce930f8651365968abb499c05402ddf5ca833cfd/evidence2/kenkencage-check.out",
+        "sha256": "1102666c974f333e6e7433941172300e531a884920cc05a07b4202862b0ad4c4",
+        "bytes": 17772,
+        "input": "noTranscripts",
+        "fail": [
+          "transcripts_present"
+        ],
+        "readme": "skip"
+      },
+      "provenance": "NO-GO",
+      "slotStart": "2026-12-27T22:00+08:00",
+      "slotEnd": "2026-12-27T23:30+08:00",
+      "minutesToClose": 900,
+      "fee": "0.95",
+      "cumulative": "1.75",
+      "remaining": "3.25"
+    },
+    "TSP": {
+      "page": "https://make.fun/bounty/u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb",
+      "refreshBjt": "2026-12-27T05:37:33+08:00",
+      "priorSubmissions": 29,
+      "blindSubmissions": 30,
+      "blindPayers": 14,
+      "kitSha256": "4e0987c53c8b8fae6873954982fddf0964a7d43c0f071e5497bf7765c17d805e",
+      "candidate": "45df0aaee784ab8542f81ceca970091e01ba1212",
+      "sourceTreeBytes": 16571,
+      "mainSha256": "71f13f00c2ba7c4ff3328b70e6883cc2e3a22fcb7b16f397ecd4bbe65112b10f",
+      "reference": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/ce930f8651365968abb499c05402ddf5ca833cfd/PROV2.md",
+        "sha256": "3e98db0df091a2f271a7b571ed04136c93dd67a5c7c6a807447bbfe5c3706348",
+        "bytes": 4091
+      },
+      "previousGrade": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/ce930f8651365968abb499c05402ddf5ca833cfd/evidence2/tsp-grade-local.out",
+        "sha256": "0c373eeebef92c7f4c1f3578667683349deaac3b41ba1ae249c7e2b90dd34d57",
+        "bytes": 4067,
+        "scores": {
+          "passed": 1,
+          "score": 100,
+          "tests_passed": 2,
+          "tests_total": 2
+        }
+      },
+      "dryRun": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/ce930f8651365968abb499c05402ddf5ca833cfd/evidence2/tsp-bundle.err",
+        "sha256": "fc43aea23c3f24d682dfd94f826cc184b0ecf3bb88a90b95cd6c31ea792fad5f",
+        "bytes": 145
+      },
+      "diagnostic": {
+        "url": "https://github.com/fenghu-163/makefun-entries/blob/ce930f8651365968abb499c05402ddf5ca833cfd/evidence2/tsp-check.out",
+        "sha256": "4e777d2c581293470d12b716f6aa7c5d89df800b78c5017be4c439ceec3401da",
+        "bytes": 17689,
+        "input": "noTranscripts",
+        "fail": [
+          "transcripts_present"
+        ],
+        "readme": "skip"
+      },
+      "provenance": "NO-GO",
+      "slotStart": "2026-12-27T23:30+08:00",
+      "slotEnd": "2026-12-28T01:00+08:00",
+      "minutesToClose": 810,
+      "fee": "0.95",
+      "cumulative": "2.70",
+      "remaining": "2.30"
+    }
+  }
+}
