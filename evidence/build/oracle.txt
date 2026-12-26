@@ -1,0 +1,21 @@
+RAM 3089.6
+109 OK
+hard 0 [2]
+hard 1 [4]
+hard 2 []
+hard 3 [4]
+hard 4 [3]
+hard 5 [2, 6]
+hard 6 [1, 4]
+hard 7 [2, 3]
+hard 8 [4]
+hard 9 [0, 4, 5]
+hard 10 [0, 5, 6]
+hard 11 [5]
+hard 12 [1, 2, 3]
+hard 13 [3, 4, 5]
+hard 14 [4, 7]
+hard 15 [1, 2, 3, 4, 5, 6, 7]
+hard 16 [1, 2, 3, 7]
+hard 17 [2]
+50 434

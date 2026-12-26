@@ -1,0 +1,14 @@
+diff --git a/main.py b/main.py
+index 1399efc..96afc66 100644
+--- a/main.py
++++ b/main.py
+@@ -118,6 +118,9 @@ def tour(d):
+         c = d[0][3] + d[1][2]
+         return a + b + c - max(a, b, c)
+ 
++    if n <= 6:
++        return halfway(d)
++
+     # Recognize a tree metric by verifying each new leaf against every old
+     # vertex. Every tree edge is traversed twice by an optimal round trip.
+     cities = range(n)

@@ -1,0 +1,37 @@
+diff --git a/main.py b/main.py
+index 1399efc..2e5fdf5 100644
+--- a/main.py
++++ b/main.py
+@@ -242,10 +242,12 @@ def tour(d):
+ 
+         # Attach distinct ends to the remaining path. Improvement is at
+         # least 32 units because the original tour costs are integers.
+-        for ca, ba, _ in near[a]:
++        it_a = iter(near[a])
++        for ca, ba, _ in it_a:
+             if ba & mask:
+                 break
+-        for cb, bb, _ in near[b]:
++        it_b = iter(near[b])
++        for cb, bb, _ in it_b:
+             if bb & mask:
+                 break
+         floor = paid + bound + 32
+@@ -257,13 +259,11 @@ def tour(d):
+         if seen.get(key, 1 << 60) <= paid:
+             return
+         seen[key] = paid
+-        left = mask ^ ba
+-        for second_a, bit, _ in near[a]:
+-            if bit & left:
++        for second_a, bit, _ in it_a:
++            if bit & mask:
+                 break
+-        left = mask ^ bb
+-        for second_b, bit, _ in near[b]:
+-            if bit & left:
++        for second_b, bit, _ in it_b:
++            if bit & mask:
+                 break
+         if second_a - ca < second_b - cb:
+             a, b = b, a

@@ -1,0 +1,118 @@
+{
+  "competition": "u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb",
+  "phase": "dev",
+  "driver": "process",
+  "bot": {
+    "path": "D:\\D\\gimini antigravity\\projects\\makefun-bounties\\tsp-build\\C",
+    "commit": "worktree@a64d7f6c90a9",
+    "source": "worktree",
+    "dirty": false,
+    "snapshot_sha256": "f0bae9bba43145d252900c4ae299fc4a677c4616414d013af0404ed6ae0f125c"
+  },
+  "status": "finished",
+  "error": null,
+  "valid": true,
+  "invalid_reason": null,
+  "result": {
+    "schema": "agent-fun/score/v1",
+    "harness": {
+      "kind": "program/v1",
+      "version": "harness@cbcda474f39f3453fb6a70f248e7bf7017652c8a2db57323ad4bf0e5153b0a96 node v24.19.0"
+    },
+    "scorer_version": "scorer@7ec33cd7ba07ca4ca7a8665f3bbfb5bd95fac73ece3a08809a6a0a839e9f8a47 program@79a9a1f6b243502341af3edbb09c787d59cc984f04dc9fd8f8bcb25c0fdbd0dc",
+    "image_digest": null,
+    "dataset_sha256": "4e86d8b158d6faacbad416ced669a1fd9749bdfc39597cb5d0228a2390ca9d75",
+    "action_log_sha256": "1179eb279a74a05d4a03a83bb3afa86b165b9ff2c48e9d97f5ee2869d1cd7723",
+    "seed": "16314222986478767713",
+    "performance": {
+      "kind": "program/v1",
+      "scores": {
+        "passed": 1,
+        "score": 100,
+        "tests_passed": 2,
+        "tests_total": 2
+      },
+      "passed": true
+    },
+    "cost": {
+      "pricing_rev": "6d49e3685289e9eae5c9df5afc3b6d258030041dfb6138e6d6e236839288d5ec",
+      "micro_usd": null,
+      "priced_micro_usd": "0",
+      "lines": 0,
+      "unpriced_lines": 0,
+      "partial_lines": 0,
+      "inconsistent_lines": 0,
+      "tokens": {
+        "input": "0",
+        "output": "0",
+        "cache_read": "0",
+        "cache_write_5m": "0",
+        "cache_write_1h": "0",
+        "reasoning": "0"
+      },
+      "models": [],
+      "provenance": "none"
+    },
+    "authorship": {
+      "algo_version": 31,
+      "lines_total": 406,
+      "authored": 0,
+      "pasted": 0,
+      "read": 0,
+      "absent": 406,
+      "authored_coverage": "0.000000000",
+      "micro_usd_per_surviving_line": null,
+      "dead_spend": null
+    },
+    "eligibility": {
+      "ranked": true,
+      "prize_eligible": false,
+      "efficiency_eligible": false,
+      "reasons": [
+        "no_transcripts",
+        "cost_unpriced"
+      ]
+    },
+    "flags": []
+  },
+  "result_sha256": "ad4a2e73858a7128b2ff53a86dc56da0dbd8b2c70c55d471c86363feca981171",
+  "action_log_sha256": "1179eb279a74a05d4a03a83bb3afa86b165b9ff2c48e9d97f5ee2869d1cd7723",
+  "l1": {
+    "reproduced": true,
+    "error": null
+  },
+  "mismatches": [
+    "node: the server's grader process runs node v26.13.1, this one node v24.19.0. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores"
+  ],
+  "expected": null,
+  "notes": [
+    "process driver: the bot ran on this machine unisolated and the score records no image digest; a server grading in its docker sandbox records one, so only a server on the process driver (a dev server) records this result_sha256"
+  ],
+  "stderr_tail": "--- case ex1-brief: ok ---\n--- case p1-practice: ok ---\n",
+  "examples": {
+    "input_sha256": "487cf1008af851d6759e6b0e2fcfec3c7ad0c19c0ce6d4a0c5c3d8a88a996059",
+    "reference_sha256": "9fc91eaeb3a3df84f0a59143204766615c8ef34bf6e8f1e304f53a56c2155086",
+    "dataset_sha256": "4e86d8b158d6faacbad416ced669a1fd9749bdfc39597cb5d0228a2390ca9d75"
+  },
+  "breakdown": {
+    "format": "agent-fun/trace/v1",
+    "kind": "checks",
+    "aggregation": "sum",
+    "trials": 1,
+    "parts": [
+      {
+        "key": "ex1-brief",
+        "title": "case ex1-brief",
+        "max": 50,
+        "earned": 50
+      },
+      {
+        "key": "p1-practice",
+        "title": "case p1-practice",
+        "max": 50,
+        "earned": 50
+      }
+    ],
+    "total": 100
+  }
+}

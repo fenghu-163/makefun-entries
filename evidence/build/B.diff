@@ -1,0 +1,21 @@
+diff --git a/main.py b/main.py
+index 1399efc..6b58229 100644
+--- a/main.py
++++ b/main.py
+@@ -224,12 +224,13 @@ def tour(d):
+             component = mask & -mask
+             border = incident[component.bit_length() - 1]
+             total = 0
+-            while component != mask:
++            rest = mask ^ component
++            while rest:
+                 choices = border & allowed
+                 k = (choices & -choices).bit_length() - 1
+                 total += weights[k]
+-                bit = pair[k] & ~component
+-                component |= bit
++                bit = pair[k] & rest
++                rest ^= bit
+                 border ^= incident[bit.bit_length() - 1]
+             trees[mask] = bound = total
+         if cuts:

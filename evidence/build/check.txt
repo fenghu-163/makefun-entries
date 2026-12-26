@@ -1,0 +1,10 @@
+RAM 3118.7
+V forced 36
+A forced 36
+B forced 36
+C forced 36
+V visits 14969
+A visits 14969
+B visits 14969
+RAM 2955.3
+cold done
