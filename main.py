@@ -78,11 +78,12 @@ def corridor(board, p, s, g, prune):
             dest = pos + x
             if label[dest]:
                 dest = pos + y
-            if not label[dest]:
-                if dest == g:
-                    return label[pos]
-                label[dest] = label[pos] + 1
-                queue.append(dest)
+                if label[dest]:
+                    continue
+            if dest == g:
+                return label[pos]
+            label[dest] = label[pos] + 1
+            queue.append(dest)
         else:
             while options:
                 bit = options.bit_length() - 1
