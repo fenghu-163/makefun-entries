@@ -1,5 +1,6 @@
 """Exact costs for a batch of weighted sliding puzzles."""
 
+import gc
 import os
 from heapq import heappop, heappush
 
@@ -14,14 +15,28 @@ def geometry(k):
         neighbors.append([j for j in cells if d[j] == 1])
         steps.append([0] + d[:-1])
     target = sum((i + 1) << (4 * i) for i in range(k * k - 1))
-    return neighbors, steps, target
+    directions = []
+    # Edges are indexed so every node can refer to the legal continuations
+    # of its last edge, excluding an immediate reversal.
+    for z in cells:
+        for j in neighbors[z]:
+            directions.append((z, j))
+    edges = []
+    for z, j in directions:
+        masks = [t << (4 * z) | t << (4 * j) for t in cells]
+        rising = [steps[z][t] > steps[j][t] for t in cells]
+        edges.append((4 * j, masks, rising))
+    onward = [[directions.index((j, d)) for d in neighbors[j] if d != z]
+              for z, j in directions]
+    first = [[directions.index((z, j)) for j in neighbors[z]] for z in cells]
+    return steps, target, edges, onward, first
 
 
 grids = {k: geometry(k) for k in (3, 4)}
 
 
 def solve(k, tiles, cost):
-    neighbors, steps, goal = grids[k]
+    steps, goal, edges, onward, first = grids[k]
     blank = tiles.index(0)
     seen = parity = start = h = 0
     for i, t in enumerate(tiles):
@@ -33,26 +48,43 @@ def solve(k, tiles, cost):
     if (parity ^ (blank // k + 1 if k == 4 else 0)) & 1:
         return -1
 
-    best = {start: 0}
-    queue = [(h, h, start, blank, -1)]
-    while queue:
-        f, h, board, z, prev = heappop(queue)
-        if board == goal:
-            return f
-        g = f - h
-        if best[board] != g:
-            continue
-        for j in neighbors[z]:
-            if j == prev:
+    if not h:
+        return 0
+
+    # A slide toward home preserves g+Manhattan. A slide away increases
+    # it by twice the tile's cost. Thus search only needs to price detours.
+    moves = [(shift, [(mask, w if up else 0)
+                      for mask, up, w in zip(masks, rising, cost)], onward[i])
+             for i, (shift, masks, rising) in enumerate(edges)]
+    closed = set()
+    waiting = {}
+    prices = []
+    active = [(start, first[blank])]
+    penalty = 0
+    while True:
+        while active:
+            board, options = active.pop()
+            if board in closed:
                 continue
-            t = (board >> (4 * j)) & 15
-            nxt = board ^ (t << (4 * j)) ^ (t << (4 * z))
-            price = g + cost[t]
-            if nxt in best and best[nxt] <= price:
-                continue
-            best[nxt] = price
-            estimate = h + (steps[z][t] - steps[j][t]) * cost[t]
-            heappush(queue, (price + estimate, estimate, nxt, j, z))
+            closed.add(board)
+            for edge in options:
+                shift, swaps, following = moves[edge]
+                mask, extra = swaps[board >> shift & 15]
+                nxt = board ^ mask
+                if not extra:
+                    if nxt == goal:
+                        return h + 2 * penalty
+                    active.append((nxt, following))
+                else:
+                    key = penalty + extra
+                    bucket = waiting.get(key)
+                    if bucket is None:
+                        heappush(prices, key)
+                        waiting[key] = [(nxt, following)]
+                    else:
+                        bucket.append((nxt, following))
+        penalty = heappop(prices)
+        active = waiting.pop(penalty)
 
 
 def main():
@@ -75,4 +107,5 @@ def main():
 
 
 if __name__ == "__main__":
+    gc.disable()
     main()
