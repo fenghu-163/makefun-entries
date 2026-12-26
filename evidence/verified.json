@@ -1,0 +1,168 @@
+{
+  "kit_url": "https://make.fun/api/competitions/u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b/kit?format=json",
+  "raw_manifest_sha256": "e86f26e8403738ca967553fefee6df1157569de8bba712c83d0082660f850566",
+  "bundle": "d9f1d37bc19f382f655b42f2967d3a4a30280aa8bb7c5f6828eb121d1123ad8d",
+  "files_verified": [
+    {
+      "path": "RULES.txt",
+      "sha256": "ee795bc9d514156ca8deebf973da78c26f080bcf043e014f3fd04439a6f61a9f",
+      "size": 87480
+    },
+    {
+      "path": "cli/makefun.mjs",
+      "sha256": "b0e9847d25bc3468688dab722a896b111394a1b41986608e53505efe27d48d01",
+      "size": 19545751
+    },
+    {
+      "path": "cli/site.json",
+      "sha256": "24c5afb0763ff96dd092a88869fee664366b444f1147e57527cc5fc1b54ab124",
+      "size": 35
+    },
+    {
+      "path": "competition.yaml",
+      "sha256": "3e7aa0943a58775fb5f88d56f11255a74a26cd87b6a6ea024c9515842b29aef9",
+      "size": 23277
+    },
+    {
+      "path": "examples/input/ex1-brief.in",
+      "sha256": "85b50e8452776508b9c903ab898f662d1933f0ea868ae729b91d6ce64bcb7a8f",
+      "size": 110
+    },
+    {
+      "path": "examples/input/p1-practice.in",
+      "sha256": "878e20a385386c35844eb7fc2dd2c14a3c252726b1e7c76fb678c7c51e1def9d",
+      "size": 1131
+    },
+    {
+      "path": "examples/reference/ex1-brief.out",
+      "sha256": "8551f4521ab51ba553cf1283e224a12b5420b40f578b2d6f9e325cd3283df016",
+      "size": 7
+    },
+    {
+      "path": "examples/reference/manifest.json",
+      "sha256": "b1f532cd88ad5a5c976d2da2c8e1908ebd55b62038408085a9f8b6ec570f55a4",
+      "size": 246
+    },
+    {
+      "path": "examples/reference/p1-practice.out",
+      "sha256": "1126509f0ca8ff19c210a58c499bd96ae80b371f23a546ac963f93d0d5bc0a2b",
+      "size": 80
+    },
+    {
+      "path": "harness/CODE.sha256",
+      "sha256": "6b9956c4820426e3532f2ff973ddc3fafac9bef76914e9056c8a8f28b40b0514",
+      "size": 23236
+    },
+    {
+      "path": "harness/SOURCES.sha256",
+      "sha256": "a32f019bef9655108e7dbd241a3ad68cc737fe9e4a224d2fca554d44dedcdb03",
+      "size": 23236
+    },
+    {
+      "path": "harness/harness-src.tar.gz",
+      "sha256": "5848ff87abf5e0c286ccad2cfa1b413edb73af356739113c0199dfe3fbc03a3c",
+      "size": 3653198
+    },
+    {
+      "path": "harness/harness-src.tar.gz.sha256",
+      "sha256": "6cfa71c9e585173e8c0f11941414878a6ea40663482560a6103a24445a310ac3",
+      "size": 85
+    },
+    {
+      "path": "program/scorer/judge.ts",
+      "sha256": "44d6042154ea1ed87931a883bac205bb96b1ec0aa5c0e3993cb17a2990832a26",
+      "size": 16762
+    },
+    {
+      "path": "program/scorer/main.ts",
+      "sha256": "0de581457f886e9cf02594fee15a01afe51c98a1c5d73124df0add5237f94090",
+      "size": 4423
+    }
+  ],
+  "source_lines": [
+    22,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    43,
+    44,
+    45,
+    46,
+    47,
+    53,
+    55,
+    57,
+    75,
+    85,
+    88,
+    91,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    227,
+    228,
+    229,
+    230,
+    231
+  ],
+  "dev": {
+    "cases": [
+      {
+        "id": "ex1-brief",
+        "points": 50,
+        "time_cap_ms": 1500
+      },
+      {
+        "id": "p1-practice",
+        "points": 50,
+        "time_cap_ms": 1500
+      }
+    ],
+    "compare": {
+      "mode": "lines"
+    },
+    "format": "agent-fun/pack-reference/v1",
+    "objective": "code-fastest",
+    "phase": "dev",
+    "runtimes": [
+      "python3.13"
+    ]
+  },
+  "inputs_checked": 24,
+  "upstream_sha256": {
+    "weightedtile-build-20261227/main.py": "987233beb03a3d57a09c825601f496fcf7d1025a7f9626bcc9171ec24de379f6",
+    "weightedtile-build-20261227/evidence/blind/B.py": "987233beb03a3d57a09c825601f496fcf7d1025a7f9626bcc9171ec24de379f6",
+    "weightedtile-build-20261227/evidence/tagslots.json": "9142541f86cb0721d173970dfc4ea5a69d927736c83dc817235a2ff249e2874b",
+    "weightedtile-build-20261227/evidence/defer.json": "da00a2fc3695f2b3b86cdfa08285b211322f1201d40a44868b8c5eee1a572ee0",
+    "weightedtile-build-20261227/evidence/originaldiag.json": "feac69d9c565ceb792bad1b47afab953a19912e3bacea1b4df9ea0aa789070ae",
+    "weightedtile-blind-20261227/evidence/warm.csv": "cfc4921df37047d253b7748038abab3252ef33d7c9b3b9ee2d4894da70b309e9",
+    "weightedtile-blind-20261227/evidence/heat.csv": "f62ea279fb4bbb1a24213c4ef5ba6e6845bb39b0b9b90e8a2bc0f06734c699cd",
+    "weightedtile-blind-20261227/evidence/qual.csv": "13db3ea1b772e6ed8ed30661c2a51578f28a7da24c6635d3bc6fba9e9b911c5a",
+    "weightedtile-blind-20261227/evidence/confirm.csv": "15f516b68be02ae7e469beb8831b6ebd53f42ee4336754392afec62eccd35c50",
+    "weightedtile-blind-20261227/evidence/traps.json": "0470ac267a028f44fa4ec1d38a8610b07bf4a44052e526907cec8f2ec023d350",
+    "weightedtile-blind-20261227/evidence/expected.json": "1b16df6135f9de638c6383930d4fbdb0b3b9d03ba2b085b28c33ba7e2c9b7093",
+    "weightedtile-blind-20261227/evidence/oracle.json": "a75eba6c3b8135a182d1e45efe6b4ba93cc4db23f061b47e0848a67d7985bd63"
+  }
+}

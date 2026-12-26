@@ -1,0 +1,9 @@
+{
+  "mode": "verify",
+  "python": "3.13.16 (main, Oct  3 2026, 01:04:41) [MSC v.1944 64 bit (AMD64)]",
+  "mask": 16384,
+  "start": 2827,
+  "end": 2865,
+  "minimum": 2827,
+  "samples": 30
+}
