@@ -1,0 +1,17 @@
+[
+  {
+    "check": "thinking_reproduces",
+    "status": "fail",
+    "title": "Transcripts do not account for the code"
+  },
+  {
+    "check": "thinking_revised",
+    "status": "fail",
+    "title": "No file revised across assistant messages"
+  },
+  {
+    "check": "transcripts_run_record",
+    "status": "fail",
+    "title": "Run record missing or contradicted"
+  }
+]

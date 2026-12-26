@@ -1,0 +1,32 @@
+{
+  "preRun": {
+    "bytes": 1734787,
+    "sha256": "0792fbc6c52214401e29ec7c1e6db986bf51db6b8068010c8002f56c100ef09d",
+    "transfer": "ebf5a0e15a3e9acdb968e9115a47614ef5a7fc06"
+  },
+  "plan": {
+    "bytes": 1416334,
+    "sha256": "daeaec0b8df8de09bb744395ff839977da0d6b8db480663a344a308de20c2e9b",
+    "transfer": "c4725e0caa26d2622200ca79c99b407e3cb90c86"
+  },
+  "build": {
+    "bytes": 898183,
+    "sha256": "b82382d1d7b21a0316fc94706170293882f8194f5c492bc0eb782790b57e5f2b",
+    "transfer": "6cbc1273b1236cbc6dd375f96a8a23188b78e2e7"
+  },
+  "blind": {
+    "bytes": 1404958,
+    "sha256": "cbb8e30adef1e6332cd3f3f917ed8ce7d39a12925b24916310c528a9d85ab305",
+    "transfer": "999d50339e99e78b7eba66bef60054e7213a6f1d"
+  },
+  "LICENSE": {
+    "gitBlob": "8d1ae5b7bd5c40ab80a3387f3b44c23026f28045",
+    "bytes": 1117,
+    "sha256": "12b98796cf60dacc2918212eb23bceadb6ff18868def82456f8422e392b510ed"
+  },
+  "main.py": {
+    "gitBlob": "87a6be336f3a676351687c14c1b0e50f3032aec8",
+    "bytes": 7042,
+    "sha256": "7215325381b8ff7f1a3f7437601f2b85a1a93a7cff2e37be99a9a0fcc51bde8d"
+  }
+}
