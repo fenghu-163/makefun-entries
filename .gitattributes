@@ -1,0 +1,4 @@
+*.md text eol=lf
+*.py text eol=lf
+evidence/recheck.json text eol=lf
+evidence/orca.json -text
