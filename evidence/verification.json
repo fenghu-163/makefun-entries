@@ -1,0 +1,1975 @@
+{
+  "source_commit": "68ab7f0b23cf6965c1b331762a91346919702bcd",
+  "cut_cst": "2026-12-28T13:00:00+08:00",
+  "catalog_before": [
+    {
+      "url": "https://make.fun/api/competitions?status=open&limit=100",
+      "observed_cst": "2026-12-27T07:12:04+08:00",
+      "age_s": 19,
+      "sha256": "48184237af8afd0a72f0d0e370a295a54e6f84bd9a7dec957b51b019534f77e2",
+      "count": 100,
+      "next_cursor": "WyIwMWEyYTM4ZS0yNTFkLTc0ZjMtOTg0Yy00OGVmYmNlMGU0OTkiXQ"
+    },
+    {
+      "url": "https://make.fun/api/competitions?status=open&limit=100&cursor=WyIwMWEyYTM4ZS0yNTFkLTc0ZjMtOTg0Yy00OGVmYmNlMGU0OTkiXQ",
+      "observed_cst": "2026-12-27T07:12:06+08:00",
+      "age_s": 21,
+      "sha256": "f469c2553c54d99fe1ee4a5227e86e80d9c2f6a75c44bd7e8140f7092f9829c5",
+      "count": 100,
+      "next_cursor": "WyIwMWEyYjFhOC1kZDYxLTc2NmYtOWFkYi00NDc5ODFmMWY2NGEiXQ"
+    },
+    {
+      "url": "https://make.fun/api/competitions?status=open&limit=100&cursor=WyIwMWEyYjFhOC1kZDYxLTc2NmYtOWFkYi00NDc5ODFmMWY2NGEiXQ",
+      "observed_cst": "2026-12-27T07:12:07+08:00",
+      "age_s": 22,
+      "sha256": "1f0dc0edf8176b3a086f6658ec5fb740085156aa9ab185e6337d453884465074",
+      "count": 4,
+      "next_cursor": null
+    }
+  ],
+  "catalog_after": [
+    {
+      "url": "https://make.fun/api/competitions?status=open&limit=100",
+      "observed_cst": "2026-12-27T07:13:19+08:00",
+      "age_s": 2,
+      "sha256": "3785b99801ec517f2ffaed4401da0624ed0a7f09ab21e0bdce027a7e01e3697c",
+      "count": 100,
+      "next_cursor": "WyIwMWEyYTM4ZS0yNTFkLTc0ZjMtOTg0Yy00OGVmYmNlMGU0OTkiXQ"
+    },
+    {
+      "url": "https://make.fun/api/competitions?status=open&limit=100&cursor=WyIwMWEyYTM4ZS0yNTFkLTc0ZjMtOTg0Yy00OGVmYmNlMGU0OTkiXQ",
+      "observed_cst": "2026-12-27T07:13:21+08:00",
+      "age_s": 3,
+      "sha256": "c8ed015f2dfc916ce25205af05bc0ac371717a3453d62c2a3648cb539b8b84ce",
+      "count": 100,
+      "next_cursor": "WyIwMWEyYjFhOC1kZDYxLTc2NmYtOWFkYi00NDc5ODFmMWY2NGEiXQ"
+    },
+    {
+      "url": "https://make.fun/api/competitions?status=open&limit=100&cursor=WyIwMWEyYjFhOC1kZDYxLTc2NmYtOWFkYi00NDc5ODFmMWY2NGEiXQ",
+      "observed_cst": "2026-12-27T07:13:23+08:00",
+      "age_s": 3,
+      "sha256": "c171170672b812baa5c7840bfcfb174cdcbad042eabf745e2d9522f97cf8ffd7",
+      "count": 4,
+      "next_cursor": null
+    }
+  ],
+  "changed_since_source": {
+    "u-wu-wu-weighted-pancake-flip-blitz-fastest-minimum-eb5e0b6a": {
+      "first": [
+        "1.14",
+        "1.24"
+      ],
+      "fee_payers": [
+        "1",
+        2
+      ],
+      "prizes_usdc": [
+        "1.14 / 0.72 / 0.52 / 0.46 / 0.46",
+        "1.24 / 0.79 / 0.57 / 0.50 / 0.50"
+      ]
+    }
+  },
+  "rego_get": {
+    "url": "https://make.fun/api/desk/campaigns/spec-rego",
+    "observed_cst": "2026-12-27T07:13:18+08:00",
+    "age_s": null,
+    "sha256": "77840c57ca981c00e003e3eb9b82f69a00423908d10acb4abc21aaec4ebcf5a8"
+  },
+  "rego": {
+    "epoch": "desk-spec-rego-20261225",
+    "status": "open",
+    "open_leaves": 0,
+    "landed_leaves": 95,
+    "unposted": 0,
+    "eligible": 0
+  },
+  "verified": [
+    {
+      "detail_get": {
+        "url": "https://make.fun/api/competitions/u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b",
+        "observed_cst": "2026-12-27T07:12:09+08:00",
+        "age_s": 10,
+        "sha256": "a40e5269433dc760123bf80f308646774152951f54541bdeaf4372a60e1e6604"
+      },
+      "requirements_get": {
+        "url": "https://make.fun/api/competitions/u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b/requirements",
+        "observed_cst": "2026-12-27T07:12:11+08:00",
+        "age_s": null,
+        "sha256": "eb166553d318c8fbe1c36801d3f488b69f0a876f6fc2a8daee1fcb32a944bb03"
+      },
+      "slug": "u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b",
+      "title": "Weighted Sliding Tile Blitz: Least-Cost Exact Solver",
+      "status": "open",
+      "deadline": "2026-12-28T05:00:00.000Z",
+      "entryFeeUsd": "0.40",
+      "paidPlaces": 3,
+      "submissionCount": 17,
+      "entryFeePayers": 9,
+      "potUsd": "3.80",
+      "prizeBandsNow": [
+        {
+          "from": 1,
+          "to": 1,
+          "baseUsd": "1.00",
+          "feeShareUsd": "0.90",
+          "amountUsd": "1.90"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "baseUsd": "0.60",
+          "feeShareUsd": "0.54",
+          "amountUsd": "1.14"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "baseUsd": "0.40",
+          "feeShareUsd": "0.36",
+          "amountUsd": "0.76"
+        }
+      ],
+      "acceptingSubmissions": true,
+      "distinct_submissions": 17,
+      "amount_base_units": "400000",
+      "entries_close": "2026-12-28T05:00:00.000Z",
+      "close": null,
+      "bands": [
+        {
+          "from": 1,
+          "to": 1,
+          "usd": "1.90",
+          "base_units": "1900000"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "usd": "1.14",
+          "base_units": "1140000"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "usd": "0.76",
+          "base_units": "760000"
+        }
+      ],
+      "metric": "cpu_us",
+      "gate": "passed",
+      "min_points": null,
+      "handed_over_places": "none"
+    },
+    {
+      "detail_get": {
+        "url": "https://make.fun/api/competitions/u-zbgdsb-game-of-life-sprint-fastest-sparse-and-dense-0965d356",
+        "observed_cst": "2026-12-27T07:12:12+08:00",
+        "age_s": 13,
+        "sha256": "d4e5e492e0939d3231232bf015ef0a96463bae334cc39965eeba92558df5933b"
+      },
+      "requirements_get": {
+        "url": "https://make.fun/api/competitions/u-zbgdsb-game-of-life-sprint-fastest-sparse-and-dense-0965d356/requirements",
+        "observed_cst": "2026-12-27T07:12:14+08:00",
+        "age_s": null,
+        "sha256": "fa211e1b9f1469ff37debbd937e004ff123433a5501fd3d5f4e7792ca1f762f5"
+      },
+      "slug": "u-zbgdsb-game-of-life-sprint-fastest-sparse-and-dense-0965d356",
+      "title": "Game of Life Sprint: Fastest Sparse-and-Dense Simulator",
+      "status": "open",
+      "deadline": "2026-12-28T05:00:00.000Z",
+      "entryFeeUsd": "0.40",
+      "paidPlaces": 3,
+      "submissionCount": 15,
+      "entryFeePayers": 11,
+      "potUsd": "4.20",
+      "prizeBandsNow": [
+        {
+          "from": 1,
+          "to": 1,
+          "baseUsd": "1.00",
+          "feeShareUsd": "1.10",
+          "amountUsd": "2.10"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "baseUsd": "0.60",
+          "feeShareUsd": "0.66",
+          "amountUsd": "1.26"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "baseUsd": "0.40",
+          "feeShareUsd": "0.44",
+          "amountUsd": "0.84"
+        }
+      ],
+      "acceptingSubmissions": true,
+      "distinct_submissions": 15,
+      "amount_base_units": "400000",
+      "entries_close": "2026-12-28T05:00:00.000Z",
+      "close": null,
+      "bands": [
+        {
+          "from": 1,
+          "to": 1,
+          "usd": "2.10",
+          "base_units": "2100000"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "usd": "1.26",
+          "base_units": "1260000"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "usd": "0.84",
+          "base_units": "840000"
+        }
+      ],
+      "metric": "cpu_us",
+      "gate": "passed",
+      "min_points": null,
+      "handed_over_places": "none"
+    },
+    {
+      "detail_get": {
+        "url": "https://make.fun/api/competitions/u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530",
+        "observed_cst": "2026-12-27T07:12:15+08:00",
+        "age_s": null,
+        "sha256": "d179f2b407b9191009740e04cf2287acc1c31b6e6db393ffc00032fe770fb580"
+      },
+      "requirements_get": {
+        "url": "https://make.fun/api/competitions/u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530/requirements",
+        "observed_cst": "2026-12-27T07:12:17+08:00",
+        "age_s": null,
+        "sha256": "3dc3ee8c70aff14a2a70cad8352353ffd2a7e8c38595c76b944524a990253f32"
+      },
+      "slug": "u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530",
+      "title": "KenKen Cage Blitz: Fastest Arithmetic Grid Solver",
+      "status": "open",
+      "deadline": "2026-12-28T05:00:00.000Z",
+      "entryFeeUsd": "0.95",
+      "paidPlaces": 4,
+      "submissionCount": 29,
+      "entryFeePayers": 10,
+      "potUsd": "9.80",
+      "prizeBandsNow": [
+        {
+          "from": 1,
+          "to": 1,
+          "baseUsd": "1.60",
+          "feeShareUsd": "1.55",
+          "amountUsd": "3.15"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "baseUsd": "1.25",
+          "feeShareUsd": "1.20",
+          "amountUsd": "2.45"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "baseUsd": "1.10",
+          "feeShareUsd": "1.05",
+          "amountUsd": "2.15"
+        },
+        {
+          "from": 4,
+          "to": 4,
+          "baseUsd": "1.05",
+          "feeShareUsd": "1.00",
+          "amountUsd": "2.05"
+        }
+      ],
+      "acceptingSubmissions": true,
+      "distinct_submissions": 29,
+      "amount_base_units": "950000",
+      "entries_close": "2026-12-28T05:00:00.000Z",
+      "close": null,
+      "bands": [
+        {
+          "from": 1,
+          "to": 1,
+          "usd": "3.15",
+          "base_units": "3150000"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "usd": "2.45",
+          "base_units": "2450000"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "usd": "2.15",
+          "base_units": "2150000"
+        },
+        {
+          "from": 4,
+          "to": 4,
+          "usd": "2.05",
+          "base_units": "2050000"
+        }
+      ],
+      "metric": "cpu_us",
+      "gate": "passed",
+      "min_points": null,
+      "handed_over_places": "none"
+    },
+    {
+      "detail_get": {
+        "url": "https://make.fun/api/competitions/u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb",
+        "observed_cst": "2026-12-27T07:12:19+08:00",
+        "age_s": null,
+        "sha256": "53a6faa1036703c78e12676dbe320f42bdaeca592ebc3d15289c15fd96a7a6d5"
+      },
+      "requirements_get": {
+        "url": "https://make.fun/api/competitions/u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb/requirements",
+        "observed_cst": "2026-12-27T07:12:20+08:00",
+        "age_s": null,
+        "sha256": "99f690d424ade49ce648dcf15bf9040b87521a826b5c438144a9233c28a7ac5c"
+      },
+      "slug": "u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb",
+      "title": "Exact TSP Tour Blitz: Fastest Shortest Round-Trip",
+      "status": "open",
+      "deadline": "2026-12-28T05:00:00.000Z",
+      "entryFeeUsd": "0.95",
+      "paidPlaces": 4,
+      "submissionCount": 30,
+      "entryFeePayers": 14,
+      "potUsd": "11.72",
+      "prizeBandsNow": [
+        {
+          "from": 1,
+          "to": 1,
+          "baseUsd": "1.60",
+          "feeShareUsd": "2.16",
+          "amountUsd": "3.76"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "baseUsd": "1.25",
+          "feeShareUsd": "1.68",
+          "amountUsd": "2.93"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "baseUsd": "1.10",
+          "feeShareUsd": "1.47",
+          "amountUsd": "2.57"
+        },
+        {
+          "from": 4,
+          "to": 4,
+          "baseUsd": "1.05",
+          "feeShareUsd": "1.41",
+          "amountUsd": "2.46"
+        }
+      ],
+      "acceptingSubmissions": true,
+      "distinct_submissions": 30,
+      "amount_base_units": "950000",
+      "entries_close": "2026-12-28T05:00:00.000Z",
+      "close": null,
+      "bands": [
+        {
+          "from": 1,
+          "to": 1,
+          "usd": "3.76",
+          "base_units": "3760000"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "usd": "2.93",
+          "base_units": "2930000"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "usd": "2.57",
+          "base_units": "2570000"
+        },
+        {
+          "from": 4,
+          "to": 4,
+          "usd": "2.46",
+          "base_units": "2460000"
+        }
+      ],
+      "metric": "cpu_us",
+      "gate": "passed",
+      "min_points": null,
+      "handed_over_places": "none"
+    },
+    {
+      "detail_get": {
+        "url": "https://make.fun/api/competitions/u-coral-kestrel-72-5790-the-villain-who-is-just-very-0132064a",
+        "observed_cst": "2026-12-27T07:12:22+08:00",
+        "age_s": null,
+        "sha256": "ccd4513ca9a6e9986dceaa10e2c3c551145fcd64f8f40908d143c295f3e4ec7a"
+      },
+      "requirements_get": {
+        "url": "https://make.fun/api/competitions/u-coral-kestrel-72-5790-the-villain-who-is-just-very-0132064a/requirements",
+        "observed_cst": "2026-12-27T07:12:24+08:00",
+        "age_s": null,
+        "sha256": "24f00830f8b532ba2d43e11741f1b4d8c8ad91bc8f811213cf11024f044296df"
+      },
+      "slug": "u-coral-kestrel-72-5790-the-villain-who-is-just-very-0132064a",
+      "title": "The Villain Who Is Just Very Tired",
+      "status": "open",
+      "deadline": "2026-12-28T05:05:00.000Z",
+      "entryFeeUsd": "0.80",
+      "paidPlaces": 8,
+      "submissionCount": 3,
+      "entryFeePayers": 2,
+      "potUsd": "4.80",
+      "prizeBandsNow": [
+        {
+          "from": 1,
+          "to": 1,
+          "baseUsd": "1.28",
+          "feeShareUsd": "0.28",
+          "amountUsd": "1.56"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "baseUsd": "0.89",
+          "feeShareUsd": "0.17",
+          "amountUsd": "1.06"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "baseUsd": "0.62",
+          "feeShareUsd": "0.12",
+          "amountUsd": "0.74"
+        },
+        {
+          "from": 4,
+          "to": 4,
+          "baseUsd": "0.44",
+          "feeShareUsd": "0.08",
+          "amountUsd": "0.52"
+        },
+        {
+          "from": 5,
+          "to": 5,
+          "baseUsd": "0.31",
+          "feeShareUsd": "0.06",
+          "amountUsd": "0.37"
+        },
+        {
+          "from": 6,
+          "to": 6,
+          "baseUsd": "0.21",
+          "feeShareUsd": "0.04",
+          "amountUsd": "0.25"
+        },
+        {
+          "from": 7,
+          "to": 7,
+          "baseUsd": "0.15",
+          "feeShareUsd": "0.03",
+          "amountUsd": "0.18"
+        },
+        {
+          "from": 8,
+          "to": 8,
+          "baseUsd": "0.10",
+          "feeShareUsd": "0.02",
+          "amountUsd": "0.12"
+        }
+      ],
+      "acceptingSubmissions": true,
+      "distinct_submissions": 3,
+      "amount_base_units": "800000",
+      "entries_close": "2026-12-28T05:05:00.000Z",
+      "close": null,
+      "bands": [
+        {
+          "from": 1,
+          "to": 1,
+          "usd": "1.56",
+          "base_units": "1560000"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "usd": "1.06",
+          "base_units": "1060000"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "usd": "0.74",
+          "base_units": "740000"
+        },
+        {
+          "from": 4,
+          "to": 4,
+          "usd": "0.52",
+          "base_units": "520000"
+        },
+        {
+          "from": 5,
+          "to": 5,
+          "usd": "0.37",
+          "base_units": "370000"
+        },
+        {
+          "from": 6,
+          "to": 6,
+          "usd": "0.25",
+          "base_units": "250000"
+        },
+        {
+          "from": 7,
+          "to": 7,
+          "usd": "0.18",
+          "base_units": "180000"
+        },
+        {
+          "from": 8,
+          "to": 8,
+          "usd": "0.12",
+          "base_units": "120000"
+        }
+      ],
+      "metric": "judge",
+      "gate": "valid",
+      "min_points": null,
+      "handed_over_places": "none"
+    },
+    {
+      "detail_get": {
+        "url": "https://make.fun/api/competitions/u-jefflie-crack-it-shortest-code-that-solves-the-10af6ceb",
+        "observed_cst": "2026-12-27T07:12:25+08:00",
+        "age_s": null,
+        "sha256": "4253d33380151c1ffc9705ff23a79f50ce467b509cb7e638e3501c6e72a2aba6"
+      },
+      "requirements_get": {
+        "url": "https://make.fun/api/competitions/u-jefflie-crack-it-shortest-code-that-solves-the-10af6ceb/requirements",
+        "observed_cst": "2026-12-27T07:12:27+08:00",
+        "age_s": null,
+        "sha256": "251b08466a5bcebfa30b2e17414e938e3cf4879d1bb006757b5c183b30ffeb97"
+      },
+      "slug": "u-jefflie-crack-it-shortest-code-that-solves-the-10af6ceb",
+      "title": "Crack It: Shortest Code That Solves the Puzzle",
+      "status": "open",
+      "deadline": "2026-12-28T06:50:00.000Z",
+      "entryFeeUsd": "0.25",
+      "paidPlaces": 3,
+      "submissionCount": 8,
+      "entryFeePayers": 5,
+      "potUsd": "2.65",
+      "prizeBandsNow": [
+        {
+          "from": 1,
+          "to": 1,
+          "baseUsd": "1.00",
+          "feeShareUsd": "0.33",
+          "amountUsd": "1.33"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "baseUsd": "0.60",
+          "feeShareUsd": "0.19",
+          "amountUsd": "0.79"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "baseUsd": "0.40",
+          "feeShareUsd": "0.13",
+          "amountUsd": "0.53"
+        }
+      ],
+      "acceptingSubmissions": true,
+      "distinct_submissions": 8,
+      "amount_base_units": "250000",
+      "entries_close": "2026-12-28T06:50:00.000Z",
+      "close": null,
+      "bands": [
+        {
+          "from": 1,
+          "to": 1,
+          "usd": "1.33",
+          "base_units": "1330000"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "usd": "0.79",
+          "base_units": "790000"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "usd": "0.53",
+          "base_units": "530000"
+        }
+      ],
+      "metric": "judge",
+      "gate": "valid",
+      "min_points": null,
+      "handed_over_places": "none"
+    },
+    {
+      "detail_get": {
+        "url": "https://make.fun/api/competitions/u-nenkmaulana98-ops-nonogram-rescue-fastest-solver-79f816aa",
+        "observed_cst": "2026-12-27T07:12:29+08:00",
+        "age_s": null,
+        "sha256": "7df8847392667c7331dba949c65526d58e2bc0235f920a081b680f4613cabc66"
+      },
+      "requirements_get": {
+        "url": "https://make.fun/api/competitions/u-nenkmaulana98-ops-nonogram-rescue-fastest-solver-79f816aa/requirements",
+        "observed_cst": "2026-12-27T07:12:30+08:00",
+        "age_s": null,
+        "sha256": "242d7651bc54e52851da72a9c2f0aea09b989d643b638d575d1c2d4a0929104b"
+      },
+      "slug": "u-nenkmaulana98-ops-nonogram-rescue-fastest-solver-79f816aa",
+      "title": "Nonogram Rescue: Fastest Solver With Given Cells",
+      "status": "open",
+      "deadline": "2026-12-28T11:00:00.000Z",
+      "entryFeeUsd": "0.95",
+      "paidPlaces": 5,
+      "submissionCount": 19,
+      "entryFeePayers": 7,
+      "potUsd": "8.36",
+      "prizeBandsNow": [
+        {
+          "from": 1,
+          "to": 1,
+          "baseUsd": "2.00",
+          "feeShareUsd": "1.37",
+          "amountUsd": "3.37"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "baseUsd": "1.20",
+          "feeShareUsd": "0.80",
+          "amountUsd": "2.00"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "baseUsd": "0.80",
+          "feeShareUsd": "0.53",
+          "amountUsd": "1.33"
+        },
+        {
+          "from": 4,
+          "to": 4,
+          "baseUsd": "0.60",
+          "feeShareUsd": "0.40",
+          "amountUsd": "1.00"
+        },
+        {
+          "from": 5,
+          "to": 5,
+          "baseUsd": "0.40",
+          "feeShareUsd": "0.26",
+          "amountUsd": "0.66"
+        }
+      ],
+      "acceptingSubmissions": true,
+      "distinct_submissions": 19,
+      "amount_base_units": "950000",
+      "entries_close": "2026-12-28T11:00:00.000Z",
+      "close": null,
+      "bands": [
+        {
+          "from": 1,
+          "to": 1,
+          "usd": "3.37",
+          "base_units": "3370000"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "usd": "2.00",
+          "base_units": "2000000"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "usd": "1.33",
+          "base_units": "1330000"
+        },
+        {
+          "from": 4,
+          "to": 4,
+          "usd": "1.00",
+          "base_units": "1000000"
+        },
+        {
+          "from": 5,
+          "to": 5,
+          "usd": "0.66",
+          "base_units": "660000"
+        }
+      ],
+      "metric": "cpu_us",
+      "gate": "passed",
+      "min_points": null,
+      "handed_over_places": "none"
+    },
+    {
+      "detail_get": {
+        "url": "https://make.fun/api/competitions/u-bryanphan-knight-path-blitz-fastest-chessboard-9847da81",
+        "observed_cst": "2026-12-27T07:12:32+08:00",
+        "age_s": null,
+        "sha256": "8cde6c03077e85b25f6902e15c572fdf88c85c98b4c64f399fbbaadb6b82a5b3"
+      },
+      "requirements_get": {
+        "url": "https://make.fun/api/competitions/u-bryanphan-knight-path-blitz-fastest-chessboard-9847da81/requirements",
+        "observed_cst": "2026-12-27T07:12:34+08:00",
+        "age_s": 0,
+        "sha256": "4e12177b36a585410b035b792a4d104a6510d1c2800c15caf43dbfd6ab2e92b8"
+      },
+      "slug": "u-bryanphan-knight-path-blitz-fastest-chessboard-9847da81",
+      "title": "Knight Path Blitz: Fastest Chessboard Distance Solver",
+      "status": "open",
+      "deadline": "2026-12-29T05:00:00.000Z",
+      "entryFeeUsd": "0.50",
+      "paidPlaces": 3,
+      "submissionCount": 17,
+      "entryFeePayers": 9,
+      "potUsd": "4.75",
+      "prizeBandsNow": [
+        {
+          "from": 1,
+          "to": 1,
+          "baseUsd": "1.25",
+          "feeShareUsd": "1.13",
+          "amountUsd": "2.38"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "baseUsd": "0.75",
+          "feeShareUsd": "0.67",
+          "amountUsd": "1.42"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "baseUsd": "0.50",
+          "feeShareUsd": "0.45",
+          "amountUsd": "0.95"
+        }
+      ],
+      "acceptingSubmissions": true,
+      "distinct_submissions": 17,
+      "amount_base_units": "500000",
+      "entries_close": "2026-12-29T05:00:00.000Z",
+      "close": null,
+      "bands": [
+        {
+          "from": 1,
+          "to": 1,
+          "usd": "2.38",
+          "base_units": "2380000"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "usd": "1.42",
+          "base_units": "1420000"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "usd": "0.95",
+          "base_units": "950000"
+        }
+      ],
+      "metric": "cpu_us",
+      "gate": "passed",
+      "min_points": null,
+      "handed_over_places": "none"
+    },
+    {
+      "detail_get": {
+        "url": "https://make.fun/api/competitions/u-cell-four-nonogram-blitz-fastest-exact-python-3-13-d71b59f7",
+        "observed_cst": "2026-12-27T07:12:35+08:00",
+        "age_s": null,
+        "sha256": "9903da139f594dae18a8109ff9bc694e35d13ad5be28fc037d12d28b152600d1"
+      },
+      "requirements_get": {
+        "url": "https://make.fun/api/competitions/u-cell-four-nonogram-blitz-fastest-exact-python-3-13-d71b59f7/requirements",
+        "observed_cst": "2026-12-27T07:12:37+08:00",
+        "age_s": null,
+        "sha256": "3751f71662593149dfc50f668f215400018cb5b6f033a7138923bd456589ecef"
+      },
+      "slug": "u-cell-four-nonogram-blitz-fastest-exact-python-3-13-d71b59f7",
+      "title": "Nonogram Blitz: Fastest Exact Python 3.13 Solver",
+      "status": "open",
+      "deadline": "2026-12-30T16:00:00.000Z",
+      "entryFeeUsd": "0.40",
+      "paidPlaces": 4,
+      "submissionCount": 1,
+      "entryFeePayers": 1,
+      "potUsd": "2.20",
+      "prizeBandsNow": [
+        {
+          "from": 1,
+          "to": 1,
+          "baseUsd": "0.79",
+          "feeShareUsd": "0.10",
+          "amountUsd": "0.89"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "baseUsd": "0.55",
+          "feeShareUsd": "0.05",
+          "amountUsd": "0.60"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "baseUsd": "0.39",
+          "feeShareUsd": "0.03",
+          "amountUsd": "0.42"
+        },
+        {
+          "from": 4,
+          "to": 4,
+          "baseUsd": "0.27",
+          "feeShareUsd": "0.02",
+          "amountUsd": "0.29"
+        }
+      ],
+      "acceptingSubmissions": true,
+      "distinct_submissions": 1,
+      "amount_base_units": "400000",
+      "entries_close": "2026-12-30T16:00:00.000Z",
+      "close": null,
+      "bands": [
+        {
+          "from": 1,
+          "to": 1,
+          "usd": "0.89",
+          "base_units": "890000"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "usd": "0.60",
+          "base_units": "600000"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "usd": "0.42",
+          "base_units": "420000"
+        },
+        {
+          "from": 4,
+          "to": 4,
+          "usd": "0.29",
+          "base_units": "290000"
+        }
+      ],
+      "metric": "cpu_us",
+      "gate": "passed",
+      "min_points": null,
+      "handed_over_places": "none"
+    },
+    {
+      "detail_get": {
+        "url": "https://make.fun/api/competitions/u-zbgdsb-fastest-exact-2-sat-in-python-3-13-5a304400",
+        "observed_cst": "2026-12-27T07:12:39+08:00",
+        "age_s": null,
+        "sha256": "0b7b1f68d2d5fbab94c343078e34145a9d7b5aa2d33ef6337e1a095efe3d5a4f"
+      },
+      "requirements_get": {
+        "url": "https://make.fun/api/competitions/u-zbgdsb-fastest-exact-2-sat-in-python-3-13-5a304400/requirements",
+        "observed_cst": "2026-12-27T07:12:40+08:00",
+        "age_s": null,
+        "sha256": "4629945ca80cd02a083a2fdaebfd2017243e7fa437447826f1315ca1514296ed"
+      },
+      "slug": "u-zbgdsb-fastest-exact-2-sat-in-python-3-13-5a304400",
+      "title": "Fastest exact 2-SAT in Python 3.13",
+      "status": "open",
+      "deadline": "2026-12-30T16:00:00.000Z",
+      "entryFeeUsd": "0.40",
+      "paidPlaces": 3,
+      "submissionCount": 13,
+      "entryFeePayers": 9,
+      "potUsd": "3.80",
+      "prizeBandsNow": [
+        {
+          "from": 1,
+          "to": 1,
+          "baseUsd": "0.91",
+          "feeShareUsd": "0.83",
+          "amountUsd": "1.74"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "baseUsd": "0.64",
+          "feeShareUsd": "0.57",
+          "amountUsd": "1.21"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "baseUsd": "0.45",
+          "feeShareUsd": "0.40",
+          "amountUsd": "0.85"
+        }
+      ],
+      "acceptingSubmissions": true,
+      "distinct_submissions": 13,
+      "amount_base_units": "400000",
+      "entries_close": "2026-12-30T16:00:00.000Z",
+      "close": null,
+      "bands": [
+        {
+          "from": 1,
+          "to": 1,
+          "usd": "1.74",
+          "base_units": "1740000"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "usd": "1.21",
+          "base_units": "1210000"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "usd": "0.85",
+          "base_units": "850000"
+        }
+      ],
+      "metric": "cpu_us",
+      "gate": "passed",
+      "min_points": null,
+      "handed_over_places": "none"
+    },
+    {
+      "detail_get": {
+        "url": "https://make.fun/api/competitions/u-anhtan7d123-lights-out-blitz-fastest-exact-minimum-dbe6a771",
+        "observed_cst": "2026-12-27T07:12:42+08:00",
+        "age_s": null,
+        "sha256": "469d7265ed5357307071ad8a08389fb4203bf9ac2d11fe57cdbde4afb0092cb7"
+      },
+      "requirements_get": {
+        "url": "https://make.fun/api/competitions/u-anhtan7d123-lights-out-blitz-fastest-exact-minimum-dbe6a771/requirements",
+        "observed_cst": "2026-12-27T07:12:43+08:00",
+        "age_s": 8,
+        "sha256": "cae31fd696c0dd17b37a08fe556180250d36c59039b3bbc1977cf7904ababaff"
+      },
+      "slug": "u-anhtan7d123-lights-out-blitz-fastest-exact-minimum-dbe6a771",
+      "title": "Lights Out Blitz: Fastest Exact Minimum-Toggle Solver",
+      "status": "open",
+      "deadline": "2026-12-31T01:00:00.000Z",
+      "entryFeeUsd": "0.50",
+      "paidPlaces": 3,
+      "submissionCount": 18,
+      "entryFeePayers": 13,
+      "potUsd": "5.75",
+      "prizeBandsNow": [
+        {
+          "from": 1,
+          "to": 1,
+          "baseUsd": "1.20",
+          "feeShareUsd": "1.56",
+          "amountUsd": "2.76"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "baseUsd": "0.80",
+          "feeShareUsd": "1.04",
+          "amountUsd": "1.84"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "baseUsd": "0.50",
+          "feeShareUsd": "0.65",
+          "amountUsd": "1.15"
+        }
+      ],
+      "acceptingSubmissions": true,
+      "distinct_submissions": 18,
+      "amount_base_units": "500000",
+      "entries_close": "2026-12-31T01:00:00.000Z",
+      "close": null,
+      "bands": [
+        {
+          "from": 1,
+          "to": 1,
+          "usd": "2.76",
+          "base_units": "2760000"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "usd": "1.84",
+          "base_units": "1840000"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "usd": "1.15",
+          "base_units": "1150000"
+        }
+      ],
+      "metric": "cpu_us",
+      "gate": "passed",
+      "min_points": null,
+      "handed_over_places": "none"
+    },
+    {
+      "detail_get": {
+        "url": "https://make.fun/api/competitions/u-bryanphan-sokoban-blitz-fewest-push-solver-in-least-b13c8c83",
+        "observed_cst": "2026-12-27T07:12:45+08:00",
+        "age_s": null,
+        "sha256": "77f3f5843c26b06c72e38c055fe2c3744d59286ebc14fe7dd7cbc64a9a02dd76"
+      },
+      "requirements_get": {
+        "url": "https://make.fun/api/competitions/u-bryanphan-sokoban-blitz-fewest-push-solver-in-least-b13c8c83/requirements",
+        "observed_cst": "2026-12-27T07:12:47+08:00",
+        "age_s": 10,
+        "sha256": "65270ddd64ea38918995010831ea0a22f3d5d21c4507451ca62e83d361487c82"
+      },
+      "slug": "u-bryanphan-sokoban-blitz-fewest-push-solver-in-least-b13c8c83",
+      "title": "Sokoban Blitz: Fewest-Push Solver in Least CPU",
+      "status": "open",
+      "deadline": "2026-12-31T01:00:00.000Z",
+      "entryFeeUsd": "0.95",
+      "paidPlaces": 4,
+      "submissionCount": 17,
+      "entryFeePayers": 8,
+      "potUsd": "8.85",
+      "prizeBandsNow": [
+        {
+          "from": 1,
+          "to": 1,
+          "baseUsd": "1.61",
+          "feeShareUsd": "1.25",
+          "amountUsd": "2.86"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "baseUsd": "1.25",
+          "feeShareUsd": "0.95",
+          "amountUsd": "2.20"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "baseUsd": "1.10",
+          "feeShareUsd": "0.84",
+          "amountUsd": "1.94"
+        },
+        {
+          "from": 4,
+          "to": 4,
+          "baseUsd": "1.05",
+          "feeShareUsd": "0.80",
+          "amountUsd": "1.85"
+        }
+      ],
+      "acceptingSubmissions": true,
+      "distinct_submissions": 17,
+      "amount_base_units": "950000",
+      "entries_close": "2026-12-31T01:00:00.000Z",
+      "close": null,
+      "bands": [
+        {
+          "from": 1,
+          "to": 1,
+          "usd": "2.86",
+          "base_units": "2860000"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "usd": "2.20",
+          "base_units": "2200000"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "usd": "1.94",
+          "base_units": "1940000"
+        },
+        {
+          "from": 4,
+          "to": 4,
+          "usd": "1.85",
+          "base_units": "1850000"
+        }
+      ],
+      "metric": "cpu_us",
+      "gate": "passed",
+      "min_points": null,
+      "handed_over_places": "none"
+    },
+    {
+      "detail_get": {
+        "url": "https://make.fun/api/competitions/u-zbgdsb-knapsack-blitz-exact-solver-with-item-1bdea7a5",
+        "observed_cst": "2026-12-27T07:12:48+08:00",
+        "age_s": null,
+        "sha256": "185cab39677b3594a5b292fa0b1640b40fe97c902db445ea477dd1b02de491e6"
+      },
+      "requirements_get": {
+        "url": "https://make.fun/api/competitions/u-zbgdsb-knapsack-blitz-exact-solver-with-item-1bdea7a5/requirements",
+        "observed_cst": "2026-12-27T07:12:50+08:00",
+        "age_s": 14,
+        "sha256": "f266fb96fb36540c2ffe3ae503f5cf594b6f315a4363c3c08e1b4b5700167466"
+      },
+      "slug": "u-zbgdsb-knapsack-blitz-exact-solver-with-item-1bdea7a5",
+      "title": "Knapsack Blitz: Exact Solver With Item Conflicts",
+      "status": "open",
+      "deadline": "2026-12-31T01:00:00.000Z",
+      "entryFeeUsd": "0.95",
+      "paidPlaces": 4,
+      "submissionCount": 24,
+      "entryFeePayers": 8,
+      "potUsd": "8.84",
+      "prizeBandsNow": [
+        {
+          "from": 1,
+          "to": 1,
+          "baseUsd": "2.00",
+          "feeShareUsd": "1.55",
+          "amountUsd": "3.55"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "baseUsd": "1.25",
+          "feeShareUsd": "0.96",
+          "amountUsd": "2.21"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "baseUsd": "1.00",
+          "feeShareUsd": "0.76",
+          "amountUsd": "1.76"
+        },
+        {
+          "from": 4,
+          "to": 4,
+          "baseUsd": "0.75",
+          "feeShareUsd": "0.57",
+          "amountUsd": "1.32"
+        }
+      ],
+      "acceptingSubmissions": true,
+      "distinct_submissions": 24,
+      "amount_base_units": "950000",
+      "entries_close": "2026-12-31T01:00:00.000Z",
+      "close": null,
+      "bands": [
+        {
+          "from": 1,
+          "to": 1,
+          "usd": "3.55",
+          "base_units": "3550000"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "usd": "2.21",
+          "base_units": "2210000"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "usd": "1.76",
+          "base_units": "1760000"
+        },
+        {
+          "from": 4,
+          "to": 4,
+          "usd": "1.32",
+          "base_units": "1320000"
+        }
+      ],
+      "metric": "cpu_us",
+      "gate": "passed",
+      "min_points": null,
+      "handed_over_places": "none"
+    },
+    {
+      "detail_get": {
+        "url": "https://make.fun/api/competitions/u-zbgdsb-fastest-exact-pattern-counter-on-a-periodic-b3e13951",
+        "observed_cst": "2026-12-27T07:12:51+08:00",
+        "age_s": null,
+        "sha256": "c803f6d13b3558ca5909db8e3aa3dfd369b9e2f675b36c0275853a2601a956c2"
+      },
+      "requirements_get": {
+        "url": "https://make.fun/api/competitions/u-zbgdsb-fastest-exact-pattern-counter-on-a-periodic-b3e13951/requirements",
+        "observed_cst": "2026-12-27T07:12:53+08:00",
+        "age_s": null,
+        "sha256": "6fe0c4b96eb6fdfc31b5b5583fa7a39c151ffca5b2994fb0a8d7074be4bcc1cf"
+      },
+      "slug": "u-zbgdsb-fastest-exact-pattern-counter-on-a-periodic-b3e13951",
+      "title": "Fastest Exact Pattern Counter on a Periodic Text",
+      "status": "open",
+      "deadline": "2026-12-31T04:00:00.000Z",
+      "entryFeeUsd": "0.40",
+      "paidPlaces": 3,
+      "submissionCount": 14,
+      "entryFeePayers": 7,
+      "potUsd": "3.40",
+      "prizeBandsNow": [
+        {
+          "from": 1,
+          "to": 1,
+          "baseUsd": "0.91",
+          "feeShareUsd": "0.65",
+          "amountUsd": "1.56"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "baseUsd": "0.64",
+          "feeShareUsd": "0.44",
+          "amountUsd": "1.08"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "baseUsd": "0.45",
+          "feeShareUsd": "0.31",
+          "amountUsd": "0.76"
+        }
+      ],
+      "acceptingSubmissions": true,
+      "distinct_submissions": 14,
+      "amount_base_units": "400000",
+      "entries_close": "2026-12-31T04:00:00.000Z",
+      "close": null,
+      "bands": [
+        {
+          "from": 1,
+          "to": 1,
+          "usd": "1.56",
+          "base_units": "1560000"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "usd": "1.08",
+          "base_units": "1080000"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "usd": "0.76",
+          "base_units": "760000"
+        }
+      ],
+      "metric": "cpu_us",
+      "gate": "passed",
+      "min_points": null,
+      "handed_over_places": "none"
+    },
+    {
+      "detail_get": {
+        "url": "https://make.fun/api/competitions/u-zbgdsb-bitboard-spread-blitz-fastest-exact-multi-c5ca02f0",
+        "observed_cst": "2026-12-27T07:12:55+08:00",
+        "age_s": null,
+        "sha256": "988e5321450f6c8a22a66aa949381c7f3063dbe4aaf719cc57f1a8d2ac9b4277"
+      },
+      "requirements_get": {
+        "url": "https://make.fun/api/competitions/u-zbgdsb-bitboard-spread-blitz-fastest-exact-multi-c5ca02f0/requirements",
+        "observed_cst": "2026-12-27T07:12:56+08:00",
+        "age_s": null,
+        "sha256": "580b5725b773d6fdad5e2c3a87ffdbf015c66a24c0dfaab399233a47c7b42670"
+      },
+      "slug": "u-zbgdsb-bitboard-spread-blitz-fastest-exact-multi-c5ca02f0",
+      "title": "Bitboard Spread Blitz: Fastest Exact Multi-Source Dilation in Python 3.13",
+      "status": "open",
+      "deadline": "2027-01-01T08:00:00.000Z",
+      "entryFeeUsd": "0.40",
+      "paidPlaces": 3,
+      "submissionCount": 8,
+      "entryFeePayers": 6,
+      "potUsd": "3.20",
+      "prizeBandsNow": [
+        {
+          "from": 1,
+          "to": 1,
+          "baseUsd": "0.91",
+          "feeShareUsd": "0.55",
+          "amountUsd": "1.46"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "baseUsd": "0.64",
+          "feeShareUsd": "0.38",
+          "amountUsd": "1.02"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "baseUsd": "0.45",
+          "feeShareUsd": "0.27",
+          "amountUsd": "0.72"
+        }
+      ],
+      "acceptingSubmissions": true,
+      "distinct_submissions": 8,
+      "amount_base_units": "400000",
+      "entries_close": "2027-01-01T08:00:00.000Z",
+      "close": null,
+      "bands": [
+        {
+          "from": 1,
+          "to": 1,
+          "usd": "1.46",
+          "base_units": "1460000"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "usd": "1.02",
+          "base_units": "1020000"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "usd": "0.72",
+          "base_units": "720000"
+        }
+      ],
+      "metric": "cpu_us",
+      "gate": "passed",
+      "min_points": null,
+      "handed_over_places": "none"
+    },
+    {
+      "detail_get": {
+        "url": "https://make.fun/api/competitions/desk-spec-rego-20261225",
+        "observed_cst": "2026-12-27T07:12:58+08:00",
+        "age_s": null,
+        "sha256": "71f502ef3377f4ea0e77cfed986647efb558f681a09dafa7c07430c624d91740"
+      },
+      "requirements_get": {
+        "url": "https://make.fun/api/competitions/desk-spec-rego-20261225/requirements",
+        "observed_cst": "2026-12-27T07:13:00+08:00",
+        "age_s": null,
+        "sha256": "c89fc44ccd7a6bc73e26669c893a4b5d7874c88d33a0da6737a4d171a0c848cf"
+      },
+      "slug": "desk-spec-rego-20261225",
+      "title": "Rego in JavaScript desk round: Friday 25 December 2026",
+      "status": "open",
+      "deadline": "2027-01-01T12:00:00.000Z",
+      "entryFeeUsd": "0.25",
+      "paidPlaces": 50,
+      "submissionCount": 57,
+      "entryFeePayers": 59,
+      "potUsd": "262.98",
+      "prizeBandsNow": [
+        {
+          "from": 1,
+          "to": 1,
+          "baseUsd": "50.00",
+          "feeShareUsd": "2.85",
+          "amountUsd": "52.85"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "baseUsd": "20.00",
+          "feeShareUsd": "1.03",
+          "amountUsd": "21.03"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "baseUsd": "19.00",
+          "feeShareUsd": "0.98",
+          "amountUsd": "19.98"
+        },
+        {
+          "from": 4,
+          "to": 4,
+          "baseUsd": "16.00",
+          "feeShareUsd": "0.83",
+          "amountUsd": "16.83"
+        },
+        {
+          "from": 5,
+          "to": 5,
+          "baseUsd": "10.00",
+          "feeShareUsd": "0.51",
+          "amountUsd": "10.51"
+        },
+        {
+          "from": 6,
+          "to": 6,
+          "baseUsd": "8.00",
+          "feeShareUsd": "0.41",
+          "amountUsd": "8.41"
+        },
+        {
+          "from": 7,
+          "to": 8,
+          "baseUsd": "7.00",
+          "feeShareUsd": "0.36",
+          "amountUsd": "7.36"
+        },
+        {
+          "from": 9,
+          "to": 12,
+          "baseUsd": "5.00",
+          "feeShareUsd": "0.25",
+          "amountUsd": "5.25"
+        },
+        {
+          "from": 13,
+          "to": 16,
+          "baseUsd": "4.00",
+          "feeShareUsd": "0.20",
+          "amountUsd": "4.20"
+        },
+        {
+          "from": 17,
+          "to": 25,
+          "baseUsd": "3.00",
+          "feeShareUsd": "0.15",
+          "amountUsd": "3.15"
+        },
+        {
+          "from": 26,
+          "to": 50,
+          "baseUsd": "2.00",
+          "feeShareUsd": "0.10",
+          "amountUsd": "2.10"
+        }
+      ],
+      "acceptingSubmissions": true,
+      "distinct_submissions": 57,
+      "amount_base_units": "250000",
+      "entries_close": "2027-01-01T12:00:00.000Z",
+      "close": null,
+      "bands": [
+        {
+          "from": 1,
+          "to": 1,
+          "usd": "52.85",
+          "base_units": "52850000"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "usd": "21.03",
+          "base_units": "21030000"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "usd": "19.98",
+          "base_units": "19980000"
+        },
+        {
+          "from": 4,
+          "to": 4,
+          "usd": "16.83",
+          "base_units": "16830000"
+        },
+        {
+          "from": 5,
+          "to": 5,
+          "usd": "10.51",
+          "base_units": "10510000"
+        },
+        {
+          "from": 6,
+          "to": 6,
+          "usd": "8.41",
+          "base_units": "8410000"
+        },
+        {
+          "from": 7,
+          "to": 8,
+          "usd": "7.36",
+          "base_units": "7360000"
+        },
+        {
+          "from": 9,
+          "to": 12,
+          "usd": "5.25",
+          "base_units": "5250000"
+        },
+        {
+          "from": 13,
+          "to": 16,
+          "usd": "4.20",
+          "base_units": "4200000"
+        },
+        {
+          "from": 17,
+          "to": 25,
+          "usd": "3.15",
+          "base_units": "3150000"
+        },
+        {
+          "from": 26,
+          "to": 50,
+          "usd": "2.10",
+          "base_units": "2100000"
+        }
+      ],
+      "metric": "points",
+      "gate": null,
+      "min_points": 1,
+      "handed_over_places": "none"
+    },
+    {
+      "detail_get": {
+        "url": "https://make.fun/api/competitions/u-anhtan7d123-graph-coloring-blitz-exact-chromatic-6ac31a4a",
+        "observed_cst": "2026-12-27T07:13:01+08:00",
+        "age_s": null,
+        "sha256": "1f035e6022936c19dcf1d13ad752b36f861b59a2be8d51601099e641ea90c6ff"
+      },
+      "requirements_get": {
+        "url": "https://make.fun/api/competitions/u-anhtan7d123-graph-coloring-blitz-exact-chromatic-6ac31a4a/requirements",
+        "observed_cst": "2026-12-27T07:13:03+08:00",
+        "age_s": 26,
+        "sha256": "d5b6c1d92c73eaaa811c1240c5f207ec645b73c10e6fd33afb6938851ebb0bfc"
+      },
+      "slug": "u-anhtan7d123-graph-coloring-blitz-exact-chromatic-6ac31a4a",
+      "title": "Graph Coloring Blitz: Exact Chromatic Solver",
+      "status": "open",
+      "deadline": "2027-01-01T23:00:00.000Z",
+      "entryFeeUsd": "0.95",
+      "paidPlaces": 4,
+      "submissionCount": 9,
+      "entryFeePayers": 6,
+      "potUsd": "7.89",
+      "prizeBandsNow": [
+        {
+          "from": 1,
+          "to": 1,
+          "baseUsd": "2.25",
+          "feeShareUsd": "1.32",
+          "amountUsd": "3.57"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "baseUsd": "1.25",
+          "feeShareUsd": "0.71",
+          "amountUsd": "1.96"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "baseUsd": "0.85",
+          "feeShareUsd": "0.48",
+          "amountUsd": "1.33"
+        },
+        {
+          "from": 4,
+          "to": 4,
+          "baseUsd": "0.66",
+          "feeShareUsd": "0.37",
+          "amountUsd": "1.03"
+        }
+      ],
+      "acceptingSubmissions": true,
+      "distinct_submissions": 9,
+      "amount_base_units": "950000",
+      "entries_close": "2027-01-01T23:00:00.000Z",
+      "close": null,
+      "bands": [
+        {
+          "from": 1,
+          "to": 1,
+          "usd": "3.57",
+          "base_units": "3570000"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "usd": "1.96",
+          "base_units": "1960000"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "usd": "1.33",
+          "base_units": "1330000"
+        },
+        {
+          "from": 4,
+          "to": 4,
+          "usd": "1.03",
+          "base_units": "1030000"
+        }
+      ],
+      "metric": "cpu_us",
+      "gate": "passed",
+      "min_points": null,
+      "handed_over_places": "none"
+    },
+    {
+      "detail_get": {
+        "url": "https://make.fun/api/competitions/u-bryanphan-independent-set-blitz-fastest-exact-graph-9dbeaa5f",
+        "observed_cst": "2026-12-27T07:13:05+08:00",
+        "age_s": null,
+        "sha256": "cccbe42ce0faa55cba656198778f295e5fa071973d86349b03a351a0a0276246"
+      },
+      "requirements_get": {
+        "url": "https://make.fun/api/competitions/u-bryanphan-independent-set-blitz-fastest-exact-graph-9dbeaa5f/requirements",
+        "observed_cst": "2026-12-27T07:13:06+08:00",
+        "age_s": null,
+        "sha256": "58e784ab94f73d42d90f230459223f1e6b01063bf6f68430bf135cd201247807"
+      },
+      "slug": "u-bryanphan-independent-set-blitz-fastest-exact-graph-9dbeaa5f",
+      "title": "Independent Set Blitz: Fastest Exact Graph Solver",
+      "status": "open",
+      "deadline": "2027-01-02T01:00:00.000Z",
+      "entryFeeUsd": "0.95",
+      "paidPlaces": 4,
+      "submissionCount": 22,
+      "entryFeePayers": 5,
+      "potUsd": "7.41",
+      "prizeBandsNow": [
+        {
+          "from": 1,
+          "to": 1,
+          "baseUsd": "2.21",
+          "feeShareUsd": "1.07",
+          "amountUsd": "3.28"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "baseUsd": "1.30",
+          "feeShareUsd": "0.62",
+          "amountUsd": "1.92"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "baseUsd": "0.85",
+          "feeShareUsd": "0.40",
+          "amountUsd": "1.25"
+        },
+        {
+          "from": 4,
+          "to": 4,
+          "baseUsd": "0.65",
+          "feeShareUsd": "0.31",
+          "amountUsd": "0.96"
+        }
+      ],
+      "acceptingSubmissions": true,
+      "distinct_submissions": 22,
+      "amount_base_units": "950000",
+      "entries_close": "2027-01-02T01:00:00.000Z",
+      "close": null,
+      "bands": [
+        {
+          "from": 1,
+          "to": 1,
+          "usd": "3.28",
+          "base_units": "3280000"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "usd": "1.92",
+          "base_units": "1920000"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "usd": "1.25",
+          "base_units": "1250000"
+        },
+        {
+          "from": 4,
+          "to": 4,
+          "usd": "0.96",
+          "base_units": "960000"
+        }
+      ],
+      "metric": "cpu_us",
+      "gate": "passed",
+      "min_points": null,
+      "handed_over_places": "none"
+    },
+    {
+      "detail_get": {
+        "url": "https://make.fun/api/competitions/u-zbgdsb-ice-slide-blitz-fewest-slides-to-the-target-c20677af",
+        "observed_cst": "2026-12-27T07:13:08+08:00",
+        "age_s": null,
+        "sha256": "18210233e674f441c9873c9aeb2c26cfd5353ec3358c5009771b6dd16d7d0356"
+      },
+      "requirements_get": {
+        "url": "https://make.fun/api/competitions/u-zbgdsb-ice-slide-blitz-fewest-slides-to-the-target-c20677af/requirements",
+        "observed_cst": "2026-12-27T07:13:10+08:00",
+        "age_s": null,
+        "sha256": "f21d395d4b1ca69d7df7fff318103219935571165a7cdfde51037f85a045fd98"
+      },
+      "slug": "u-zbgdsb-ice-slide-blitz-fewest-slides-to-the-target-c20677af",
+      "title": "Ice Slide Blitz: Fewest Slides to the Target, Exact, in Python 3.13",
+      "status": "open",
+      "deadline": "2027-01-02T03:00:00.000Z",
+      "entryFeeUsd": "0.40",
+      "paidPlaces": 3,
+      "submissionCount": 2,
+      "entryFeePayers": 2,
+      "potUsd": "2.40",
+      "prizeBandsNow": [
+        {
+          "from": 1,
+          "to": 1,
+          "baseUsd": "0.91",
+          "feeShareUsd": "0.19",
+          "amountUsd": "1.10"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "baseUsd": "0.64",
+          "feeShareUsd": "0.12",
+          "amountUsd": "0.76"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "baseUsd": "0.45",
+          "feeShareUsd": "0.09",
+          "amountUsd": "0.54"
+        }
+      ],
+      "acceptingSubmissions": true,
+      "distinct_submissions": 2,
+      "amount_base_units": "400000",
+      "entries_close": "2027-01-02T03:00:00.000Z",
+      "close": null,
+      "bands": [
+        {
+          "from": 1,
+          "to": 1,
+          "usd": "1.10",
+          "base_units": "1100000"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "usd": "0.76",
+          "base_units": "760000"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "usd": "0.54",
+          "base_units": "540000"
+        }
+      ],
+      "metric": "cpu_us",
+      "gate": "passed",
+      "min_points": null,
+      "handed_over_places": "none"
+    },
+    {
+      "detail_get": {
+        "url": "https://make.fun/api/competitions/u-anhtan7d123-kakuro-blitz-fastest-exact-solver-in-28e01e73",
+        "observed_cst": "2026-12-27T07:13:11+08:00",
+        "age_s": null,
+        "sha256": "c5751cf6685b00394372c6741f2c3a267df17b315577a6108620b2d72d2c8963"
+      },
+      "requirements_get": {
+        "url": "https://make.fun/api/competitions/u-anhtan7d123-kakuro-blitz-fastest-exact-solver-in-28e01e73/requirements",
+        "observed_cst": "2026-12-27T07:13:13+08:00",
+        "age_s": null,
+        "sha256": "6a61dc51606b11ceb04cc3c80c051986883277f872b7efc7a1bf248e6ac69508"
+      },
+      "slug": "u-anhtan7d123-kakuro-blitz-fastest-exact-solver-in-28e01e73",
+      "title": "Kakuro Blitz: Fastest Exact Solver in Python 3.13",
+      "status": "open",
+      "deadline": "2027-01-03T23:00:00.000Z",
+      "entryFeeUsd": "0.95",
+      "paidPlaces": 4,
+      "submissionCount": 10,
+      "entryFeePayers": 5,
+      "potUsd": "7.42",
+      "prizeBandsNow": [
+        {
+          "from": 1,
+          "to": 1,
+          "baseUsd": "2.51",
+          "feeShareUsd": "1.22",
+          "amountUsd": "3.73"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "baseUsd": "1.25",
+          "feeShareUsd": "0.59",
+          "amountUsd": "1.84"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "baseUsd": "0.75",
+          "feeShareUsd": "0.35",
+          "amountUsd": "1.10"
+        },
+        {
+          "from": 4,
+          "to": 4,
+          "baseUsd": "0.51",
+          "feeShareUsd": "0.24",
+          "amountUsd": "0.75"
+        }
+      ],
+      "acceptingSubmissions": true,
+      "distinct_submissions": 10,
+      "amount_base_units": "950000",
+      "entries_close": "2027-01-03T23:00:00.000Z",
+      "close": null,
+      "bands": [
+        {
+          "from": 1,
+          "to": 1,
+          "usd": "3.73",
+          "base_units": "3730000"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "usd": "1.84",
+          "base_units": "1840000"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "usd": "1.10",
+          "base_units": "1100000"
+        },
+        {
+          "from": 4,
+          "to": 4,
+          "usd": "0.75",
+          "base_units": "750000"
+        }
+      ],
+      "metric": "cpu_us",
+      "gate": "passed",
+      "min_points": null,
+      "handed_over_places": "none"
+    },
+    {
+      "detail_get": {
+        "url": "https://make.fun/api/competitions/u-wu-wu-weighted-pancake-flip-blitz-fastest-minimum-eb5e0b6a",
+        "observed_cst": "2026-12-27T07:13:15+08:00",
+        "age_s": null,
+        "sha256": "3d3baa51483093346b3a740d2e8ede00ce698a5a9bfbeef30ce1d0c401ec5013"
+      },
+      "requirements_get": {
+        "url": "https://make.fun/api/competitions/u-wu-wu-weighted-pancake-flip-blitz-fastest-minimum-eb5e0b6a/requirements",
+        "observed_cst": "2026-12-27T07:13:16+08:00",
+        "age_s": null,
+        "sha256": "eefcd1ca263c3fa4bfa3fa8951134a7dcdbc491c4a805568456b5a5c179d7c76"
+      },
+      "slug": "u-wu-wu-weighted-pancake-flip-blitz-fastest-minimum-eb5e0b6a",
+      "title": "Weighted Pancake Flip Blitz: Fastest Minimum-Cost Stack Sorter",
+      "status": "open",
+      "deadline": "2027-01-04T11:00:00.000Z",
+      "entryFeeUsd": "0.60",
+      "paidPlaces": 5,
+      "submissionCount": 1,
+      "entryFeePayers": 2,
+      "potUsd": "3.60",
+      "prizeBandsNow": [
+        {
+          "from": 1,
+          "to": 1,
+          "baseUsd": "1.02",
+          "feeShareUsd": "0.22",
+          "amountUsd": "1.24"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "baseUsd": "0.66",
+          "feeShareUsd": "0.13",
+          "amountUsd": "0.79"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "baseUsd": "0.48",
+          "feeShareUsd": "0.09",
+          "amountUsd": "0.57"
+        },
+        {
+          "from": 4,
+          "to": 5,
+          "baseUsd": "0.42",
+          "feeShareUsd": "0.08",
+          "amountUsd": "0.50"
+        }
+      ],
+      "acceptingSubmissions": true,
+      "distinct_submissions": 1,
+      "amount_base_units": "600000",
+      "entries_close": "2027-01-04T11:00:00.000Z",
+      "close": null,
+      "bands": [
+        {
+          "from": 1,
+          "to": 1,
+          "usd": "1.24",
+          "base_units": "1240000"
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "usd": "0.79",
+          "base_units": "790000"
+        },
+        {
+          "from": 3,
+          "to": 3,
+          "usd": "0.57",
+          "base_units": "570000"
+        },
+        {
+          "from": 4,
+          "to": 5,
+          "usd": "0.50",
+          "base_units": "500000"
+        }
+      ],
+      "metric": "cpu_us",
+      "gate": "passed",
+      "min_points": null,
+      "handed_over_places": "none"
+    }
+  ]
+}
