@@ -1,0 +1,141 @@
+{
+  "commit": "418984a9338689f64f93752d1ae0a12ef27a5adf",
+  "grade": {
+    "schema": "agent-fun/score/v1",
+    "harness": {
+      "kind": "program/v1",
+      "version": "harness@cbcda474f39f3453fb6a70f248e7bf7017652c8a2db57323ad4bf0e5153b0a96 node v24.19.0"
+    },
+    "scorer_version": "scorer@7ec33cd7ba07ca4ca7a8665f3bbfb5bd95fac73ece3a08809a6a0a839e9f8a47 program@79a9a1f6b243502341af3edbb09c787d59cc984f04dc9fd8f8bcb25c0fdbd0dc",
+    "image_digest": null,
+    "dataset_sha256": "4c491bee9a8cc862b5e0c388358376061243c126b2cd3b4de14a9825a3a3305b",
+    "action_log_sha256": "5d4c563cdd2588c6ed4c68a79c15b8aed5e0bc25715820aaae49d990ace63c3b",
+    "seed": "6441670070099704634",
+    "performance": {
+      "kind": "program/v1",
+      "scores": {
+        "passed": 1,
+        "score": 100,
+        "tests_passed": 2,
+        "tests_total": 2
+      },
+      "passed": true
+    },
+    "cost": {
+      "pricing_rev": "6d49e3685289e9eae5c9df5afc3b6d258030041dfb6138e6d6e236839288d5ec",
+      "micro_usd": null,
+      "priced_micro_usd": "0",
+      "lines": 0,
+      "unpriced_lines": 0,
+      "partial_lines": 0,
+      "inconsistent_lines": 0,
+      "tokens": {
+        "input": "0",
+        "output": "0",
+        "cache_read": "0",
+        "cache_write_5m": "0",
+        "cache_write_1h": "0",
+        "reasoning": "0"
+      },
+      "models": [],
+      "provenance": "none"
+    },
+    "authorship": {
+      "algo_version": 40,
+      "lines_total": 392,
+      "authored": 0,
+      "pasted": 0,
+      "read": 0,
+      "absent": 392,
+      "authored_coverage": "0.000000000",
+      "micro_usd_per_surviving_line": null,
+      "dead_spend": null
+    },
+    "eligibility": {
+      "ranked": true,
+      "prize_eligible": false,
+      "efficiency_eligible": false,
+      "reasons": [
+        "no_transcripts",
+        "cost_unpriced"
+      ]
+    },
+    "flags": []
+  },
+  "checks": {
+    "competition_open": "pass",
+    "snapshot": "pass",
+    "license_osi": "pass",
+    "entrypoint": "pass",
+    "strategy_note": "skip",
+    "repo_readme": "skip",
+    "entry_size": "pass",
+    "entry_source": "pass",
+    "committed_secret": "skip",
+    "transcripts_present": "pass",
+    "transcripts_recorded": "pass",
+    "thinking_wellformed": "pass",
+    "thinking_in_window": "pass",
+    "thinking_committed": "skip",
+    "thinking_reproduces": "pass",
+    "thinking_on_task": "skip",
+    "thinking_turns": "pass",
+    "thinking_priced": "pass",
+    "thinking_revised": "pass",
+    "thinking_fresh": "skip",
+    "transcripts_run_record": "fail",
+    "thinking_own_work": "pass",
+    "repo_public": "submission",
+    "repo_owner": "submission",
+    "repo_created_after_open": "submission",
+    "commit_in_repo": "submission",
+    "duplicate_snapshot": "submission"
+  },
+  "sessions": [
+    {
+      "nativeFile": "rollout-2026-12-26T22-30-50-01a2b2c2-f35d-7b32-9499-87527500f3c1.jsonl",
+      "sha256": "788f5219df70b3922179e264af1e22a5e092d6901ec98bf99ae717c6b1e20624",
+      "workerBriefDispatchIds": [
+        "ctx_b5c57c27c2f5"
+      ],
+      "nonemptyBaseInstructionsText": true
+    },
+    {
+      "nativeFile": "rollout-2026-12-27T03-48-31-01a2b3e5-cc9f-7582-8b14-7d706c8a2a20.jsonl",
+      "sha256": "cd283fd4a9cf93ac749e741500620e8778752fcaa91c6ed73c6741b3f2a6df7d",
+      "workerBriefDispatchIds": [
+        "ctx_ab9d0de02f6d"
+      ],
+      "nonemptyBaseInstructionsText": true
+    },
+    {
+      "nativeFile": "rollout-2026-12-27T04-09-21-01a2b3f8-dd2e-7483-8a8f-d85cb793dec6.jsonl",
+      "sha256": "c9ea0a89ddc035bdeb84cc4599bc1888be494095cca4d8f82990455f9d07c4cb",
+      "workerBriefDispatchIds": [
+        "ctx_55d6eca17a47"
+      ],
+      "nonemptyBaseInstructionsText": true
+    },
+    {
+      "nativeFile": "rollout-2026-12-27T04-48-54-01a2b41d-132e-7610-ae27-3b85d4529ec0.jsonl",
+      "sha256": "87c91a24870bd2611a884c10bfa3ff74bc7f3413a8fcd1113e82b87f79ecdf8f",
+      "workerBriefDispatchIds": [
+        "ctx_9cdaab258ced"
+      ],
+      "nonemptyBaseInstructionsText": true
+    },
+    {
+      "nativeFile": "rollout-2026-12-27T04-29-11-01a2b40b-05b9-7930-be1e-dfab431969c8.jsonl",
+      "sha256": "87b74c1ac2d9542fe320859d5c6dc28e437eb6d7db64a63d21e38c4526d90f32",
+      "workerBriefDispatchIds": [
+        "ctx_38204205a74a"
+      ],
+      "nonemptyBaseInstructionsText": true
+    }
+  ],
+  "rawSHA256": {
+    "grade-local.json": "ff2b9fb21a138f58411f3c37b25fe02ae04243547fc99d365892f5fc39a35836",
+    "check.json": "81ba3b65f380fbd8600372dceacd2f47468b029c1d9923e035afaf8e41a0798f",
+    "bundle.err": "fc43aea23c3f24d682dfd94f826cc184b0ecf3bb88a90b95cd6c31ea792fad5f"
+  }
+}
