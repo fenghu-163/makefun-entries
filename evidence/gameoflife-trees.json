@@ -1,0 +1,8 @@
+{
+  "folder": "gameoflife-astra-20261226/entry",
+  "pin": "418984a9338689f64f93752d1ae0a12ef27a5adf",
+  "head": "418984a9338689f64f93752d1ae0a12ef27a5adf",
+  "changes": "",
+  "pinnedTree": "100644 blob e95760bd46f33a2b55654adc010985414955f8cd    1081\tLICENSE\n100644 blob 59fb5bd79ef7aaadf4316000368cc0e39449d418    7584\tmain.py\n100644 blob ab41bc2340bbef67d3c33d8f721f9a066865f6de    8676\tverify.py",
+  "headTree": "100644 blob e95760bd46f33a2b55654adc010985414955f8cd    1081\tLICENSE\n100644 blob 59fb5bd79ef7aaadf4316000368cc0e39449d418    7584\tmain.py\n100644 blob ab41bc2340bbef67d3c33d8f721f9a066865f6de    8676\tverify.py"
+}

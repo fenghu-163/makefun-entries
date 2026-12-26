@@ -1,0 +1,8 @@
+{
+  "folder": "weightedtile-build-20261227/entry",
+  "pin": "1ef7615ae10a02eae17c5dafa1261fd01428e729",
+  "head": "47cad9d05266459307f7129f375402f398dbde55",
+  "changes": "6\t17\tmain.py",
+  "pinnedTree": "100644 blob e80f5593912959b7b8c28a42f2fab0cc0227b3e0    1083\tLICENSE\n100644 blob ca94d5e9dfb47aa0100936d4b90f12ff725023b4    4056\tmain.py",
+  "headTree": "100644 blob e80f5593912959b7b8c28a42f2fab0cc0227b3e0    1083\tLICENSE\n100644 blob cdef22c03feae651ec2517a083b3aabe46f9f2ed    3698\tmain.py"
+}

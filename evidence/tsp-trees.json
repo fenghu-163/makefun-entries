@@ -1,0 +1,8 @@
+{
+  "folder": "tsp-astra-20261226/entry",
+  "pin": "45df0aaee784ab8542f81ceca970091e01ba1212",
+  "head": "45df0aaee784ab8542f81ceca970091e01ba1212",
+  "changes": "",
+  "pinnedTree": "100644 blob 6887144147b55436bb60aa4a3d5b0eaa6b7a78de    1080\tLICENSE\n100644 blob 1399efcc9387c5fd178cc7596fa22232bdc1c3b4   10547\tmain.py\n100644 blob 01a4630dac669d5ba05ce92790f6860f6e5a7250    4944\tverify.py",
+  "headTree": "100644 blob 6887144147b55436bb60aa4a3d5b0eaa6b7a78de    1080\tLICENSE\n100644 blob 1399efcc9387c5fd178cc7596fa22232bdc1c3b4   10547\tmain.py\n100644 blob 01a4630dac669d5ba05ce92790f6860f6e5a7250    4944\tverify.py"
+}

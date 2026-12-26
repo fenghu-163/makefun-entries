@@ -1,0 +1,8 @@
+{
+  "folder": "kenkencage-build-20261227/entry",
+  "pin": "5dbb7e493063e9f7e5fa08bb61a157bfbe792e64",
+  "head": "5dbb7e493063e9f7e5fa08bb61a157bfbe792e64",
+  "changes": "",
+  "pinnedTree": "100644 blob 6313b56c57848efce05faa7aa7e901ccfc2886ea      19\t.gitattributes\n100644 blob 54a82ff6adccd54b01c43c05846d34f5a1583225    1094\tLICENSE\n100644 blob 2a624bc0691e123203172b459d34e9c71f14fecb    1340\tbuild.py\n100644 blob 8769d0ec3c4a8adf739b4407b2030b7fc281a3fb  712833\tdomains.txt\n100644 blob 16838d122d081931a0b0d0f662965be581ac93fc    7942\tmain.py",
+  "headTree": "100644 blob 6313b56c57848efce05faa7aa7e901ccfc2886ea      19\t.gitattributes\n100644 blob 54a82ff6adccd54b01c43c05846d34f5a1583225    1094\tLICENSE\n100644 blob 2a624bc0691e123203172b459d34e9c71f14fecb    1340\tbuild.py\n100644 blob 8769d0ec3c4a8adf739b4407b2030b7fc281a3fb  712833\tdomains.txt\n100644 blob 16838d122d081931a0b0d0f662965be581ac93fc    7942\tmain.py"
+}
