@@ -18,7 +18,7 @@ def corridor(board, p, s, g, prune):
         live = int(board[::-1].translate(OPEN), 16)
         bias = int.from_bytes(b"\x66" * ((size + 1) // 2), "big")
         shift = 4 * p
-        for _ in range(4):
+        for _ in range(3):
             side = (live >> 4) + (live << 4)
             wide = (live >> 8) + (live << 8)
             total = ((side >> (2*shift)) + (side << (2*shift)) +
