@@ -1,0 +1,48 @@
+{
+  "pages": [
+    {
+      "url": "https://make.fun/api/competitions?status=open&limit=100",
+      "observed_cst": "2026-12-27T18:26:35+08:00",
+      "age_s": 13,
+      "sha256": "2cee062b697338e615d2fb82e364ffe214452f27c20befece9b9502028e32d7f",
+      "count": 100,
+      "next_cursor": "WyIwMWEyYWExYi02Mzg3LTcyMDktYWY1My0xNzQxYjI3ZDg2MDIiXQ"
+    },
+    {
+      "url": "https://make.fun/api/competitions?status=open&limit=100&cursor=WyIwMWEyYWExYi02Mzg3LTcyMDktYWY1My0xNzQxYjI3ZDg2MDIiXQ",
+      "observed_cst": "2026-12-27T18:26:38+08:00",
+      "age_s": 13,
+      "sha256": "43cd3f9b0e6d1fb1dd1b9c496bd57d223c1cd0658fdc90cf02421e8fe2daa2b8",
+      "count": 92,
+      "next_cursor": null
+    }
+  ],
+  "open": 192,
+  "scope": 95,
+  "additional": [
+    {
+      "slug": "u-anhtan7d123-15-puzzle-blitz-fastest-exact-shortest-3d794cc0",
+      "fee": "1.75",
+      "close_cst": "2027-01-06T07:00:00+08:00",
+      "first": "4.13",
+      "payers": 0,
+      "submissions": 0,
+      "prior": 0
+    }
+  ],
+  "absent": [],
+  "changes": [
+    {
+      "id": "226-1200",
+      "first": "37.56",
+      "payers": 101,
+      "submissions": 319
+    },
+    {
+      "id": "f734cedb",
+      "first": "4.07",
+      "payers": 16,
+      "submissions": 33
+    }
+  ]
+}

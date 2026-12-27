@@ -1,0 +1,25 @@
+{
+  "pages": [
+    {
+      "url": "https://make.fun/api/competitions?status=open&limit=100",
+      "observed_cst": "2026-12-27T18:19:10+08:00",
+      "age_s": 4,
+      "sha256": "3405ae911d767ed323f69bb29559be782740d0dbe3929db5eadb3abdbe33cb46",
+      "count": 100,
+      "next_cursor": "WyIwMWEyYWExYi02Mzg3LTcyMDktYWY1My0xNzQxYjI3ZDg2MDIiXQ"
+    },
+    {
+      "url": "https://make.fun/api/competitions?status=open&limit=100&cursor=WyIwMWEyYWExYi02Mzg3LTcyMDktYWY1My0xNzQxYjI3ZDg2MDIiXQ",
+      "observed_cst": "2026-12-27T18:19:12+08:00",
+      "age_s": 7,
+      "sha256": "6852c818191c6cb8f2dc12fcfe3487c8730754f815de2dce1ca2b1d929242c22",
+      "count": 91,
+      "next_cursor": null
+    }
+  ],
+  "start": "2026-12-27T18:19:09+08:00",
+  "total": 191,
+  "prior": "68ab7f0b23cf6965c1b331762a91346919702bcd",
+  "earlier": 83,
+  "missing": []
+}

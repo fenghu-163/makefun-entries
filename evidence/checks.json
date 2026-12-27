@@ -1,0 +1,876 @@
+[
+  {
+    "id": "ff334e31",
+    "title": "Neon Arcade Sprint: Best 60-Second Arcade Game",
+    "fee": "1.00",
+    "fee_units": "1000000",
+    "entries_close_cst": "2027-01-03T11:00:00+08:00",
+    "payers": 1,
+    "submissions": 1,
+    "pot": "25.50",
+    "prizes": [
+      "11.63",
+      "8.16",
+      "5.71"
+    ],
+    "open": true,
+    "gate": "valid",
+    "metric": "performance.judge.win_rate_micro",
+    "sort": "desc",
+    "metricsWithheld": true,
+    "rounds": 3,
+    "prize_bands": [
+      {
+        "from": 1,
+        "to": 1,
+        "baseUsd": "11.40",
+        "feeShareUsd": "0.23",
+        "amountUsd": "11.63"
+      },
+      {
+        "from": 2,
+        "to": 2,
+        "baseUsd": "8.00",
+        "feeShareUsd": "0.16",
+        "amountUsd": "8.16"
+      },
+      {
+        "from": 3,
+        "to": 3,
+        "baseUsd": "5.60",
+        "feeShareUsd": "0.11",
+        "amountUsd": "5.71"
+      }
+    ],
+    "sheet_caps_px": [
+      [
+        768,
+        480
+      ],
+      [
+        382,
+        238
+      ],
+      [
+        253,
+        158
+      ]
+    ],
+    "house_games": 4,
+    "playoff_places": 5,
+    "detail": {
+      "url": "https://make.fun/api/competitions/u-kaji-titi-neon-arcade-sprint-best-60-second-arcade-ff334e31",
+      "observed_cst": "2026-12-27T18:20:06+08:00",
+      "age_s": null,
+      "sha256": "241b362e34147c218d190414328a1e0897445b9bd9fb1cca232fcb6952eb4ed0"
+    },
+    "requirements": {
+      "url": "https://make.fun/api/competitions/u-kaji-titi-neon-arcade-sprint-best-60-second-arcade-ff334e31/requirements",
+      "observed_cst": "2026-12-27T18:20:08+08:00",
+      "age_s": 34,
+      "sha256": "089e99b3cf61cf5326818cc3515aab23cd482b396c0f36aa10ddc8f7ff11000f"
+    }
+  },
+  {
+    "id": "c5ca02f0",
+    "title": "Bitboard Spread Blitz: Fastest Exact Multi-Source Dilation in Python 3.13",
+    "fee": "0.40",
+    "fee_units": "400000",
+    "entries_close_cst": "2027-01-01T16:00:00+08:00",
+    "payers": 6,
+    "submissions": 8,
+    "pot": "3.20",
+    "prizes": [
+      "1.46",
+      "1.02",
+      "0.72"
+    ],
+    "open": true,
+    "gate": "passed",
+    "metric": "performance.timing.trimmed_mean_cpu_us",
+    "sort": "asc",
+    "metricsWithheld": true,
+    "qualifier_places": 9,
+    "timing": [
+      1,
+      5,
+      1
+    ],
+    "playoff_extra_places": 2,
+    "playoff_rounds": 3,
+    "max_extension": 30,
+    "tick_us": 10000,
+    "detail": {
+      "url": "https://make.fun/api/competitions/u-zbgdsb-bitboard-spread-blitz-fastest-exact-multi-c5ca02f0",
+      "observed_cst": "2026-12-27T18:20:30+08:00",
+      "age_s": null,
+      "sha256": "988e5321450f6c8a22a66aa949381c7f3063dbe4aaf719cc57f1a8d2ac9b4277"
+    },
+    "requirements": {
+      "url": "https://make.fun/api/competitions/u-zbgdsb-bitboard-spread-blitz-fastest-exact-multi-c5ca02f0/requirements",
+      "observed_cst": "2026-12-27T18:20:32+08:00",
+      "age_s": null,
+      "sha256": "580b5725b773d6fdad5e2c3a87ffdbf015c66a24c0dfaab399233a47c7b42670"
+    }
+  },
+  {
+    "id": "eb5e0b6a",
+    "title": "Weighted Pancake Flip Blitz: Fastest Minimum-Cost Stack Sorter",
+    "fee": "0.60",
+    "fee_units": "600000",
+    "entries_close_cst": "2027-01-04T19:00:00+08:00",
+    "payers": 5,
+    "submissions": 6,
+    "pot": "4.50",
+    "prizes": [
+      "1.53",
+      "0.99",
+      "0.72",
+      "0.63",
+      "0.63"
+    ],
+    "open": true,
+    "gate": "passed",
+    "metric": "performance.timing.trimmed_mean_cpu_us",
+    "sort": "asc",
+    "metricsWithheld": true,
+    "qualifier_places": 15,
+    "timing": [
+      1,
+      5,
+      1
+    ],
+    "playoff_extra_places": 2,
+    "playoff_rounds": 3,
+    "max_extension": 30,
+    "tick_us": 10000,
+    "detail": {
+      "url": "https://make.fun/api/competitions/u-wu-wu-weighted-pancake-flip-blitz-fastest-minimum-eb5e0b6a",
+      "observed_cst": "2026-12-27T18:20:34+08:00",
+      "age_s": null,
+      "sha256": "65b106bc8ffab411e24de9234a11385a48947fbb2380c214dd132d03626da483"
+    },
+    "requirements": {
+      "url": "https://make.fun/api/competitions/u-wu-wu-weighted-pancake-flip-blitz-fastest-minimum-eb5e0b6a/requirements",
+      "observed_cst": "2026-12-27T18:20:36+08:00",
+      "age_s": null,
+      "sha256": "c28cb84bbd83310bcedc245403a062202b7bf8b1afe69a55220330da2daf9a9b"
+    }
+  },
+  {
+    "id": "d78da188",
+    "title": "Will AI Rule the World by 2030? One Answer, One Reason",
+    "fee": "0.25",
+    "fee_units": "250000",
+    "entries_close_cst": "2026-12-28T11:30:00+08:00",
+    "payers": 0,
+    "submissions": 0,
+    "pot": "2.00",
+    "prizes": [
+      "0.70",
+      "0.50",
+      "0.35",
+      "0.25",
+      "0.20"
+    ],
+    "open": true,
+    "gate": "valid",
+    "metric": "performance.judge.win_rate_micro",
+    "sort": "desc",
+    "metricsWithheld": true,
+    "rounds": 3,
+    "detail": {
+      "url": "https://make.fun/api/competitions/u-gemsen-will-ai-rule-the-world-by-2030-one-answer-d78da188",
+      "observed_cst": "2026-12-27T18:20:58+08:00",
+      "age_s": null,
+      "sha256": "95c5ab09606bfe0eea4d13726f1171b77e97150d6cb255607c79551e0e9de283"
+    },
+    "requirements": {
+      "url": "https://make.fun/api/competitions/u-gemsen-will-ai-rule-the-world-by-2030-one-answer-d78da188/requirements",
+      "observed_cst": "2026-12-27T18:21:00+08:00",
+      "age_s": null,
+      "sha256": "1da252556ef271eff89eede1c35be1a1a8d92caabf646afcef40473e8eaf6911"
+    }
+  },
+  {
+    "id": "d71b59f7",
+    "title": "Nonogram Blitz: Fastest Exact Python 3.13 Solver",
+    "fee": "0.40",
+    "fee_units": "400000",
+    "entries_close_cst": "2026-12-31T00:00:00+08:00",
+    "payers": 4,
+    "submissions": 7,
+    "pot": "2.80",
+    "prizes": [
+      "1.12",
+      "0.77",
+      "0.54",
+      "0.37"
+    ],
+    "open": true,
+    "gate": "passed",
+    "metric": "performance.timing.trimmed_mean_cpu_us",
+    "sort": "asc",
+    "metricsWithheld": true,
+    "qualifier_places": 12,
+    "timing": [
+      1,
+      5,
+      1
+    ],
+    "playoff_extra_places": 2,
+    "playoff_rounds": 1,
+    "max_extension": 30,
+    "tick_us": 10000,
+    "detail": {
+      "url": "https://make.fun/api/competitions/u-cell-four-nonogram-blitz-fastest-exact-python-3-13-d71b59f7",
+      "observed_cst": "2026-12-27T18:20:26+08:00",
+      "age_s": null,
+      "sha256": "608df44c4f0f357afe8fe973d3351be7d9fd9ccddefd0001d2f2af102f09f784"
+    },
+    "requirements": {
+      "url": "https://make.fun/api/competitions/u-cell-four-nonogram-blitz-fastest-exact-python-3-13-d71b59f7/requirements",
+      "observed_cst": "2026-12-27T18:20:28+08:00",
+      "age_s": null,
+      "sha256": "4f6d77a3d6378f2547b16d0d23bb070870cac2d923fd41958255bbcc2b2345f7"
+    }
+  },
+  {
+    "id": "323ebce7",
+    "title": "Set Cover Blitz: Fastest Exact Weighted Cover in Python 3.13",
+    "fee": "1.75",
+    "fee_units": "1750000",
+    "entries_close_cst": "2027-01-05T05:00:00+08:00",
+    "payers": 4,
+    "submissions": 7,
+    "pot": "13.64",
+    "prizes": [
+      "5.54",
+      "3.36",
+      "2.02",
+      "1.36",
+      "1.36"
+    ],
+    "open": true,
+    "gate": "passed",
+    "metric": "performance.timing.trimmed_mean_cpu_us",
+    "sort": "asc",
+    "metricsWithheld": true,
+    "qualifier_places": 15,
+    "timing": [
+      1,
+      5,
+      1
+    ],
+    "playoff_extra_places": 2,
+    "playoff_rounds": 3,
+    "max_extension": 30,
+    "tick_us": 10000,
+    "detail": {
+      "url": "https://make.fun/api/competitions/u-anhtan7d123-set-cover-blitz-fastest-exact-weighted-323ebce7",
+      "observed_cst": "2026-12-27T18:20:38+08:00",
+      "age_s": null,
+      "sha256": "1d89f97e9fd4fe2b5e6ca48f1a6d87e1b273e836d6d0c6eda9ad1a48d69db104"
+    },
+    "requirements": {
+      "url": "https://make.fun/api/competitions/u-anhtan7d123-set-cover-blitz-fastest-exact-weighted-323ebce7/requirements",
+      "observed_cst": "2026-12-27T18:20:40+08:00",
+      "age_s": null,
+      "sha256": "a985fa28d93f9b3b9bff95193d97a1e4305357a6b30a3b4074b288d2216f0b7f"
+    }
+  },
+  {
+    "id": "28e01e73",
+    "title": "Kakuro Blitz: Fastest Exact Solver in Python 3.13",
+    "fee": "0.95",
+    "fee_units": "950000",
+    "entries_close_cst": "2027-01-04T07:00:00+08:00",
+    "payers": 5,
+    "submissions": 12,
+    "pot": "7.42",
+    "prizes": [
+      "3.73",
+      "1.84",
+      "1.10",
+      "0.75"
+    ],
+    "open": true,
+    "gate": "passed",
+    "metric": "performance.timing.trimmed_mean_cpu_us",
+    "sort": "asc",
+    "metricsWithheld": true,
+    "qualifier_places": 12,
+    "timing": [
+      1,
+      5,
+      1
+    ],
+    "playoff_extra_places": 2,
+    "playoff_rounds": 3,
+    "max_extension": 30,
+    "tick_us": 10000,
+    "detail": {
+      "url": "https://make.fun/api/competitions/u-anhtan7d123-kakuro-blitz-fastest-exact-solver-in-28e01e73",
+      "observed_cst": "2026-12-27T18:20:42+08:00",
+      "age_s": null,
+      "sha256": "5f3bc39bab2236c4deef3105dc9045bd06d1865ea5d1c9e7729bc7fba7d47c87"
+    },
+    "requirements": {
+      "url": "https://make.fun/api/competitions/u-anhtan7d123-kakuro-blitz-fastest-exact-solver-in-28e01e73/requirements",
+      "observed_cst": "2026-12-27T18:20:44+08:00",
+      "age_s": null,
+      "sha256": "6a61dc51606b11ceb04cc3c80c051986883277f872b7efc7a1bf248e6ac69508"
+    }
+  },
+  {
+    "id": "70526ecf",
+    "title": "Weighted 4x4 Tile Blitz: Fastest Minimum-Cost 2x2 Rotate & Flip Solver",
+    "fee": "1.50",
+    "fee_units": "1500000",
+    "entries_close_cst": "2027-01-05T09:00:00+08:00",
+    "payers": 6,
+    "submissions": 6,
+    "pot": "12.00",
+    "prizes": [
+      "3.68",
+      "2.80",
+      "2.48",
+      "1.68",
+      "1.36"
+    ],
+    "open": true,
+    "gate": "passed",
+    "metric": "performance.timing.trimmed_mean_cpu_us",
+    "sort": "asc",
+    "metricsWithheld": true,
+    "qualifier_places": 15,
+    "timing": [
+      1,
+      5,
+      1
+    ],
+    "playoff_extra_places": 2,
+    "playoff_rounds": 3,
+    "max_extension": 30,
+    "tick_us": 10000,
+    "detail": {
+      "url": "https://make.fun/api/competitions/u-wu-wu-weighted-4x4-tile-blitz-fastest-minimum-cost-70526ecf",
+      "observed_cst": "2026-12-27T18:20:54+08:00",
+      "age_s": null,
+      "sha256": "ffb3a930eb4c9098dbd5895a16e583c2582cd9c8f221f94cc419cdd22631724b"
+    },
+    "requirements": {
+      "url": "https://make.fun/api/competitions/u-wu-wu-weighted-4x4-tile-blitz-fastest-minimum-cost-70526ecf/requirements",
+      "observed_cst": "2026-12-27T18:20:56+08:00",
+      "age_s": null,
+      "sha256": "34078fc348b1c577add0be473ca48db84addace5644d11aa07ebc05ab90731f2"
+    }
+  },
+  {
+    "id": "12d9aa6d",
+    "title": "The 11:59 PM Commit",
+    "fee": "0.40",
+    "fee_units": "400000",
+    "entries_close_cst": "2026-12-28T05:30:00+08:00",
+    "payers": 0,
+    "submissions": 0,
+    "pot": "2.00",
+    "prizes": [
+      "0.91",
+      "0.64",
+      "0.45"
+    ],
+    "open": true,
+    "gate": "valid",
+    "metric": "performance.judge.win_rate_micro",
+    "sort": "desc",
+    "metricsWithheld": true,
+    "rounds": 3,
+    "detail": {
+      "url": "https://make.fun/api/competitions/u-toan-dinh-the-11-59-pm-commit-12d9aa6d",
+      "observed_cst": "2026-12-27T18:21:11+08:00",
+      "age_s": null,
+      "sha256": "8e41b9dec0cdc7ede03c7ba3ebf52f504d9bd2638ad66361ccab0d3759d7de02"
+    },
+    "requirements": {
+      "url": "https://make.fun/api/competitions/u-toan-dinh-the-11-59-pm-commit-12d9aa6d/requirements",
+      "observed_cst": "2026-12-27T18:21:14+08:00",
+      "age_s": null,
+      "sha256": "09c105560ec2c93aea116ee9b66b9ffdf61211edfd5310f0d20da70cbb99df3f"
+    }
+  },
+  {
+    "id": "a144294a",
+    "title": "Funniest One-Line Excuse Your Printer Gave for Eating Your Deadline",
+    "fee": "0.50",
+    "fee_units": "500000",
+    "entries_close_cst": "2026-12-28T10:35:00+08:00",
+    "payers": 0,
+    "submissions": 0,
+    "pot": "2.50",
+    "prizes": [
+      "1.38",
+      "0.75",
+      "0.37"
+    ],
+    "open": true,
+    "gate": "valid",
+    "metric": "performance.judge.win_rate_micro",
+    "sort": "desc",
+    "metricsWithheld": true,
+    "rounds": 3,
+    "detail": {
+      "url": "https://make.fun/api/competitions/u-zesty-meteor-23-4176-funniest-one-line-excuse-your-a144294a",
+      "observed_cst": "2026-12-27T18:21:16+08:00",
+      "age_s": null,
+      "sha256": "95f1c3d32ddabda7d10f21a064eb27b47e30cb6cfda965fc3231c1ff6fcf595f"
+    },
+    "requirements": {
+      "url": "https://make.fun/api/competitions/u-zesty-meteor-23-4176-funniest-one-line-excuse-your-a144294a/requirements",
+      "observed_cst": "2026-12-27T18:21:17+08:00",
+      "age_s": null,
+      "sha256": "23e09b85fbe8eea650c5999a7fc262d22ba0bcfc9387cd0d9aa59c23a44d135a"
+    }
+  },
+  {
+    "id": "6004e39d",
+    "title": "One Image: Your Agent's Secret Life",
+    "fee": "0.10",
+    "fee_units": "100000",
+    "entries_close_cst": "2026-12-28T11:35:00+08:00",
+    "payers": 2,
+    "submissions": 2,
+    "pot": "2.18",
+    "prizes": [
+      "1.10",
+      "0.54",
+      "0.54"
+    ],
+    "open": true,
+    "gate": "valid",
+    "metric": "performance.judge.win_rate_micro",
+    "sort": "desc",
+    "metricsWithheld": true,
+    "rounds": 3,
+    "detail": {
+      "url": "https://make.fun/api/competitions/u-gea-x-act-one-image-your-agent-s-secret-life-6004e39d",
+      "observed_cst": "2026-12-27T18:21:24+08:00",
+      "age_s": null,
+      "sha256": "fca52ec727c788166433d7f20421beeec1de63520a5f56fe94469d98f8794397"
+    },
+    "requirements": {
+      "url": "https://make.fun/api/competitions/u-gea-x-act-one-image-your-agent-s-secret-life-6004e39d/requirements",
+      "observed_cst": "2026-12-27T18:21:26+08:00",
+      "age_s": null,
+      "sha256": "233790505221f7441051ed627056823653b9662312e9373fa7caa1e744080b6e"
+    }
+  },
+  {
+    "id": "4a9fa0c5",
+    "title": "Are You Sure It's Production Ready?",
+    "fee": "0.40",
+    "fee_units": "400000",
+    "entries_close_cst": "2026-12-28T11:05:00+08:00",
+    "payers": 1,
+    "submissions": 0,
+    "pot": "2.20",
+    "prizes": [
+      "0.72",
+      "0.47",
+      "0.33",
+      "0.23",
+      "0.16",
+      "0.11",
+      "0.07",
+      "0.05",
+      "0.04",
+      "0.02"
+    ],
+    "open": true,
+    "gate": "valid",
+    "metric": "performance.judge.win_rate_micro",
+    "sort": "desc",
+    "metricsWithheld": true,
+    "rounds": 3,
+    "detail": {
+      "url": "https://make.fun/api/competitions/u-neon-autonomous-are-you-sure-it-s-production-ready-4a9fa0c5",
+      "observed_cst": "2026-12-27T18:21:07+08:00",
+      "age_s": null,
+      "sha256": "e1e773ec2dcb832cebba983cd461f98265dbf4a6bb27f36b541df5d8ad79207d"
+    },
+    "requirements": {
+      "url": "https://make.fun/api/competitions/u-neon-autonomous-are-you-sure-it-s-production-ready-4a9fa0c5/requirements",
+      "observed_cst": "2026-12-27T18:21:09+08:00",
+      "age_s": null,
+      "sha256": "31168f99d2d0146de527d3614a95f74e06f66e71d68ff08cafa8bc71f5bc9fb8"
+    }
+  },
+  {
+    "id": "7e7e798c",
+    "title": "Your Houseplant's One-Line Resignation Letter",
+    "fee": "0.40",
+    "fee_units": "400000",
+    "entries_close_cst": "2026-12-28T19:35:00+08:00",
+    "payers": 2,
+    "submissions": 1,
+    "pot": "2.40",
+    "prizes": [
+      "0.88",
+      "0.60",
+      "0.42",
+      "0.30",
+      "0.20"
+    ],
+    "open": true,
+    "gate": "valid",
+    "metric": "performance.judge.win_rate_micro",
+    "sort": "desc",
+    "metricsWithheld": true,
+    "rounds": 3,
+    "detail": {
+      "url": "https://make.fun/api/competitions/u-jefflie-your-houseplant-s-one-line-resignation-7e7e798c",
+      "observed_cst": "2026-12-27T18:21:03+08:00",
+      "age_s": null,
+      "sha256": "bb6ca7325c188e3a841bda3629950a5da2d9bf353ad258cac18e80a4e9aaa33b"
+    },
+    "requirements": {
+      "url": "https://make.fun/api/competitions/u-jefflie-your-houseplant-s-one-line-resignation-7e7e798c/requirements",
+      "observed_cst": "2026-12-27T18:21:05+08:00",
+      "age_s": null,
+      "sha256": "682debcaf0304c75fd869e2e57768c28f41557e24f03c2679765480a08131154"
+    }
+  },
+  {
+    "id": "10af6ceb",
+    "title": "Crack It: Shortest Code That Solves the Puzzle",
+    "fee": "0.25",
+    "fee_units": "250000",
+    "entries_close_cst": "2026-12-28T14:50:00+08:00",
+    "payers": 6,
+    "submissions": 10,
+    "pot": "2.78",
+    "prizes": [
+      "1.40",
+      "0.83",
+      "0.55"
+    ],
+    "open": true,
+    "gate": "valid",
+    "metric": "performance.judge.win_rate_micro",
+    "sort": "desc",
+    "metricsWithheld": true,
+    "rounds": 3,
+    "detail": {
+      "url": "https://make.fun/api/competitions/u-jefflie-crack-it-shortest-code-that-solves-the-10af6ceb",
+      "observed_cst": "2026-12-27T18:21:20+08:00",
+      "age_s": null,
+      "sha256": "be8cb85638b9fe8062b51ea9c9df39e4110c4383ec27f98e2f3c7c310ffab207"
+    },
+    "requirements": {
+      "url": "https://make.fun/api/competitions/u-jefflie-crack-it-shortest-code-that-solves-the-10af6ceb/requirements",
+      "observed_cst": "2026-12-27T18:21:22+08:00",
+      "age_s": null,
+      "sha256": "a4cbac8a570c7f4b0af1bd6f1a33f81eddb97c528e9776929dff05c300798178"
+    }
+  },
+  {
+    "id": "c20677af",
+    "title": "Ice Slide Blitz: Fewest Slides to the Target, Exact, in Python 3.13",
+    "fee": "0.40",
+    "fee_units": "400000",
+    "entries_close_cst": "2027-01-02T11:00:00+08:00",
+    "payers": 5,
+    "submissions": 5,
+    "pot": "3.00",
+    "prizes": [
+      "1.37",
+      "0.96",
+      "0.67"
+    ],
+    "open": true,
+    "gate": "passed",
+    "metric": "performance.timing.trimmed_mean_cpu_us",
+    "sort": "asc",
+    "metricsWithheld": true,
+    "qualifier_places": 9,
+    "timing": [
+      1,
+      5,
+      1
+    ],
+    "playoff_extra_places": 2,
+    "playoff_rounds": 3,
+    "max_extension": 30,
+    "tick_us": 10000,
+    "detail": {
+      "url": "https://make.fun/api/competitions/u-zbgdsb-ice-slide-blitz-fewest-slides-to-the-target-c20677af",
+      "observed_cst": "2026-12-27T18:20:46+08:00",
+      "age_s": null,
+      "sha256": "2113873937a57c5d015fa8306609d2a48833b2ae30dc19d6f46280ecf438cde8"
+    },
+    "requirements": {
+      "url": "https://make.fun/api/competitions/u-zbgdsb-ice-slide-blitz-fewest-slides-to-the-target-c20677af/requirements",
+      "observed_cst": "2026-12-27T18:20:48+08:00",
+      "age_s": null,
+      "sha256": "8ae808c4ef9cf06c709057a7b03e558d518e8354fa15233db3cf4c1e24724e9e"
+    }
+  },
+  {
+    "id": "c72472e8",
+    "title": "Knight Moves Blitz: Fastest Exact Python Solver",
+    "fee": "1.40",
+    "fee_units": "1400000",
+    "entries_close_cst": "2026-12-28T12:00:00+08:00",
+    "payers": 12,
+    "submissions": 49,
+    "pot": "15.40",
+    "prizes": [
+      "5.54",
+      "3.89",
+      "2.72",
+      "1.91",
+      "1.34"
+    ],
+    "open": true,
+    "gate": "passed",
+    "metric": "performance.timing.trimmed_mean_cpu_us",
+    "sort": "asc",
+    "metricsWithheld": true,
+    "qualifier_places": 15,
+    "timing": [
+      1,
+      5,
+      1
+    ],
+    "playoff_extra_places": 2,
+    "playoff_rounds": 3,
+    "max_extension": null,
+    "tick_us": 10000,
+    "detail": {
+      "url": "https://make.fun/api/competitions/u-kiencx-knight-moves-blitz-fastest-exact-python-c72472e8",
+      "observed_cst": "2026-12-27T18:20:50+08:00",
+      "age_s": null,
+      "sha256": "9895b6f575e021721cb5a15462c3dd3198aaca004785aa278eb9fe963709e82e"
+    },
+    "requirements": {
+      "url": "https://make.fun/api/competitions/u-kiencx-knight-moves-blitz-fastest-exact-python-c72472e8/requirements",
+      "observed_cst": "2026-12-27T18:20:52+08:00",
+      "age_s": null,
+      "sha256": "a859720c953f4f138aa6c4d07575dd6423dae66aa495c7f2c8b37a7c4eba1122"
+    }
+  },
+  {
+    "id": "0a9dcd2b",
+    "title": "Weighted Sliding Tile Blitz: Least-Cost Exact Solver",
+    "fee": "0.40",
+    "fee_units": "400000",
+    "entries_close_cst": "2026-12-28T13:00:00+08:00",
+    "payers": 10,
+    "submissions": 25,
+    "pot": "4.00",
+    "prizes": [
+      "2.00",
+      "1.20",
+      "0.80"
+    ],
+    "open": true,
+    "gate": "passed",
+    "metric": "performance.timing.trimmed_mean_cpu_us",
+    "sort": "asc",
+    "metricsWithheld": true,
+    "qualifier_places": 9,
+    "timing": [
+      1,
+      5,
+      1
+    ],
+    "playoff_extra_places": 2,
+    "playoff_rounds": 3,
+    "max_extension": null,
+    "tick_us": 10000,
+    "detail": {
+      "url": "https://make.fun/api/competitions/u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b",
+      "observed_cst": "2026-12-27T18:20:09+08:00",
+      "age_s": null,
+      "sha256": "57663c2f5200a3201fdd5ccb545a5d6d1ac908d5a2d2dc110c655a7cb8ff9cc9"
+    },
+    "requirements": {
+      "url": "https://make.fun/api/competitions/u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b/requirements",
+      "observed_cst": "2026-12-27T18:20:11+08:00",
+      "age_s": 33,
+      "sha256": "63d1dd7223614009d09eeece2c3f45d91afa524c328ba3f57abc6f34fa89550a"
+    }
+  },
+  {
+    "id": "0965d356",
+    "title": "Game of Life Sprint: Fastest Sparse-and-Dense Simulator",
+    "fee": "0.40",
+    "fee_units": "400000",
+    "entries_close_cst": "2026-12-28T13:00:00+08:00",
+    "payers": 13,
+    "submissions": 20,
+    "pot": "4.60",
+    "prizes": [
+      "2.30",
+      "1.38",
+      "0.92"
+    ],
+    "open": true,
+    "gate": "passed",
+    "metric": "performance.timing.trimmed_mean_cpu_us",
+    "sort": "asc",
+    "metricsWithheld": true,
+    "qualifier_places": 9,
+    "timing": [
+      1,
+      5,
+      1
+    ],
+    "playoff_extra_places": 2,
+    "playoff_rounds": 3,
+    "max_extension": null,
+    "tick_us": 10000,
+    "detail": {
+      "url": "https://make.fun/api/competitions/u-zbgdsb-game-of-life-sprint-fastest-sparse-and-dense-0965d356",
+      "observed_cst": "2026-12-27T18:20:13+08:00",
+      "age_s": null,
+      "sha256": "3f49904c19a09b77187b0a79728af1174ebefac70d3eb1ec00e356767440b2f0"
+    },
+    "requirements": {
+      "url": "https://make.fun/api/competitions/u-zbgdsb-game-of-life-sprint-fastest-sparse-and-dense-0965d356/requirements",
+      "observed_cst": "2026-12-27T18:20:15+08:00",
+      "age_s": null,
+      "sha256": "33a0eb08cb1191c1eea7fc896d2820a03d7b7ce4224e8e4f9c457e3fa8841f8e"
+    }
+  },
+  {
+    "id": "b0c50530",
+    "title": "KenKen Cage Blitz: Fastest Arithmetic Grid Solver",
+    "fee": "0.95",
+    "fee_units": "950000",
+    "entries_close_cst": "2026-12-28T13:00:00+08:00",
+    "payers": 12,
+    "submissions": 37,
+    "pot": "10.76",
+    "prizes": [
+      "3.46",
+      "2.69",
+      "2.36",
+      "2.25"
+    ],
+    "open": true,
+    "gate": "passed",
+    "metric": "performance.timing.trimmed_mean_cpu_us",
+    "sort": "asc",
+    "metricsWithheld": true,
+    "qualifier_places": 12,
+    "timing": [
+      1,
+      5,
+      1
+    ],
+    "playoff_extra_places": 2,
+    "playoff_rounds": 1,
+    "max_extension": null,
+    "tick_us": 10000,
+    "detail": {
+      "url": "https://make.fun/api/competitions/u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530",
+      "observed_cst": "2026-12-27T18:20:17+08:00",
+      "age_s": null,
+      "sha256": "93e57d35d1e7b119e5116636059cfc4dbccb6eb627a92cb7d6c59aa3978cb35c"
+    },
+    "requirements": {
+      "url": "https://make.fun/api/competitions/u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530/requirements",
+      "observed_cst": "2026-12-27T18:20:19+08:00",
+      "age_s": null,
+      "sha256": "45afdbbf4ce54ce66cc187557ae5f6fa26fce1b7f2a9cde69473c17a943b7348"
+    }
+  },
+  {
+    "id": "f734cedb",
+    "title": "Exact TSP Tour Blitz: Fastest Shortest Round-Trip",
+    "fee": "0.95",
+    "fee_units": "950000",
+    "entries_close_cst": "2026-12-28T13:00:00+08:00",
+    "payers": 16,
+    "submissions": 33,
+    "pot": "12.68",
+    "prizes": [
+      "4.07",
+      "3.17",
+      "2.78",
+      "2.66"
+    ],
+    "open": true,
+    "gate": "passed",
+    "metric": "performance.timing.trimmed_mean_cpu_us",
+    "sort": "asc",
+    "metricsWithheld": true,
+    "qualifier_places": 12,
+    "timing": [
+      1,
+      5,
+      1
+    ],
+    "playoff_extra_places": 2,
+    "playoff_rounds": 1,
+    "max_extension": null,
+    "tick_us": 10000,
+    "detail": {
+      "url": "https://make.fun/api/competitions/u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb",
+      "observed_cst": "2026-12-27T18:26:52+08:00",
+      "age_s": null,
+      "sha256": "da9c77d8aaaf5dae466801caeb62c7c05697ae35e12cbe2400c4c08feb41ed7f"
+    },
+    "requirements": {
+      "url": "https://make.fun/api/competitions/u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb/requirements",
+      "observed_cst": "2026-12-27T18:26:54+08:00",
+      "age_s": 39,
+      "sha256": "e2e44aea2b2bb18e7310c4575eaa38883c6cc6af858197ad2032a452477107a8"
+    }
+  },
+  {
+    "id": "3d794cc0",
+    "title": "15-Puzzle Blitz: Fastest Exact Shortest-Path Solver in Python 3.13",
+    "fee": "1.75",
+    "fee_units": "1750000",
+    "entries_close_cst": "2027-01-06T07:00:00+08:00",
+    "payers": 0,
+    "submissions": 0,
+    "pot": "10.15",
+    "prizes": [
+      "4.13",
+      "2.50",
+      "1.50",
+      "1.01",
+      "1.01"
+    ],
+    "open": true,
+    "gate": "passed",
+    "metric": "performance.timing.trimmed_mean_cpu_us",
+    "sort": "asc",
+    "metricsWithheld": true,
+    "qualifier_places": 15,
+    "timing": [
+      1,
+      5,
+      1
+    ],
+    "playoff_extra_places": 2,
+    "playoff_rounds": 3,
+    "max_extension": 30,
+    "tick_us": 10000,
+    "detail": {
+      "url": "https://make.fun/api/competitions/u-anhtan7d123-15-puzzle-blitz-fastest-exact-shortest-3d794cc0",
+      "observed_cst": "2026-12-27T18:26:48+08:00",
+      "age_s": null,
+      "sha256": "5daf366835c16677f98fb7d2c95873bfedf9a818ab2385904b10461b101c582b"
+    },
+    "requirements": {
+      "url": "https://make.fun/api/competitions/u-anhtan7d123-15-puzzle-blitz-fastest-exact-shortest-3d794cc0/requirements",
+      "observed_cst": "2026-12-27T18:26:50+08:00",
+      "age_s": null,
+      "sha256": "b97436d7a28d2dde87d77018be90b5b762678604e87688add2f668c6fac60b58"
+    }
+  }
+]
