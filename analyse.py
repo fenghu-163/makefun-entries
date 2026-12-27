@@ -64,6 +64,7 @@ def cold(tag):
             summary[name+str(n)]=dict(values={a:[mean(row[a][j] for row in rows)
                                                  for j in range(3)] for a in arms},
                                       paired_deltas=deltas,lower95=samples[499],upper95=samples[9500],
+                                      savings_lower975=-samples[9750],
                                       positive_net=all(row[a][0]>0 for row in rows for a in arms))
     by_file={}
     for j,(filename,_,_) in enumerate(records('exact1')):

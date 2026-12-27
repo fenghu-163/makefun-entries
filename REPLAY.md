@@ -27,11 +27,15 @@ $p = 'C:\Users\chunq\AppData\Roaming\uv\python\cpython-3.13.16-windows-x86_64-no
 & $p -B -P -s runner.py grade public all
 ~~~
 
-决定是否进入复测前读 REVIEW.md。初筛看十份合成的热 CPU，再看三十份合计和冷启动读数。晋级时把冻结版和最快的其他通过版按字母顺序连写为两个代号，例如 AC，再运行下列命令。示例代号仅说明参数格式。
+决定是否进入复测前读 REVIEW.md。初筛看十份合成的热 CPU，再看三十份合计和冷启动读数。本次 E 热测最快，D 合成冷测领先，F 是冻结版。重跑会重新分配标签，须根据实际映射替换示例中的标签。audit.py 用于本次保存的标签和数据。
 
 ~~~powershell
-& $p -B -P -s runner.py cold final AC 12 30
+& $p -B -P -s runner.py cold final EF 12 30
 & $p -B -P -s analyse.py cold final
+& $p -B -P -s runner.py cold secondary DF 12 30
+& $p -B -P -s analyse.py cold secondary
+& $p -B -P -s collect.py
+& $p -B -P -s audit.py
 ~~~
 
 ## 记录定义

@@ -22,3 +22,12 @@ separately. Use 12 paired blocks for the finalist. Require positive net
 times, consistent direction, and a positive lower bound for the one-sided
 95% paired resampling check. Report single-file regressions and wall times.
 An offline result cannot prove the official hidden ranking.
+
+## Secondary comparison set before inspecting the paired results
+
+The screening block put D first on synthetic five and six rounds and on all
+five rounds. The warm screen picked E. To check whether the choice of screen
+matters, keep E vs F as the primary comparison and separately compare D vs F
+in 12 fresh blocks under the identical procedure. Do not pool the controls
+or take the best block. When considering two alternatives, also check the
+one-sided 97.5% lower bounds for savings to account for the two comparisons.
