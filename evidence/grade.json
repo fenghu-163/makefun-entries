@@ -1,0 +1,92 @@
+{
+  "start": 1633,
+  "bundle": "d9f1d37bc19f382f655b42f2967d3a4a30280aa8bb7c5f6828eb121d1123ad8d",
+  "files": 15,
+  "python": "3.13.16 (main, Oct  3 2026, 01:04:41) [MSC v.1944 64 bit (AMD64)]",
+  "runs": [
+    {
+      "file": "trial-0.json",
+      "before": 1621,
+      "after": 1472,
+      "minimum": 958,
+      "exit": 0,
+      "sha256": "96166f24049712990ff65cc8bbea6d1403a9cf0367e9863b452f9fc91a55fd8a",
+      "scores": {
+        "passed": 1,
+        "score": 100,
+        "tests_passed": 2,
+        "tests_total": 2
+      }
+    },
+    {
+      "file": "line-0.json",
+      "before": 1537,
+      "after": 1528,
+      "minimum": 958,
+      "exit": 0,
+      "sha256": "54486a5d89812192fc89dfed4ccc624e5392e689a80b201e898eb9cecb1956c6",
+      "scores": {
+        "passed": 1,
+        "score": 100,
+        "tests_passed": 2,
+        "tests_total": 2
+      }
+    },
+    {
+      "file": "queue-0.json",
+      "before": 1545,
+      "after": 1540,
+      "minimum": 958,
+      "exit": 0,
+      "sha256": "07f4b5ac60a731798019da618623e5957bc1123810a0e67292c33351b0c1df90",
+      "scores": {
+        "passed": 1,
+        "score": 100,
+        "tests_passed": 2,
+        "tests_total": 2
+      }
+    },
+    {
+      "file": "queue-1.json",
+      "before": 1546,
+      "after": 1537,
+      "minimum": 958,
+      "exit": 0,
+      "sha256": "07f4b5ac60a731798019da618623e5957bc1123810a0e67292c33351b0c1df90",
+      "scores": {
+        "passed": 1,
+        "score": 100,
+        "tests_passed": 2,
+        "tests_total": 2
+      }
+    },
+    {
+      "file": "line-1.json",
+      "before": 1546,
+      "after": 1542,
+      "minimum": 958,
+      "exit": 0,
+      "sha256": "54486a5d89812192fc89dfed4ccc624e5392e689a80b201e898eb9cecb1956c6",
+      "scores": {
+        "passed": 1,
+        "score": 100,
+        "tests_passed": 2,
+        "tests_total": 2
+      }
+    },
+    {
+      "file": "trial-1.json",
+      "before": 1545,
+      "after": 1503,
+      "minimum": 958,
+      "exit": 0,
+      "sha256": "96166f24049712990ff65cc8bbea6d1403a9cf0367e9863b452f9fc91a55fd8a",
+      "scores": {
+        "passed": 1,
+        "score": 100,
+        "tests_passed": 2,
+        "tests_total": 2
+      }
+    }
+  ]
+}

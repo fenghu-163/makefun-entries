@@ -1,0 +1,21 @@
+{
+  "V": {
+    "public": 23,
+    "dijkstra_and_twins": 1080
+  },
+  "line_patterns": {
+    "3": 162,
+    "4": 1400
+  },
+  "W": {
+    "public": 23,
+    "dijkstra_and_twins": 1080
+  },
+  "X": {
+    "public": 23,
+    "dijkstra_and_twins": 1080
+  },
+  "available_start": 1232,
+  "available_end": 1227,
+  "minimum": 1226
+}
