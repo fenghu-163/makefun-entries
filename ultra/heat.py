@@ -31,6 +31,17 @@ def order(block, rnd):
             yield slot, tag, name
 
 
+def stage_labels(mapping, hashes):
+    # M is both a solver and a blinded label. Snapshot before writing labels.
+    sources = {t:(W / t / 'main.py').read_bytes() for t in mapping.values()}
+    for tag, origin in mapping.items():
+        folder = W / tag
+        folder.mkdir(exist_ok=True)
+        (folder / 'main.py').write_bytes(sources[origin])
+        assert [folder/'main.py'] == list(folder.iterdir())
+        assert digest((folder / 'main.py').read_bytes()) == hashes[origin]['sha256']
+
+
 def heat():
     gate('before heat')
     hashes = t.stage()
@@ -49,11 +60,7 @@ def heat():
         key.write_text(json.dumps(mapping), encoding='utf8')
     mapping = json.loads(key.read_bytes())
     assert sorted(mapping.values()) == sorted('BPMR')
-    for tag, origin in mapping.items():
-        folder = W / tag
-        folder.mkdir(exist_ok=True)
-        (folder / 'main.py').write_bytes((W/origin/'main.py').read_bytes())
-        assert [folder/'main.py'] == list(folder.iterdir())
+    stage_labels(mapping, hashes)
     # A resumed run continues at the next unpublished row, never drops a result.
     done = []
     if result.exists():
