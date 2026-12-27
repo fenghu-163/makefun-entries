@@ -1,0 +1,54 @@
+{
+  "raw_sha256": "68b1faf9f6d56235316b75930eea6c3492eead325acbafee4ebf7b7932d76cc6",
+  "commit": "b2c32f9c52bfd0d710ed7ed50f2ae808197dae99",
+  "dirty": false,
+  "valid": true,
+  "reproduced": true,
+  "snapshot": "c486f9f7afb8e26b31977074939de393211b95774d6b6d3548fb6e1ea256d1a0",
+  "scores": {
+    "passed": 1,
+    "score": 100,
+    "tests_passed": 3,
+    "tests_total": 3
+  },
+  "eligibility": {
+    "ranked": true,
+    "prize_eligible": false,
+    "efficiency_eligible": false,
+    "reasons": [
+      "no_transcripts",
+      "cost_unpriced"
+    ]
+  },
+  "parts": [
+    {
+      "key": "ex1-brief",
+      "title": "case ex1-brief",
+      "max": 34,
+      "earned": 34
+    },
+    {
+      "key": "ex2-edges",
+      "title": "case ex2-edges",
+      "max": 33,
+      "earned": 33
+    },
+    {
+      "key": "p1-practice",
+      "title": "case p1-practice",
+      "max": 33,
+      "earned": 33
+    }
+  ],
+  "result_sha256": "f7f3ecb4da58d2c78a376885a56b0e4a92403d463420c0c93e876a24a06550a5",
+  "examples": {
+    "input_sha256": "f5f15129e9c61fa3e0d1f143da50f253632fd84f27c1fd36fdf9b9f565cf95a7",
+    "reference_sha256": "c499d0ce1edacf5486f4e7396d90d471506389467ee32e224208a387e969c284",
+    "dataset_sha256": "c208c1e363243049e0caa9291b5f864884c93efdb191e6799ac5be87e4e3a197"
+  },
+  "driver": "process",
+  "mismatches": [
+    "node: the server's grader process runs node v26.13.1, this one node v24.19.0. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores"
+  ],
+  "python": "3.13.16 (main, Oct  3 2026, 01:04:41) [MSC v.1944 64 bit (AMD64)]"
+}

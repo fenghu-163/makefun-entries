@@ -1,0 +1,38 @@
+{
+  "A": {
+    "verified": 1124,
+    "max_wall": 51.4159,
+    "peak_bytes": 14127104,
+    "min_start_KiB": 1654912
+  },
+  "B": {
+    "verified": 1124,
+    "max_wall": 49.3943,
+    "peak_bytes": 13983744,
+    "min_start_KiB": 1659200
+  },
+  "C": {
+    "verified": 1124,
+    "max_wall": 63.2954,
+    "peak_bytes": 14180352,
+    "min_start_KiB": 1637828
+  },
+  "D": {
+    "verified": 1124,
+    "max_wall": 56.9711,
+    "peak_bytes": 14008320,
+    "min_start_KiB": 1659164
+  },
+  "E": {
+    "verified": 1124,
+    "max_wall": 57.682,
+    "peak_bytes": 14635008,
+    "min_start_KiB": 1655224
+  },
+  "F": {
+    "verified": 1124,
+    "max_wall": 67.4231,
+    "peak_bytes": 14061568,
+    "min_start_KiB": 1663044
+  }
+}
