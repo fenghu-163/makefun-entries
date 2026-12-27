@@ -1,0 +1,15 @@
+{
+  "start": 1762,
+  "minimum": 1163,
+  "end": 1534,
+  "python": "3.13.16 (main, Oct  3 2026, 01:04:41) [MSC v.1944 64 bit (AMD64)]",
+  "seed": 27261814,
+  "mask": 8,
+  "source": {
+    "trial": "1ef7615ae10a02eae17c5dafa1261fd01428e729",
+    "line": "0fa8518432e7df51ffef8dc6964d4abc597c832e",
+    "queue": "7ae80840a1aebe892df85f3b23fd8cd8eb9a591e"
+  },
+  "files": 29,
+  "puzzles": 741
+}
