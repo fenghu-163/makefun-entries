@@ -1,0 +1,52 @@
+{
+  "ind_f01": {
+    "rows": 24,
+    "skipped": 0,
+    "nodes": 18470
+  },
+  "ind_f02": {
+    "rows": 18,
+    "skipped": 0,
+    "nodes": 21026
+  },
+  "ind_f03": {
+    "rows": 30,
+    "skipped": 0,
+    "nodes": 18085
+  },
+  "ind_f04": {
+    "rows": 15,
+    "skipped": 19,
+    "nodes": 18017
+  },
+  "ind_f05": {
+    "rows": 8,
+    "skipped": 1,
+    "nodes": 27828
+  },
+  "ind_f06": {
+    "rows": 12,
+    "skipped": 7,
+    "nodes": 24747
+  },
+  "ind_f07": {
+    "rows": 5,
+    "skipped": 11,
+    "nodes": 30566
+  },
+  "ind_f08": {
+    "rows": 5,
+    "skipped": 9,
+    "nodes": 27691
+  },
+  "ind_f09": {
+    "rows": 5,
+    "skipped": 16,
+    "nodes": 23726
+  },
+  "ind_f10": {
+    "rows": 5,
+    "skipped": 12,
+    "nodes": 33916
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "python": "3.13.16 (main, Oct  3 2026, 01:04:41) [MSC v.1944 64 bit (AMD64)]",
+  "exe": "python.exe",
+  "mask": 8,
+  "script_start": 1938,
+  "stage_start": 1774,
+  "minimum": 1605,
+  "end": 1664,
+  "elapsed_s": 15.103
+}
