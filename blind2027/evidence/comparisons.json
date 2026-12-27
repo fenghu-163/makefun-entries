@@ -1,0 +1,492 @@
+{
+  "public": {
+    "V2": {
+      "raw_us": [
+        31250,
+        62500,
+        46875,
+        46875,
+        46875,
+        31250
+      ],
+      "pooled_control_us": 46875,
+      "net_us": -3906,
+      "radius_us": 15625,
+      "lead_over_V2_us": 0,
+      "comparison_halfwidth_us": 22097,
+      "wall_us": 71018,
+      "cycles": 116839417
+    },
+    "Lanes": {
+      "raw_us": [
+        46875,
+        62500,
+        62500,
+        62500,
+        62500,
+        62500
+      ],
+      "pooled_control_us": 46875,
+      "net_us": 15625,
+      "radius_us": 15625,
+      "lead_over_V2_us": -19531,
+      "comparison_halfwidth_us": 22097,
+      "wall_us": 59890,
+      "cycles": 119750661
+    },
+    "Exchange": {
+      "raw_us": [
+        46875,
+        46875,
+        46875,
+        62500,
+        62500,
+        62500
+      ],
+      "pooled_control_us": 46875,
+      "net_us": 7812,
+      "radius_us": 15625,
+      "lead_over_V2_us": -11718,
+      "comparison_halfwidth_us": 22097,
+      "wall_us": 80118,
+      "cycles": 135711837
+    },
+    "Balance": {
+      "raw_us": [
+        31250,
+        46875,
+        62500,
+        46875,
+        62500,
+        62500
+      ],
+      "pooled_control_us": 46875,
+      "net_us": 7812,
+      "radius_us": 15625,
+      "lead_over_V2_us": -11718,
+      "comparison_halfwidth_us": 22097,
+      "wall_us": 64349,
+      "cycles": 124905475
+    }
+  },
+  "s": {
+    "V2": {
+      "raw_us": [
+        203125,
+        234375,
+        265625,
+        281250,
+        234375,
+        203125
+      ],
+      "pooled_control_us": 210938,
+      "net_us": 23437,
+      "radius_us": 42460,
+      "lead_over_V2_us": 0,
+      "comparison_halfwidth_us": 60048,
+      "wall_us": 312266,
+      "cycles": 568691554
+    },
+    "Lanes": {
+      "raw_us": [
+        296875,
+        234375,
+        250000,
+        218750,
+        218750,
+        250000
+      ],
+      "pooled_control_us": 210938,
+      "net_us": 27343,
+      "radius_us": 23337,
+      "lead_over_V2_us": -3906,
+      "comparison_halfwidth_us": 48451,
+      "wall_us": 296443,
+      "cycles": 564781719
+    },
+    "Exchange": {
+      "raw_us": [
+        406250,
+        312500,
+        390625,
+        296875,
+        359375,
+        296875
+      ],
+      "pooled_control_us": 210938,
+      "net_us": 128906,
+      "radius_us": 67831,
+      "lead_over_V2_us": -105469,
+      "comparison_halfwidth_us": 80024,
+      "wall_us": 445790,
+      "cycles": 864993710
+    },
+    "Balance": {
+      "raw_us": [
+        250000,
+        234375,
+        250000,
+        265625,
+        218750,
+        203125
+      ],
+      "pooled_control_us": 210938,
+      "net_us": 27343,
+      "radius_us": 23337,
+      "lead_over_V2_us": -3906,
+      "comparison_halfwidth_us": 48451,
+      "wall_us": 306395,
+      "cycles": 578293109
+    }
+  },
+  "h": {
+    "V2": {
+      "raw_us": [
+        250000,
+        234375,
+        250000,
+        234375,
+        234375,
+        234375
+      ],
+      "pooled_control_us": 187500,
+      "net_us": 50781,
+      "radius_us": 15625,
+      "lead_over_V2_us": 0,
+      "comparison_halfwidth_us": 22097,
+      "wall_us": 278131,
+      "cycles": 555560539
+    },
+    "Lanes": {
+      "raw_us": [
+        234375,
+        265625,
+        218750,
+        234375,
+        234375,
+        250000
+      ],
+      "pooled_control_us": 187500,
+      "net_us": 50781,
+      "radius_us": 15625,
+      "lead_over_V2_us": 0,
+      "comparison_halfwidth_us": 22097,
+      "wall_us": 272752,
+      "cycles": 545422628
+    },
+    "Exchange": {
+      "raw_us": [
+        328125,
+        328125,
+        343750,
+        359375,
+        359375,
+        343750
+      ],
+      "pooled_control_us": 187500,
+      "net_us": 156250,
+      "radius_us": 21230,
+      "lead_over_V2_us": -105469,
+      "comparison_halfwidth_us": 26360,
+      "wall_us": 409299,
+      "cycles": 844578550
+    },
+    "Balance": {
+      "raw_us": [
+        187500,
+        203125,
+        218750,
+        218750,
+        203125,
+        250000
+      ],
+      "pooled_control_us": 187500,
+      "net_us": 23438,
+      "radius_us": 15625,
+      "lead_over_V2_us": 27343,
+      "comparison_halfwidth_us": 22097,
+      "wall_us": 274765,
+      "cycles": 550344476
+    }
+  },
+  "t": {
+    "V2": {
+      "raw_us": [
+        265625,
+        250000,
+        203125,
+        265625,
+        234375,
+        281250
+      ],
+      "pooled_control_us": 187500,
+      "net_us": 66406,
+      "radius_us": 23337,
+      "lead_over_V2_us": 0,
+      "comparison_halfwidth_us": 33004,
+      "wall_us": 289574,
+      "cycles": 574613794
+    },
+    "Lanes": {
+      "raw_us": [
+        234375,
+        187500,
+        265625,
+        218750,
+        234375,
+        250000
+      ],
+      "pooled_control_us": 187500,
+      "net_us": 46875,
+      "radius_us": 21230,
+      "lead_over_V2_us": 19531,
+      "comparison_halfwidth_us": 31549,
+      "wall_us": 283371,
+      "cycles": 567774212
+    },
+    "Exchange": {
+      "raw_us": [
+        328125,
+        343750,
+        343750,
+        312500,
+        359375,
+        328125
+      ],
+      "pooled_control_us": 187500,
+      "net_us": 148438,
+      "radius_us": 15625,
+      "lead_over_V2_us": -82032,
+      "comparison_halfwidth_us": 28085,
+      "wall_us": 382033,
+      "cycles": 800538034
+    },
+    "Balance": {
+      "raw_us": [
+        234375,
+        281250,
+        265625,
+        203125,
+        218750,
+        281250
+      ],
+      "pooled_control_us": 187500,
+      "net_us": 62500,
+      "radius_us": 45035,
+      "lead_over_V2_us": 3906,
+      "comparison_halfwidth_us": 50722,
+      "wall_us": 287553,
+      "cycles": 572955670
+    }
+  },
+  "q": {
+    "V2": {
+      "raw_us": [
+        265625,
+        218750,
+        265625,
+        234375,
+        218750,
+        234375
+      ],
+      "pooled_control_us": 195312,
+      "net_us": 42969,
+      "radius_us": 32429,
+      "lead_over_V2_us": 0,
+      "comparison_halfwidth_us": 45862,
+      "wall_us": 280485,
+      "cycles": 562900081
+    },
+    "Lanes": {
+      "raw_us": [
+        218750,
+        234375,
+        203125,
+        218750,
+        265625,
+        218750
+      ],
+      "pooled_control_us": 195312,
+      "net_us": 27344,
+      "radius_us": 15625,
+      "lead_over_V2_us": 15625,
+      "comparison_halfwidth_us": 35997,
+      "wall_us": 289485,
+      "cycles": 575561967
+    },
+    "Exchange": {
+      "raw_us": [
+        265625,
+        250000,
+        187500,
+        250000,
+        203125,
+        250000
+      ],
+      "pooled_control_us": 195312,
+      "net_us": 42969,
+      "radius_us": 36771,
+      "lead_over_V2_us": 0,
+      "comparison_halfwidth_us": 49028,
+      "wall_us": 310052,
+      "cycles": 632829358
+    },
+    "Balance": {
+      "raw_us": [
+        218750,
+        281250,
+        218750,
+        250000,
+        234375,
+        250000
+      ],
+      "pooled_control_us": 195312,
+      "net_us": 42969,
+      "radius_us": 23337,
+      "lead_over_V2_us": 0,
+      "comparison_halfwidth_us": 39953,
+      "wall_us": 289134,
+      "cycles": 567410585
+    }
+  },
+  "sht": {
+    "V2": {
+      "raw_us": [
+        718750,
+        718750,
+        718750,
+        781250,
+        703125,
+        718750
+      ],
+      "pooled_control_us": 601562,
+      "net_us": 117188,
+      "radius_us": 15625,
+      "lead_over_V2_us": 0,
+      "comparison_halfwidth_us": 22097,
+      "wall_us": 888376,
+      "cycles": 1712415235
+    },
+    "Lanes": {
+      "raw_us": [
+        765625,
+        687500,
+        734375,
+        671875,
+        687500,
+        750000
+      ],
+      "pooled_control_us": 601562,
+      "net_us": 113282,
+      "radius_us": 48450,
+      "lead_over_V2_us": 3906,
+      "comparison_halfwidth_us": 50907,
+      "wall_us": 860738,
+      "cycles": 1684230706
+    },
+    "Exchange": {
+      "raw_us": [
+        1062500,
+        984375,
+        1078125,
+        968750,
+        1078125,
+        968750
+      ],
+      "pooled_control_us": 601562,
+      "net_us": 421876,
+      "radius_us": 83245,
+      "lead_over_V2_us": -304688,
+      "comparison_halfwidth_us": 84699,
+      "wall_us": 1242940,
+      "cycles": 2510099337
+    },
+    "Balance": {
+      "raw_us": [
+        671875,
+        718750,
+        734375,
+        687500,
+        640625,
+        734375
+      ],
+      "pooled_control_us": 601562,
+      "net_us": 101563,
+      "radius_us": 45035,
+      "lead_over_V2_us": 15625,
+      "comparison_halfwidth_us": 47669,
+      "wall_us": 873299,
+      "cycles": 1697723288
+    }
+  },
+  "shtq": {
+    "V2": {
+      "raw_us": [
+        984375,
+        937500,
+        984375,
+        1015625,
+        921875,
+        953125
+      ],
+      "pooled_control_us": 812500,
+      "net_us": 152344,
+      "radius_us": 35735,
+      "lead_over_V2_us": 0,
+      "comparison_halfwidth_us": 50537,
+      "wall_us": 1169077,
+      "cycles": 2280670774
+    },
+    "Lanes": {
+      "raw_us": [
+        984375,
+        921875,
+        937500,
+        890625,
+        953125,
+        968750
+      ],
+      "pooled_control_us": 812500,
+      "net_us": 132812,
+      "radius_us": 32718,
+      "lead_over_V2_us": 19532,
+      "comparison_halfwidth_us": 48451,
+      "wall_us": 1149825,
+      "cycles": 2256843717
+    },
+    "Exchange": {
+      "raw_us": [
+        1328125,
+        1234375,
+        1265625,
+        1218750,
+        1281250,
+        1218750
+      ],
+      "pooled_control_us": 812500,
+      "net_us": 437500,
+      "radius_us": 45035,
+      "lead_over_V2_us": -285156,
+      "comparison_halfwidth_us": 57490,
+      "wall_us": 1550342,
+      "cycles": 3142849722
+    },
+    "Balance": {
+      "raw_us": [
+        890625,
+        1000000,
+        953125,
+        937500,
+        875000,
+        984375
+      ],
+      "pooled_control_us": 812500,
+      "net_us": 128906,
+      "radius_us": 64423,
+      "lead_over_V2_us": 23438,
+      "comparison_halfwidth_us": 73670,
+      "wall_us": 1164220,
+      "cycles": 2268269588
+    }
+  }
+}

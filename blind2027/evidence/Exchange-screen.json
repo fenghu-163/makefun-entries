@@ -1,0 +1,489 @@
+{
+  "direct_dp": 52,
+  "files": {
+    "ex1-brief": {
+      "verified": 2,
+      "fallback": [],
+      "solve_us": 16
+    },
+    "p1-practice": {
+      "verified": 8,
+      "fallback": [],
+      "solve_us": 7252
+    },
+    "s0": {
+      "verified": 1,
+      "fallback": [],
+      "solve_us": 2614
+    },
+    "s1": {
+      "verified": 9,
+      "fallback": [],
+      "solve_us": 1452
+    },
+    "s2": {
+      "verified": 7,
+      "fallback": [],
+      "solve_us": 690
+    },
+    "s3": {
+      "verified": 8,
+      "fallback": [
+        16
+      ],
+      "solve_us": 110154
+    },
+    "s4": {
+      "verified": 7,
+      "fallback": [],
+      "solve_us": 3231
+    },
+    "s5": {
+      "verified": 6,
+      "fallback": [],
+      "solve_us": 2855
+    },
+    "s6": {
+      "verified": 11,
+      "fallback": [],
+      "solve_us": 548
+    },
+    "s7": {
+      "verified": 8,
+      "fallback": [],
+      "solve_us": 2556
+    },
+    "s8": {
+      "verified": 6,
+      "fallback": [],
+      "solve_us": 6572
+    },
+    "s9": {
+      "verified": 32,
+      "fallback": [
+        12,
+        10
+      ],
+      "solve_us": 15139
+    },
+    "random": {
+      "verified": 1,
+      "fallback": [],
+      "solve_us": 6436
+    },
+    "heavy": {
+      "verified": 1,
+      "fallback": [
+        16
+      ],
+      "solve_us": 103733
+    },
+    "plane": {
+      "verified": 1,
+      "fallback": [
+        16
+      ],
+      "solve_us": 104509
+    },
+    "cluster": {
+      "verified": 1,
+      "fallback": [
+        16
+      ],
+      "solve_us": 102673
+    },
+    "split16": {
+      "verified": 1,
+      "fallback": [
+        16
+      ],
+      "solve_us": 90623
+    },
+    "split15": {
+      "verified": 1,
+      "fallback": [
+        15
+      ],
+      "solve_us": 57127
+    },
+    "split14": {
+      "verified": 32,
+      "fallback": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "solve_us": 649188
+    },
+    "edge": {
+      "verified": 16,
+      "fallback": [
+        11,
+        11,
+        10,
+        10
+      ],
+      "solve_us": 26001
+    },
+    "force0": {
+      "verified": 18,
+      "fallback": [],
+      "solve_us": 5090
+    },
+    "force18": {
+      "verified": 18,
+      "fallback": [],
+      "solve_us": 13488
+    },
+    "hard0": {
+      "verified": 8,
+      "fallback": [],
+      "solve_us": 2283
+    },
+    "hard1": {
+      "verified": 8,
+      "fallback": [],
+      "solve_us": 2528
+    },
+    "hard2": {
+      "verified": 8,
+      "fallback": [],
+      "solve_us": 1223
+    },
+    "hard3": {
+      "verified": 8,
+      "fallback": [],
+      "solve_us": 5645
+    },
+    "hard4": {
+      "verified": 8,
+      "fallback": [],
+      "solve_us": 5527
+    },
+    "hard5": {
+      "verified": 8,
+      "fallback": [],
+      "solve_us": 1923
+    },
+    "hard6": {
+      "verified": 8,
+      "fallback": [],
+      "solve_us": 6467
+    },
+    "hard7": {
+      "verified": 8,
+      "fallback": [],
+      "solve_us": 5691
+    },
+    "hard8": {
+      "verified": 8,
+      "fallback": [],
+      "solve_us": 4602
+    },
+    "hard9": {
+      "verified": 8,
+      "fallback": [],
+      "solve_us": 6180
+    },
+    "hard10": {
+      "verified": 8,
+      "fallback": [],
+      "solve_us": 10148
+    },
+    "hard11": {
+      "verified": 8,
+      "fallback": [
+        14
+      ],
+      "solve_us": 24530
+    },
+    "hard12": {
+      "verified": 8,
+      "fallback": [],
+      "solve_us": 21635
+    },
+    "hard13": {
+      "verified": 8,
+      "fallback": [],
+      "solve_us": 8683
+    },
+    "hard14": {
+      "verified": 8,
+      "fallback": [],
+      "solve_us": 2773
+    },
+    "hard15": {
+      "verified": 8,
+      "fallback": [
+        16
+      ],
+      "solve_us": 119900
+    },
+    "hard16": {
+      "verified": 8,
+      "fallback": [],
+      "solve_us": 14958
+    },
+    "hard17": {
+      "verified": 8,
+      "fallback": [],
+      "solve_us": 29238
+    },
+    "h0": {
+      "verified": 1,
+      "fallback": [],
+      "solve_us": 1021
+    },
+    "h1": {
+      "verified": 9,
+      "fallback": [],
+      "solve_us": 4798
+    },
+    "h2": {
+      "verified": 7,
+      "fallback": [],
+      "solve_us": 614
+    },
+    "h3": {
+      "verified": 8,
+      "fallback": [
+        16
+      ],
+      "solve_us": 102810
+    },
+    "h4": {
+      "verified": 7,
+      "fallback": [],
+      "solve_us": 3722
+    },
+    "h5": {
+      "verified": 6,
+      "fallback": [],
+      "solve_us": 10266
+    },
+    "h6": {
+      "verified": 11,
+      "fallback": [],
+      "solve_us": 1432
+    },
+    "h7": {
+      "verified": 8,
+      "fallback": [],
+      "solve_us": 1037
+    },
+    "h8": {
+      "verified": 6,
+      "fallback": [],
+      "solve_us": 949
+    },
+    "h9": {
+      "verified": 32,
+      "fallback": [
+        12,
+        10
+      ],
+      "solve_us": 15641
+    },
+    "t0": {
+      "verified": 1,
+      "fallback": [],
+      "solve_us": 4132
+    },
+    "t1": {
+      "verified": 7,
+      "fallback": [],
+      "solve_us": 5534
+    },
+    "t2": {
+      "verified": 6,
+      "fallback": [],
+      "solve_us": 6310
+    },
+    "t3": {
+      "verified": 8,
+      "fallback": [
+        12
+      ],
+      "solve_us": 13344
+    },
+    "t4": {
+      "verified": 8,
+      "fallback": [
+        15
+      ],
+      "solve_us": 67871
+    },
+    "t5": {
+      "verified": 10,
+      "fallback": [],
+      "solve_us": 2826
+    },
+    "t6": {
+      "verified": 11,
+      "fallback": [
+        12
+      ],
+      "solve_us": 11812
+    },
+    "t7": {
+      "verified": 6,
+      "fallback": [],
+      "solve_us": 681
+    },
+    "t8": {
+      "verified": 6,
+      "fallback": [],
+      "solve_us": 2060
+    },
+    "t9": {
+      "verified": 32,
+      "fallback": [
+        11
+      ],
+      "solve_us": 9920
+    },
+    "stress14": {
+      "verified": 32,
+      "fallback": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "solve_us": 741574
+    },
+    "stress15": {
+      "verified": 32,
+      "fallback": [
+        15,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "solve_us": 785150
+    },
+    "stress16": {
+      "verified": 32,
+      "fallback": [
+        16,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "solve_us": 819862
+    }
+  }
+}

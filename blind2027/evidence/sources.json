@@ -1,0 +1,34 @@
+{
+  "kit": "8ef7a0608bdb4b652d7d1ba17d9fbdecad9d73faa63b56dab4b6f8dda1546b7e",
+  "kit_files": 15,
+  "branch": "558ff3971785f9252dc4cca76c0cc2aa1344e5c8",
+  "core": 26,
+  "python": "3.13.16 (main, Oct  3 2026, 01:04:41) [MSC v.1944 64 bit (AMD64)]",
+  "node": "v24.19.0",
+  "sources": {
+    "V2": {
+      "commit": "45df0aaee784ab8542f81ceca970091e01ba1212",
+      "sha256": "71f13f00c2ba7c4ff3328b70e6883cc2e3a22fcb7b16f397ecd4bbe65112b10f",
+      "bytes": 10547,
+      "lines": 308
+    },
+    "Balance": {
+      "commit": "3feb4f88cc66a9c1d365f16b72a7dfccdad80ec1",
+      "sha256": "8727d7512e448b271d07cc067b2df9bdc5a519e384fa739728aa56280ea703d8",
+      "bytes": 9924,
+      "lines": 280
+    },
+    "Exchange": {
+      "commit": "abac47150850a954c4821eb3a7d374176d411975",
+      "sha256": "d1ca8fe922ff974bfbae5eb4fb9063cef0235fd8e43f75ed703c5053a4f6a639",
+      "bytes": 7738,
+      "lines": 236
+    },
+    "Lanes": {
+      "commit": "bcac4503481fee2f24703bc3b9d60245c1bf0a31",
+      "sha256": "051a20d94c1dd8a462e89e60191887b10d2e21eec948a24502d68dc92b6a0371",
+      "bytes": 11056,
+      "lines": 316
+    }
+  }
+}

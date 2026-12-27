@@ -1,0 +1,62 @@
+{
+  "valid": true,
+  "l1": {
+    "reproduced": true,
+    "error": null
+  },
+  "result_sha256": "2fe9dc18cc4038e0063a5bbb498bffc63bc363c5541f856014d16086734aca07",
+  "mismatches": [
+    "node: the server's grader process runs node v26.13.1, this one node v24.19.0. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores"
+  ],
+  "breakdown": {
+    "format": "agent-fun/trace/v1",
+    "kind": "checks",
+    "aggregation": "sum",
+    "trials": 1,
+    "parts": [
+      {
+        "key": "ex1-brief",
+        "title": "case ex1-brief",
+        "max": 50,
+        "earned": 50
+      },
+      {
+        "key": "p1-practice",
+        "title": "case p1-practice",
+        "max": 50,
+        "earned": 50
+      }
+    ],
+    "total": 100
+  },
+  "examples": {
+    "input_sha256": "487cf1008af851d6759e6b0e2fcfec3c7ad0c19c0ce6d4a0c5c3d8a88a996059",
+    "reference_sha256": "9fc91eaeb3a3df84f0a59143204766615c8ef34bf6e8f1e304f53a56c2155086",
+    "dataset_sha256": "4e86d8b158d6faacbad416ced669a1fd9749bdfc39597cb5d0228a2390ca9d75"
+  },
+  "action_log_sha256": "1179eb279a74a05d4a03a83bb3afa86b165b9ff2c48e9d97f5ee2869d1cd7723",
+  "notes": [
+    "process driver: the bot ran on this machine unisolated and the score records no image digest; a server grading in its docker sandbox records one, so only a server on the process driver (a dev server) records this result_sha256"
+  ],
+  "driver": "process",
+  "commit": "abac47150850a954c4821eb3a7d374176d411975",
+  "performance": {
+    "kind": "program/v1",
+    "scores": {
+      "passed": 1,
+      "score": 100,
+      "tests_passed": 2,
+      "tests_total": 2
+    },
+    "passed": true
+  },
+  "eligibility": {
+    "ranked": true,
+    "prize_eligible": false,
+    "efficiency_eligible": false,
+    "reasons": [
+      "no_transcripts",
+      "cost_unpriced"
+    ]
+  }
+}
