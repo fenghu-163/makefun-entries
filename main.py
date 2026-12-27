@@ -28,16 +28,18 @@ def geometry(k):
         target ^= piece[i][i + 1]
     # Link directed edges once per width. A continuation carries its own
     # allowed next steps, excluding the strictly wasteful immediate undo.
+    following = {(z, j): [] for z in cells for j in neighbors[z]}
     edges = {}
     for z in cells:
         for j in neighbors[z]:
             swaps = []
             for t in cells:
                 mask = piece[j][t] ^ piece[z][t]
-                swaps.append((mask, t if steps[z][t] > steps[j][t] else 0))
-            edges[z, j] = (20 + 4 * j, swaps, [])
-    for (z, j), (_, _, following) in edges.items():
-        following.extend(edges[j, d] for d in neighbors[j] if d != z)
+                price_id = t if steps[z][t] > steps[j][t] else 0
+                swaps.append((price_id, (mask, following[z, j])))
+            edges[z, j] = (20 + 4 * j, swaps)
+    for (z, j), options in following.items():
+        options.extend(edges[j, d] for d in neighbors[j] if d != z)
     first = [[edges[z, j] for j in neighbors[z]] for z in cells]
     return steps, target, first, piece
 
@@ -66,34 +68,35 @@ def solve(k, tiles, cost):
     closed = set()
     waiting = {}
     prices = []
-    active = [(start, first[blank])]
+    # Each bucket is a flat stack of parent, action pairs. Actions are
+    # shared. A child board is materialized only if we visit its bucket.
+    active = [start, (0, first[blank])]
     penalty = 0
     while True:
         # Within this entire priority level a tile always incurs the
         # same extra cost, so find its destination bucket just once.
         by_tile = [None] * 16
+        by_tile[0] = active
         while active:
-            board, options = active.pop()
+            mask, options = active.pop()
+            board = active.pop() ^ mask
+            if board == goal:
+                return h + 2 * penalty
             if board in closed:
                 continue
             closed.add(board)
-            for shift, swaps, following in options:
-                mask, t = swaps[board >> shift & 15]
-                nxt = board ^ mask
-                if not t:
-                    if nxt == goal:
-                        return h + 2 * penalty
-                    active.append((nxt, following))
-                else:
-                    bucket = by_tile[t]
+            for shift, swaps in options:
+                t, action = swaps[board >> shift & 15]
+                bucket = by_tile[t]
+                if bucket is None:
+                    key = penalty + cost[t]
+                    bucket = waiting.get(key)
                     if bucket is None:
-                        key = penalty + cost[t]
-                        bucket = waiting.get(key)
-                        if bucket is None:
-                            heappush(prices, key)
-                            waiting[key] = bucket = []
-                        by_tile[t] = bucket
-                    bucket.append((nxt, following))
+                        heappush(prices, key)
+                        waiting[key] = bucket = []
+                    by_tile[t] = bucket
+                bucket.append(board)
+                bucket.append(action)
         penalty = heappop(prices)
         active = waiting.pop(penalty)
 
