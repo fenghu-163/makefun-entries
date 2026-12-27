@@ -126,7 +126,9 @@ if __name__ == '__main__':
     codes = {chr(65+i):n for i,n in enumerate(names)}
     for n in names:
         assert json.loads((LOG/(n+'-grade.json')).read_bytes())['sha256'] == digest(source(n))
-    groups = {'public': PUBLIC, **{k:[k+str(i) for i in range(10)] for k in 'sht'}}
+    groups = {'public': PUBLIC}
+    if tag != 'public':
+        groups.update({k:[k+str(i) for i in range(10)] for k in 'sht'})
     if mode=='warm':
         warm(codes,suite,groups,tag)
     elif mode=='cold':

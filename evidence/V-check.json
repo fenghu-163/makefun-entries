@@ -1,0 +1,9 @@
+{
+  "sha256": "71f13f00c2ba7c4ff3328b70e6883cc2e3a22fcb7b16f397ecd4bbe65112b10f",
+  "ramMiB": 1603,
+  "stdout": [
+    "{'exhaustive': 1780, 'permutations': 936, 'forward': 221, 'relabeled': 1157}",
+    "ex1-brief.in 2 answers match",
+    "p1-practice.in 8 answers match"
+  ]
+}

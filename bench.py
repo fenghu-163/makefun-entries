@@ -51,7 +51,7 @@ def gate(label, announce=True):
         if not waited:
             print(label, 'paused at', ram, 'MiB available', flush=True)
         waited = True
-        time.sleep(6)
+        time.sleep(25)
 
 
 def digest(x):
@@ -213,8 +213,14 @@ if __name__ == '__main__':
     verify_sources()
     if op=='screen':
         suite = tests()
+    if op=='all':
+        suite = tests()
     for name in names:
-        if op=='screen':
+        if op=='all':
+            grade(name)
+            screen(name, suite)
+            check(name)
+        elif op=='screen':
             screen(name, suite)
         elif op=='grade':
             grade(name)

@@ -1,0 +1,41 @@
+{
+  "name": "V",
+  "sha256": "71f13f00c2ba7c4ff3328b70e6883cc2e3a22fcb7b16f397ecd4bbe65112b10f",
+  "bytes": 10547,
+  "ramMiB": 1557,
+  "python": "3.13.16 (main, Oct  3 2026, 01:04:41) [MSC v.1944 64 bit (AMD64)]",
+  "bot": {
+    "commit": "45df0aaee784ab8542f81ceca970091e01ba1212",
+    "source": "commit",
+    "dirty": false,
+    "snapshot_sha256": "e2a56270ce2d264f9654f59f55aff433f34f9707e6da45416dc9cda66547013b"
+  },
+  "valid": true,
+  "l1": {
+    "reproduced": true,
+    "error": null
+  },
+  "performance": {
+    "kind": "program/v1",
+    "scores": {
+      "passed": 1,
+      "score": 100,
+      "tests_passed": 2,
+      "tests_total": 2
+    },
+    "passed": true
+  },
+  "result_sha256": "d351133ec6c96ce0be2f55b93bda4f89c522b4305a63235c8e9f191b7dbd999c",
+  "eligibility": {
+    "ranked": true,
+    "prize_eligible": false,
+    "efficiency_eligible": false,
+    "reasons": [
+      "no_transcripts",
+      "cost_unpriced"
+    ]
+  },
+  "mismatches": [
+    "node: the server's grader process runs node v26.13.1, this one node v24.19.0. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores"
+  ]
+}
