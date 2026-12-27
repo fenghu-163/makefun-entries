@@ -135,14 +135,19 @@ def setup():
     print('Manifest 17/17 and 30 reference pairs verified. Anonymous arms',sorted(mapping),flush=True)
 
 
-def prepare_columns():
-    gate('column table')
-    path = LAB/'E'
+def prepare_columns(shapes):
+    gate('shape table' if shapes else 'column table')
+    path = LAB/('F' if shapes else 'E')
     path.mkdir(exist_ok=True)
     for filename in ['.gitattributes','LICENSE']:
         (path/filename).write_bytes((BASE/filename).read_bytes())
-    for name,target in [('columns','main'), ('columns_build','build')]:
-        (path/(target+'.py')).write_bytes((HERE/(name+'.py')).read_bytes())
+    if shapes:
+        main = runpy.run_path(str(HERE/'variants.py'))['shapes']()
+        (path/'main.py').write_text(main,encoding='ascii',newline='\n')
+        (path/'build.py').write_bytes((HERE/'shapes_build.py').read_bytes())
+    else:
+        for name,target in [('columns','main'), ('columns_build','build')]:
+            (path/(target+'.py')).write_bytes((HERE/(name+'.py')).read_bytes())
     sp.run([sys.executable,'-P','-s','build.py'],cwd=path,check=True)
     fields = iter((BASE/'domains.txt').read_bytes().split())
     original = dict(zip(fields,fields))
@@ -152,18 +157,25 @@ def prepare_columns():
     for key,rows in original.items():
         size = key[1]-48
         slot = key[:1]+key[2:3]+b' '+key[3:]+b' '+key[1:2]
-        assert table[slot] == b' '.join(rows[i::size] for i in range(size))+b'\n'
+        cols = [rows[i::size] for i in range(size)]
+        if shapes and size>=4 and len(cols[0])>=64:
+            codes = []
+            for values in zip(*cols):
+                a,b,d,e = values[:4]
+                codes.append((a==b)+2*(a==d)+4*(a==e)+8*(b==d)+16*(b==e)+32*(d==e))
+            cols.append(bytes(48+x for x in codes))
+            if size==5:
+                codes = [(x==t)+2*(y==t)+4*(z==t)+8*(w==t) for x,y,z,w,t in zip(*cols[:5])]
+                cols.append(bytes(48+x for x in codes))
+        assert table[slot] == b' '.join(cols)+b'\n'
     if not (path/'.git').exists():
         git(path,'init','-q','-b','evaluation')
         git(path,'config','core.autocrlf','false')
     git(path,'add','.gitattributes','LICENSE','build.py','domains.txt','main.py')
     if git(path,'status','--porcelain'):
-        git(path,'-c','commit.gpgsign=false','commit','-qm','Column-oriented arithmetic domains')
+        git(path,'-c','commit.gpgsign=false','commit','-qm','Equality flags' if shapes else 'Column-oriented domains')
     assert not git(path,'status','--porcelain')
     assert sum(len((path/name).read_bytes()) for name in git(path,'ls-files').splitlines())<=1048576
-    labels = list('ABCDE')
-    random.SystemRandom().shuffle(labels)
-    record(LAB/'aliases.json',dict(zip('ABCDE',labels)))
 
 
 def solver(label):
@@ -278,7 +290,7 @@ def grade(labels,tag):
 
 
 def cold(labels,tag,blocks,count):
-    assert len(labels) in (2,5)
+    assert len(labels) in (2,6)
     orders=list(itertools.permutations(labels+[NULL]))
     rng=random.Random(20261227)
     for b in range(blocks):
@@ -328,7 +340,7 @@ def reveal(labels,tag):
         files = {name:dict(sha256=sha((path/name).read_bytes()),bytes=(path/name).stat().st_size)
                  for name in git(path,'ls-files').splitlines()}
         assert len(files)==5 and not git(path,'status','--porcelain')
-        meta[a]=dict(version=mapping.get(aliases[a],'columns'),commit=git(path,'rev-parse','HEAD'),
+        meta[a]=dict(version=mapping.get(aliases[a],'columns' if aliases[a]=='E' else 'shapes'),commit=git(path,'rev-parse','HEAD'),
                      tree=git(path,'rev-parse','HEAD^{tree}'),files=files,
                      total=sum(item['bytes'] for item in files.values()))
     record(RESULTS/(tag+'.json'),meta)
@@ -347,7 +359,11 @@ if __name__ == '__main__':
             tag,arms,*extra=args
             assert not (RESULTS/(tag+'.jsonl')).exists()
             if not (LAB/'aliases.json').exists():
-                prepare_columns()
+                prepare_columns(False)
+                prepare_columns(True)
+                shuffled=list('ABCDEF')
+                random.SystemRandom().shuffle(shuffled)
+                record(LAB/'aliases.json',dict(zip('ABCDEF',shuffled)))
             aliases=json.loads((LAB/'aliases.json').read_bytes())
             labels=sorted(aliases) if arms=='all' else list(arms)
             if mode=='warm':

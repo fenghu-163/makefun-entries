@@ -37,7 +37,7 @@ def trimmed(nums):
 def cold(tag):
     data=records(tag)
     arms=sorted(set(data[0][2])-{'null'})
-    assert len(arms) in (2,5)
+    assert len(arms) in (2,6)
     counts={len(v) for _,_,row in data for v in row.values()}
     assert counts=={30}
     blocks=len(data)//7

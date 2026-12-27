@@ -31,3 +31,17 @@ def variants(base):
     new.remove(pivot)
     index, choices, _, _ = pivot''')
     return {'eager':eager, 'order':order, 'direct':Path(__file__).with_name('direct.py').read_text()}
+
+
+def shapes():
+    """Use the same search as columns and replace its domain construction."""
+    program = Path(__file__).with_name('columns.py').read_text()
+    fields = Path(__file__).with_name('shapes_domain.py').read_text()
+    start = program.index('            m = len(pos)')
+    stop = program.index('            if len(valid) == 1:')
+    program = program[:start] + '''            cols, masks, valid = load_cage(pos, raw, occupied, cells, claims, pairs, block, clash)
+''' + program[stop:]
+    program = program.replace('    pairs = {}','''    clash = [bytes(48) + bytes(255 if i & j else 0 for j in range(64)) + bytes(144)
+             for i in range(64)]
+    pairs = {}''')
+    return program.replace('def solve(data):',fields+'\n\ndef solve(data):')

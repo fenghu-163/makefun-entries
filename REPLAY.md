@@ -17,7 +17,7 @@ $p = 'C:\Users\chunq\AppData\Roaming\uv\python\cpython-3.13.16-windows-x86_64-no
 & $p -B -P -s runner.py exact exact1 all
 & $p -B -P -s runner.py exact exact2 all
 & $p -B -P -s runner.py shuffle permuted all
-& $p -B -P -s runner.py warm screen all 4 5
+& $p -B -P -s runner.py warm screen all 4 6
 & $p -B -P -s runner.py cold trial all 1 30
 & $p -B -P -s analyse.py exact exact1
 & $p -B -P -s analyse.py exact exact2
