@@ -1,0 +1,190 @@
+{
+  "weightedtile_W": [
+    {
+      "role": "preRun",
+      "rel_under_sessions": "2026/12/26/rollout-2026-12-26T22-30-37-01a2b2c2-be13-7ca1-8955-9b3161d797b3.jsonl",
+      "bytes": 1483768,
+      "sha256": "ca9b5909e20aef5e9104b42cef3deaa821debe72a0cf3344dc18319a0382d517"
+    },
+    {
+      "role": "plan",
+      "rel_under_sessions": "2026/12/27/rollout-2026-12-27T00-12-00-01a2b31f-9093-7b22-942d-2171e4680a9f.jsonl",
+      "bytes": 2082471,
+      "sha256": "ede5ac45bf92dd6fa4b0bb33d6b3b65e64e6039d7f8295da25ddb7f106a6020f"
+    },
+    {
+      "role": "build (wrote B)",
+      "rel_under_sessions": "2026/12/27/rollout-2026-12-27T01-48-42-01a2b378-19bf-7d00-aaf9-b4326e1d756c.jsonl",
+      "bytes": 909189,
+      "sha256": "f25bb5086087a809fe60c34a8fcedadd1a8b747a5a3319acab0297aef9e9ab91"
+    },
+    {
+      "role": "blind",
+      "rel_under_sessions": "2026/12/27/rollout-2026-12-27T03-49-49-01a2b3e6-fd34-7752-8f1f-c5490876b896.jsonl",
+      "bytes": 1304305,
+      "sha256": "8ad8cf9bca5b00832ef7f2d974b8744fc9a5ef9e10d73553e7d7a9789b1be240"
+    },
+    {
+      "role": "plan2",
+      "rel_under_sessions": "2026/12/27/rollout-2026-12-27T04-11-59-01a2b3fb-46be-76d2-aa6f-6150f3744423.jsonl",
+      "bytes": 1730211,
+      "sha256": "359e620dce82f20bcbd86f4830d8df9dcd94a4ab3384936d5fbb54a008cbca1a"
+    },
+    {
+      "role": "build2",
+      "rel_under_sessions": "2026/12/27/rollout-2026-12-27T04-48-43-01a2b41c-e95e-7232-b8e0-994d20a8e128.jsonl",
+      "bytes": 606317,
+      "sha256": "21225eb2e96be5c82e67f7740d050154cdf3dafa1e4d053d902a08b809bd90b2"
+    },
+    {
+      "role": "blind2",
+      "rel_under_sessions": "2026/12/27/rollout-2026-12-27T05-08-48-01a2b42f-4b8a-70a0-91bc-e97183777615.jsonl",
+      "bytes": 1083018,
+      "sha256": "52743248c41481bc41e95a447ec78d41f0449603de50c3d06ab24cfce35f08d4"
+    },
+    {
+      "role": "ultra1814 (WROTE W)",
+      "rel_under_sessions": "2026/12/27/rollout-2026-12-27T18-18-23-01a2b702-2fbb-7263-9ba3-34212edb486f.jsonl",
+      "bytes": 1588763,
+      "sha256": "fa4f7921012ea961fc2df510c5f0341a0874f8108e917de2017c37b7ffb5ae68"
+    },
+    {
+      "role": "blind1927 (KEEP W)",
+      "rel_under_sessions": "2026/12/27/rollout-2026-12-27T19-30-16-01a2b743-ffc8-7423-bed1-f343720e4e9c.jsonl",
+      "bytes": 1734759,
+      "sha256": "95b9f0cc86cfd633a5a69c4cec483b273f0ec2a4fb9ea1fd67b4588857623e36"
+    }
+  ],
+  "tsp_V2": [
+    {
+      "role": "preRun (WROTE V2)",
+      "rel_under_sessions": "2026/12/26/rollout-2026-12-26T22-09-49-01a2b2af-b414-72a3-964f-775a2e1aeee4.jsonl",
+      "bytes": 1713537,
+      "sha256": "cf46dec1b1ee11b93a95186b11d84b88f692fab50fd1396d5591f76c91a08075"
+    },
+    {
+      "role": "plan",
+      "rel_under_sessions": "2026/12/27/rollout-2026-12-27T03-48-59-01a2b3e6-377f-79d1-b648-3499b0547200.jsonl",
+      "bytes": 1215411,
+      "sha256": "53c61d53648d5a0e92973600bba5c8ee37064173bf74495015ac329bc9d07a93"
+    },
+    {
+      "role": "build",
+      "rel_under_sessions": "2026/12/27/rollout-2026-12-27T04-09-43-01a2b3f9-3672-7da1-b427-bb175b8467ea.jsonl",
+      "bytes": 699728,
+      "sha256": "97d8b471c3e15e7d158cc75589b3a44fdabd1dcf2c13cc64426e23aa36da1ed4"
+    },
+    {
+      "role": "blind",
+      "rel_under_sessions": "2026/12/27/rollout-2026-12-27T04-29-33-01a2b40b-5e42-7720-af6e-cfe9edd2152e.jsonl",
+      "bytes": 1504103,
+      "sha256": "a9cce51163f1e3ce1fb6d7078cf687960a5347ccde93f00a0a9c1af55ff15568"
+    },
+    {
+      "role": "plan2",
+      "rel_under_sessions": "2026/12/27/rollout-2026-12-27T04-49-17-01a2b41d-6cc8-79f0-bd99-934acb7f380a.jsonl",
+      "bytes": 1504757,
+      "sha256": "a376f01bf9a361e5a185230a3f171bce6e206287ce428acf4ad1721f4e4efa3b"
+    },
+    {
+      "role": "ultra1814 (kept V2)",
+      "rel_under_sessions": "2026/12/27/rollout-2026-12-27T18-17-23-01a2b701-42ad-72e0-bb52-54c89068199e.jsonl",
+      "bytes": 1980577,
+      "sha256": "e47fa37a950fa97be87b0d5b29f28ab1974b7c9e45355eac81eec5938479d975"
+    },
+    {
+      "role": "blind2027 (KEEP V2)",
+      "rel_under_sessions": "2026/12/27/rollout-2026-12-27T20-30-03-01a2b77a-bbed-78e0-a038-7a6bec05bfed.jsonl",
+      "bytes": 2344736,
+      "sha256": "7308c3516c3a5501c6a8c1e51919368d838e580fbd43073f8e55bed60b440747"
+    }
+  ],
+  "kenkencage_B": [
+    {
+      "role": "preRun (wrote A + build.py + domains.txt)",
+      "rel_under_sessions": "2026/12/26/rollout-2026-12-26T22-09-18-01a2b2af-3ae2-74f3-ad35-ae20b93fa925.jsonl",
+      "bytes": 1707622,
+      "sha256": "a3a1698bfb5e75c5ecda1e235965007dd37d631e3ad2691a668d333a4b37df20"
+    },
+    {
+      "role": "plan",
+      "rel_under_sessions": "2026/12/27/rollout-2026-12-27T03-48-46-01a2b3e6-0663-7760-a321-d383de6e93d3.jsonl",
+      "bytes": 1458404,
+      "sha256": "604e844ccac16f7c4b0048ba86db57bdec2165bf54e528a91a857328fba14066"
+    },
+    {
+      "role": "build (WROTE B/BN)",
+      "rel_under_sessions": "2026/12/27/rollout-2026-12-27T04-09-32-01a2b3f9-08a5-7270-8757-693c3f48c3e4.jsonl",
+      "bytes": 915372,
+      "sha256": "cb1f53af46d0499d44e0c705473e2d23cb880271bc7d94fcbe87aa268e91af5b"
+    },
+    {
+      "role": "blind (KEEP B)",
+      "rel_under_sessions": "2026/12/27/rollout-2026-12-27T04-29-22-01a2b40b-31c3-73f3-8123-643eb49f7785.jsonl",
+      "bytes": 1572800,
+      "sha256": "e4a44ec3e26378d0f63d32d9a3e61526b77fca2392c201c097ccd31bb4d94425"
+    },
+    {
+      "role": "plan2",
+      "rel_under_sessions": "2026/12/27/rollout-2026-12-27T04-49-05-01a2b41d-3fbc-7fd0-9815-48f3fd952537.jsonl",
+      "bytes": 1084181,
+      "sha256": "ecd450bc4f968d2fe255051fa7303065865a0ced449879e99bf96201b4d11abe"
+    },
+    {
+      "role": "ultra1814 (kept B)",
+      "rel_under_sessions": "2026/12/27/rollout-2026-12-27T18-18-37-01a2b702-643b-7f11-844d-9f250194443f.jsonl",
+      "bytes": 2479108,
+      "sha256": "0d5431b3597db27146e3a358ede52009fa5d2db8dcf8982975e4026180e2ef3d"
+    },
+    {
+      "role": "blind2027 (KEEP B)",
+      "rel_under_sessions": "2026/12/27/rollout-2026-12-27T20-30-22-01a2b77b-0351-72a1-b5e4-839335deeb23.jsonl",
+      "bytes": 1495989,
+      "sha256": "9b96f1c8821be6759db09cd78e489646a07421235caf4883c50c8c4775539bc6"
+    }
+  ],
+  "gameoflife": [
+    {
+      "role": "preRun (WROTE B = 418984a9)",
+      "rel_under_sessions": "2026/12/26/rollout-2026-12-26T22-30-50-01a2b2c2-f35d-7b32-9499-87527500f3c1.jsonl",
+      "bytes": 2168149,
+      "sha256": "788f5219df70b3922179e264af1e22a5e092d6901ec98bf99ae717c6b1e20624"
+    },
+    {
+      "role": "plan",
+      "rel_under_sessions": "2026/12/27/rollout-2026-12-27T03-48-31-01a2b3e5-cc9f-7582-8b14-7d706c8a2a20.jsonl",
+      "bytes": 1346615,
+      "sha256": "cd283fd4a9cf93ac749e741500620e8778752fcaa91c6ed73c6741b3f2a6df7d"
+    },
+    {
+      "role": "build",
+      "rel_under_sessions": "2026/12/27/rollout-2026-12-27T04-09-21-01a2b3f8-dd2e-7483-8a8f-d85cb793dec6.jsonl",
+      "bytes": 907088,
+      "sha256": "c9ea0a89ddc035bdeb84cc4599bc1888be494095cca4d8f82990455f9d07c4cb"
+    },
+    {
+      "role": "blind (KEEP B)",
+      "rel_under_sessions": "2026/12/27/rollout-2026-12-27T04-29-11-01a2b40b-05b9-7930-be1e-dfab431969c8.jsonl",
+      "bytes": 1435403,
+      "sha256": "87b74c1ac2d9542fe320859d5c6dc28e437eb6d7db64a63d21e38c4526d90f32"
+    },
+    {
+      "role": "plan2",
+      "rel_under_sessions": "2026/12/27/rollout-2026-12-27T04-48-54-01a2b41d-132e-7610-ae27-3b85d4529ec0.jsonl",
+      "bytes": 1288428,
+      "sha256": "87c91a24870bd2611a884c10bfa3ff74bc7f3413a8fcd1113e82b87f79ecdf8f"
+    },
+    {
+      "role": "ultra1814 (WROTE R via node_repl)",
+      "rel_under_sessions": "2026/12/27/rollout-2026-12-27T18-18-51-01a2b702-9e01-7d00-a08b-95b5916cb8ac.jsonl",
+      "bytes": 2018472,
+      "sha256": "ef7870f1b892069a004ccaa9f99729300ac07e187686f5048d197babbff5b44e"
+    },
+    {
+      "role": "blind2147 (KEEP R)",
+      "rel_under_sessions": "2026/12/27/rollout-2026-12-27T21-49-05-01a2b7c3-1762-7b13-af38-9b88607b1048.jsonl",
+      "bytes": 1569563,
+      "sha256": "19586a8f50bfa03f8e2293e5db5afa036a5b98428b69e1a4d24c136f86825611"
+    }
+  ]
+}
