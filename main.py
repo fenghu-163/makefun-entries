@@ -47,7 +47,7 @@ def layout(n):
 
 def distances(n, prices, moves, flip, planes, bits):
     """Dijkstra from sorted, all states at one cost in a single integer."""
-    size = n << (n - 1)
+    all_states = (1 << (n << (n - 1))) - 1
     pending = [0] * (2 * n * max(prices) + 1)
     pending[0] = 1 << ((n - 1) << (n - 1))
     seen = 0
@@ -61,7 +61,7 @@ def distances(n, prices, moves, flip, planes, bits):
         for i in range(cost.bit_length()):
             if cost & (1 << i):
                 digits[i] |= x
-        if seen == (1 << size) - 1:
+        if seen == all_states:
             break
 
         # One full block reversal supplies every reversed prefix.
@@ -119,18 +119,25 @@ def solve(start, prices):
     goal = shift << shift
     moves = [[(k, price, (k-1-j if j < k else j) << shift)
               for k, price in enumerate(prices, 2)] for j in range(n)]
-    # Greedy placement uses fewer than 2n flips. Allow room for g and h.
-    bins = [[] for _ in range(4 * n * max(prices) + 1)]
-    bins[dist[b]].append((start, 0, a, b, 0))
+    # Greedy placement uses each length once plus at most n-2 setup flips.
+    # A generated child pays at most one more flip and has h <= cap.
+    peak = max(prices)
+    cap = sum(prices) + (n - 2) * peak
+    infinity = 2 * cap + peak + 1
+    # Each bucket is a stack linked through the last field of each entry.
+    # Keep the current stack local, including zero-increase successors.
+    bins = [None] * infinity
+    bins[dist[b]] = (start, 0, a, b, 0, None)
     seen = {}
     for f, todo in enumerate(bins):
+        bins[f] = None
         while todo:
-            parent, g, a, b, last = todo.pop()
+            parent, g, a, b, last, todo = todo
             if a == goal:
                 return g
             # Materialize only popped children. Reopen on a cheaper arrival.
             p = parent[last-1::-1] + parent[last:] if last else parent
-            if seen.get(p, 999) <= g:
+            if seen.get(p, infinity) <= g:
                 continue
             seen[p] = g
             first = adjacent[p[0]]
@@ -151,7 +158,10 @@ def solve(start, prices):
                 left, right = dist[m], dist[t]
                 d = cost + (right if right > left else left)
                 # The inverse bound can drop by more than the edge price.
-                bins[d if d > f else f].append((p, cost, m, t, k))
+                if d <= f:
+                    todo = (p, cost, m, t, k, todo)
+                else:
+                    bins[d] = (p, cost, m, t, k, bins[d])
 
 
 def main():
