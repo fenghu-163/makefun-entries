@@ -1,0 +1,40 @@
+{
+  "kit": "5f27a841e818edda13c912f2b699f9241fd971abbee6dbf0dddd594ac557e4af",
+  "kit_files": 19,
+  "main": "5d75bdf521210c70c32c8136976d5bdd4df498edc615213a38bc9c16e3efdb2e",
+  "seed": 288143,
+  "runtime": "3.13.16 (main, Oct  3 2026, 01:04:41) [MSC v.1944 64 bit (AMD64)]",
+  "groups": {
+    "official": 69,
+    "random": 1024,
+    "corridors": 88,
+    "seams": 144,
+    "corners": 1024,
+    "held": 14
+  },
+  "official": {
+    "ex1-worked": [
+      8,
+      26,
+      "a34b40ffa6a48d617941da2024b9c738f72f73dc4ec8044be00b2bcbea31f58e"
+    ],
+    "ex2-edges": [
+      31,
+      145,
+      "afcc09f498868b1ee0a94821c14c108dffe9bf5384041331d6b857f52038161d"
+    ],
+    "p1-practice": [
+      16,
+      80,
+      "b4d8f6b92ef01b2fcbecb2e44165a5f0b090d2b5b30b58a132512ba770ccda25"
+    ],
+    "p2-practice": [
+      14,
+      76,
+      "7896c52569492b3000bb242505aac3d370a5a4176c943ac6a74c4f35c28d54cb"
+    ]
+  },
+  "cases": 2363,
+  "min_free_mib": 2297,
+  "cases_and_answers_sha256": "2c4d7e0668151128cb8d7e3a30f28eb63490fb0deb2b7d845b0d2975de6de6ef"
+}
