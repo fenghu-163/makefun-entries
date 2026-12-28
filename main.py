@@ -9,16 +9,24 @@ def layout(n):
     bits = (size + 7) & -8
     full = (1 << size) - 1
     moves = []
-    rows = [[] for _ in range(width)]
+    columns = [[None] * size, [None] * size]  # flip lengths start at 2
     for k in range(2, n + 1):
         cut = 1 << (k - 1)
         # In the search, reverse k-1 gap bits and replace the cut bit.
         rev = [0]
         for i in range(1, k):
             rev += [x + (cut >> i) for x in rev]
-        for x, row in enumerate(rows):
-            y = (x & -(2 * cut)) | rev[x % cut]
-            row.append((y, y + cut if k < n else y))
+        # Tabulate the new position and both possible boundary outcomes.
+        # Masks differing only at the old cut have identical successors.
+        column = []
+        for pos in range(n):
+            base = (k - 1 - pos if pos < k else pos) * width
+            if k == n:
+                column.extend([(base + x, base + x) for x in rev])
+            else:
+                for y in range(base, base + width, 2 * cut):
+                    column.extend([(y + x, y + cut + x) for x in rev] * 2)
+        columns.append(column)
 
         # In the relaxation, bit i represents a whole abstract state.
         # Swapping coordinates a,b of i exchanges two sets of bits b-a apart.
@@ -42,10 +50,10 @@ def layout(n):
         planes.append(((bits - 1) * bit, mask))
     adjacent = [[1 << min(i, j) if abs(i-j) == 1 else 0 for j in range(n)]
                 for i in range(n)]
-    return rows, adjacent, moves, flip, planes, bits
+    return list(zip(*columns)), adjacent, moves, flip, planes, bits
 
 
-def distances(n, prices, moves, flip, planes, bits):
+def distances(n, prices, moves, flip, planes, bits, roots):
     """Dijkstra from sorted, all states at one cost in a single integer."""
     all_states = (1 << (n << (n - 1))) - 1
     pending = [0] * (2 * n * max(prices) + 1)
@@ -58,10 +66,31 @@ def distances(n, prices, moves, flip, planes, bits):
         if not x:
             continue
         seen |= x
-        for i in range(cost.bit_length()):
-            if cost & (1 << i):
-                digits[i] |= x
-        if seen == all_states:
+        # Set a bit in each plane selected by this layer's cost.
+        if cost & 1:
+            digits[0] |= x
+        if cost & 2:
+            digits[1] |= x
+        if cost & 4:
+            digits[2] |= x
+        if cost & 8:
+            digits[3] |= x
+        if cost & 16:
+            digits[4] |= x
+        if cost & 32:
+            digits[5] |= x
+        if cost & 64:
+            digits[6] |= x
+        if cost & 128:
+            digits[7] |= x
+        if seen & roots == roots:
+            # All unsettled states cost at least cost+1. Clipping every
+            # distance at that value also preserves monotonicity under
+            # adding gaps, which the deferred expansions rely on.
+            missing = all_states ^ seen
+            for i in range((cost + 1).bit_length()):
+                if (cost + 1) & (1 << i):
+                    digits[i] |= missing
             break
 
         # One full block reversal supplies every reversed prefix.
@@ -108,17 +137,24 @@ def solve(start, prices):
     if n not in layouts:
         layouts[n] = layout(n)
     rows, adjacent, *plan = layouts[n]
-    dist = distances(n, prices, *plan)
     inverse = bytes(start.index(i) for i in range(n))
     a, b = pattern(start), pattern(inverse)
+    dist = distances(n, prices, *plan, (1 << a) | (1 << b))
     # Reversing a flip word solves the inverse for exactly the same cost.
     if dist[a] > dist[b]:
         start, a, b = inverse, b, a
     shift = n - 1
     mask = (1 << shift) - 1
     goal = shift << shift
-    moves = [[(k, price, (k-1-j if j < k else j) << shift)
-              for k, price in enumerate(prices, 2)] for j in range(n)]
+    # Full reversal changes the bottom value. For shorter flips the
+    # inverse pattern can get cheaper only if a new adjacent pair forms.
+    head = [i << shift for i in range(n)]
+    whole = prices[-1]
+    moves = [(k, price, k - 1) for k, price in enumerate(prices[:-1], 2)]
+    threshold = 4
+    costly = [move for move in moves if move[1] >= threshold]
+    delay = min((move[1] for move in costly), default=0)
+    immediate = [[move for move in moves if move[0] != prev] for prev in range(n + 1)]
     # Greedy placement uses each length once plus at most n-2 setup flips.
     # A generated child pays at most one more flip and has h <= cap.
     peak = max(prices)
@@ -135,26 +171,70 @@ def solve(start, prices):
             parent, g, a, b, last, todo = todo
             if a == goal:
                 return g
+            if last < 0:
+                # A complemented length resumes the same parent at the
+                # lower bound for all its unexamined non-joining flips.
+                p = parent
+                if seen[p] < g:
+                    continue
+                last = ~last
+                row = rows[a]
+                first = adjacent[p[0]]
+                for k, price, prev in costly:
+                    if k == last:
+                        continue
+                    v = p[k]
+                    if first[v]:  # joins were examined on the first visit
+                        continue
+                    m = row[k][1]
+                    t = b ^ adjacent[v][p[prev]]
+                    cost = g + price
+                    left, right = dist[m], dist[t]
+                    d = cost + (right if right > left else left)
+                    if d <= f:
+                        todo = (p, cost, m, t, k, todo)
+                    else:
+                        bins[d] = (p, cost, m, t, k, bins[d])
+                continue
+
             # Materialize only popped children. Reopen on a cheaper arrival.
             p = parent[last-1::-1] + parent[last:] if last else parent
             if seen.get(p, infinity) <= g:
                 continue
             seen[p] = g
-            first = adjacent[p[0]]
-            for (k, price, base), (good, bad) in zip(moves[a >> shift], rows[a & mask]):
-                if k == last:
-                    continue
-                cost = g + price
-                if k == n:
-                    t = (b & mask) | (p[0] << shift)
-                    m = good
+            top = p[0]
+            row = rows[a]
+            # Without a join the inverse gaps stay the same or grow.
+            # Thus one queue entry covers the whole expensive group.
+            when = g + dist[b] + delay
+            if when > f:
+                bins[when] = (p, g, a, b, ~last, bins[when])
+                cutoff = threshold
+            else:
+                cutoff = 10
+            if last != n:
+                m = row[n][0]
+                t = (b & mask) | head[top]
+                cost = g + whole
+                left, right = dist[m], dist[t]
+                d = cost + (right if right > left else left)
+                if d <= f:
+                    todo = (p, cost, m, t, n, todo)
                 else:
-                    # Only the boundary pair changes in the inverse gap set.
-                    v = p[k]
-                    join = first[v]
-                    m = good if join else bad
-                    t = b ^ join ^ adjacent[v][p[k-1]]
-                m += base
+                    bins[d] = (p, cost, m, t, n, bins[d])
+            first = adjacent[top]
+            for k, price, prev in immediate[last]:
+                v = p[k]
+                join = first[v]
+                if join:
+                    m = row[k][0]
+                    t = b ^ join ^ adjacent[v][p[prev]]
+                elif price >= cutoff:
+                    continue
+                else:
+                    m = row[k][1]
+                    t = b ^ adjacent[v][p[prev]]
+                cost = g + price
                 left, right = dist[m], dist[t]
                 d = cost + (right if right > left else left)
                 # The inverse bound can drop by more than the edge price.
@@ -180,4 +260,8 @@ def main():
 
 
 if __name__ == "__main__":
+    # One file per process. Search entries point only to older entries
+    # and immutable stacks, so reference counting reclaims them promptly.
+    import gc
+    gc.disable()
     main()
