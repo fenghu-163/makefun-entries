@@ -1,0 +1,19 @@
+u-zbgdsb-game-of-life-sprint-fastest-sparse-and-dense-0965d356 dev, driver process
+bot       D:\D\gimini antigravity\projects\makefun-bounties\gameoflife-blind2147\work\P @ worktree@e94870317b4f
+status    finished
+examples  the pack's dev examples, examples/input/ and examples/reference/ (dataset_sha256 4c491bee9a8cc862b5e0c388358376061243c126b2cd3b4de14a9825a3a3305b)
+scores    {"passed":1,"score":100,"tests_passed":2,"tests_total":2} (the scorer's scores.json)
+checks    100 of 100 points over 2 checks (the scorer's checks.json)
+  ex1-brief  50 of 50: case ex1-brief
+  p1-practice  50 of 50: case p1-practice
+cost      unpriced over 0 usage lines (provenance none)
+authored  0.000000000 of 192 counted lines
+eligible  ranked yes, prize no, efficiency no (no_transcripts, cost_unpriced)
+          the grade's alone: where u-zbgdsb-game-of-life-sprint-fastest-sparse-and-dense-0965d356 requires transcripts, the site's transcript gate runs at submission and can still refuse the entry (thinking_reproduces, thinking_revised and the rest); `makefun check --kit . --repo <your repository>` runs that gate over your transcripts, or where the competition takes no transcript upload says each check's bar
+action_log_sha256 5d4c563cdd2588c6ed4c68a79c15b8aed5e0bc25715820aaae49d990ace63c3b
+result_sha256     decaf3bfe22a31c0dc683022bd1e1b00d5e5d6be49f5b2c2eb255f899e00bc93
+L1 regrade        reproduced byte for byte
+entry             not a house account's, not a baseline, no transcripts (--house, --baseline and the transcripts are part of the score)
+this result_sha256 cannot equal the server's:
+  - node: the server's grader process runs node v26.13.1, this one node v24.19.0. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores
+note: process driver: the bot ran on this machine unisolated and the score records no image digest; a server grading in its docker sandbox records one, so only a server on the process driver (a dev server) records this result_sha256

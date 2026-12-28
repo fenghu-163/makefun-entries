@@ -1,0 +1,7 @@
+{
+  "python": "3.13.16 (main, Oct  3 2026, 01:04:41) [MSC v.1944 64 bit (AMD64)]",
+  "cpu": 20,
+  "executable": "cc3c36bac1c0cc4528c362576e4d3fd24c566cec7eb5eefb3f123739b6171f50",
+  "platform": "win32",
+  "affinity_mask": 1048576
+}

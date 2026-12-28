@@ -1,0 +1,50 @@
+{
+  "programs": {
+    "B": {
+      "sha256": "939c10252d96aecb125dc56c881faeca41b7530c3f505e50fc3197f4d7a754df",
+      "bytes": 7584,
+      "lines": 219
+    },
+    "P": {
+      "sha256": "6935f41d15fa6af79aafef5611445b5aaceaa290687d5fb15c08682411780777",
+      "bytes": 7645,
+      "lines": 220
+    },
+    "M": {
+      "sha256": "3231597f27d7ed7c2706eba58e89574c2783b42ba08b50302acefdd21693da43",
+      "bytes": 8037,
+      "lines": 232
+    },
+    "R": {
+      "sha256": "d3d2f7d65e56a0cf33b6e52fa0942b968698c8c12344225524649558cc96ab49",
+      "bytes": 8098,
+      "lines": 233
+    },
+    "N": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0
+    }
+  },
+  "public": {
+    "B": {
+      "ex1-brief.in": "3 9000036\n",
+      "p1-practice.in": "508 15006063682\n"
+    },
+    "P": {
+      "ex1-brief.in": "3 9000036\n",
+      "p1-practice.in": "508 15006063682\n"
+    },
+    "M": {
+      "ex1-brief.in": "3 9000036\n",
+      "p1-practice.in": "508 15006063682\n"
+    },
+    "R": {
+      "ex1-brief.in": "3 9000036\n",
+      "p1-practice.in": "508 15006063682\n"
+    }
+  },
+  "version": "3.13.16 (main, Oct  3 2026, 01:04:41) [MSC v.1944 64 bit (AMD64)]",
+  "cpu": 20,
+  "kit_files": 15
+}
