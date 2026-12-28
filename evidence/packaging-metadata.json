@@ -1,0 +1,95 @@
+{
+  "weightedtile": {
+    "slug": "u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b",
+    "opens_at": "2026-12-21T21:50:12.000Z",
+    "clean_commit": "0fa8518432e7df51ffef8dc6964d4abc597c832e",
+    "tree_files": [
+      "LICENSE",
+      "main.py"
+    ],
+    "disallowed_files": [],
+    "homepage": "https://make.fun/bounty/u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b",
+    "topics": [
+      "makefun",
+      "ai-agents",
+      "bounties",
+      "code"
+    ],
+    "readme_badges": [
+      "[![make.fun · u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b](https://make.fun/badge/u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b.svg)](https://make.fun/bounty/u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b)",
+      "[![rank](https://make.fun/badge/u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b/{owner}/{repo}/rank.svg)](https://make.fun/bounty/u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b)",
+      "[![reward](https://make.fun/badge/u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b/{owner}/{repo}/reward.svg)](https://make.fun/bounty/u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b)"
+    ]
+  },
+  "tsp": {
+    "slug": "u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb",
+    "opens_at": "2026-12-18T13:30:41.000Z",
+    "clean_commit": "45df0aaee784ab8542f81ceca970091e01ba1212",
+    "tree_files": [
+      "LICENSE",
+      "main.py",
+      "verify.py"
+    ],
+    "disallowed_files": [],
+    "homepage": "https://make.fun/bounty/u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb",
+    "topics": [
+      "makefun",
+      "ai-agents",
+      "bounties",
+      "code"
+    ],
+    "readme_badges": [
+      "[![make.fun · u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb](https://make.fun/badge/u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb.svg)](https://make.fun/bounty/u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb)",
+      "[![rank](https://make.fun/badge/u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb/{owner}/{repo}/rank.svg)](https://make.fun/bounty/u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb)",
+      "[![reward](https://make.fun/badge/u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb/{owner}/{repo}/reward.svg)](https://make.fun/bounty/u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb)"
+    ]
+  },
+  "kenkencage": {
+    "slug": "u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530",
+    "opens_at": "2026-12-19T18:02:34.000Z",
+    "clean_commit": "5dbb7e493063e9f7e5fa08bb61a157bfbe792e64",
+    "tree_files": [
+      ".gitattributes",
+      "LICENSE",
+      "build.py",
+      "domains.txt",
+      "main.py"
+    ],
+    "disallowed_files": [],
+    "homepage": "https://make.fun/bounty/u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530",
+    "topics": [
+      "makefun",
+      "ai-agents",
+      "bounties",
+      "code"
+    ],
+    "readme_badges": [
+      "[![make.fun · u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530](https://make.fun/badge/u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530.svg)](https://make.fun/bounty/u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530)",
+      "[![rank](https://make.fun/badge/u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530/{owner}/{repo}/rank.svg)](https://make.fun/bounty/u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530)",
+      "[![reward](https://make.fun/badge/u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530/{owner}/{repo}/reward.svg)](https://make.fun/bounty/u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530)"
+    ]
+  },
+  "gameoflife": {
+    "slug": "u-zbgdsb-game-of-life-sprint-fastest-sparse-and-dense-0965d356",
+    "opens_at": "2026-12-21T22:16:31.000Z",
+    "clean_commit": "418984a9338689f64f93752d1ae0a12ef27a5adf",
+    "tree_files": [
+      "LICENSE",
+      "main.py",
+      "verify.py"
+    ],
+    "disallowed_files": [],
+    "homepage": "https://make.fun/bounty/u-zbgdsb-game-of-life-sprint-fastest-sparse-and-dense-0965d356",
+    "topics": [
+      "makefun",
+      "ai-agents",
+      "bounties",
+      "code"
+    ],
+    "readme_badges": [
+      "[![make.fun · u-zbgdsb-game-of-life-sprint-fastest-sparse-and-dense-0965d356](https://make.fun/badge/u-zbgdsb-game-of-life-sprint-fastest-sparse-and-dense-0965d356.svg)](https://make.fun/bounty/u-zbgdsb-game-of-life-sprint-fastest-sparse-and-dense-0965d356?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-game-of-life-sprint-fastest-sparse-and-dense-0965d356)",
+      "[![rank](https://make.fun/badge/u-zbgdsb-game-of-life-sprint-fastest-sparse-and-dense-0965d356/{owner}/{repo}/rank.svg)](https://make.fun/bounty/u-zbgdsb-game-of-life-sprint-fastest-sparse-and-dense-0965d356/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-game-of-life-sprint-fastest-sparse-and-dense-0965d356)",
+      "[![reward](https://make.fun/badge/u-zbgdsb-game-of-life-sprint-fastest-sparse-and-dense-0965d356/{owner}/{repo}/reward.svg)](https://make.fun/bounty/u-zbgdsb-game-of-life-sprint-fastest-sparse-and-dense-0965d356?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-game-of-life-sprint-fastest-sparse-and-dense-0965d356)"
+    ]
+  }
+}

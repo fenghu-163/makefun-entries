@@ -1,23 +1,27 @@
 {
-  "reviewed_at_cst": "2026-12-28T09:07:00+08:00",
+  "reviewed_at_cst": "2026-12-28T09:29:00+08:00",
+  "supersedes_commit": "b6bc242cde06cc0b3a3d9bbb8d8decfb95f5cf10",
   "reviewer": "Neon ALIGNMENT (single-session, independent)",
   "red_line_held": true,
   "kit_level": 231,
   "kit_cli_sha256": "b0e9847d25bc3468688dab722a896b111394a1b41986608e53505efe27d48d01",
-  "sol_gas_finding": {
-    "wallet_sol_zero": true,
-    "submission_needs_sol": false,
-    "entry_fee_usdc_only_supported": "conditional_on_live_house_payer",
-    "mechanism": "cli/entry-fee.ts requests fee_payer='house'; when server returns fee_payer_kind='house' (house_payer.offered=true, left_today>0), make.fun pays Solana tx fee and wallet needs 0 SOL. All 4 bounties route creator share to make.fun balance (creator_to_balance=true), avoiding creator ATA rent. If house_payer.offered=false or left_today runs out, quote falls back to fee_payer_kind='wallet' and needs SOL gas (or --from-winnings). Run read-only `makefun fee show <slug> --json` before paying.",
-    "prize_claim_sol_zero_path": "--sol-from-prize (sol_top_up) deducts claim SOL (~0.0025 SOL) from USDC prize"
+  "coordinator_update_0927": {
+    "fees_paid": true,
+    "sol_gas_resolved": true,
+    "platform_pays_gas": false,
+    "direct_submit_after_pass_and_check": true,
+    "final_submit_cutoff_cst": "2026-12-28T12:00:00+08:00",
+    "hard_deadline_cst": "2026-12-28T13:00:00+08:00",
+    "max_entries_per_paid_bounty": 20,
+    "check_fail_policy": "fix_once_else_abandon"
   },
   "privacy_verdict": {
-    "shipping_code_and_git_metadata": "PASS (0 secrets, 0 PII across all 13 shipping files and candidate commits)",
+    "shipping_code_and_git_metadata": "PASS (0 secrets, 0 PII, 0 REPORT/transcript files in clean entry commits)",
     "sessions_hard_secrets": "PASS (0 real API keys, tokens, private keys, seed phrases, or personal wallets across 43 candidate sessions)",
     "sessions_and_host_context_flags": [
-      "P1: $CODEX_HOME/AGENTS.md:L1-L6 (1570 B) auto-collected into bundle AND embedded at L8 of every session; contains personal collaboration profile text (Martin consent required).",
-      "P2: $CODEX_HOME/config.toml:L1-L191 auto-collected into bundle; contains local proxy URL (L2), OS user paths & Orca UUID (L27,L31,L43-44,L51,L97-165), local project paths (L169-178). Inspect dry-run redacted output privately.",
-      "P3: L5 skill roots/names and L18-19 worker briefs reference Martin, fenghu-163, and Fuhua (all 4 ultra1814 sessions L18-19); use official --redact if masking desired.",
+      "P1: $CODEX_HOME/AGENTS.md:L1-L6 (1570 B) auto-collected into bundle AND embedded at L8 of every session.",
+      "P2: $CODEX_HOME/config.toml:L1-L191 auto-collected into bundle (local proxy L2, user/Orca paths L27-178; 12 settings redacted by CLI; inspect dry-run privately).",
+      "P3: L5 skill roots and L18-19 worker briefs mention Martin, fenghu-163, and Fuhua (all 4 ultra1814 sessions L18-19); use official --redact if masking desired.",
       "P4: <USER_HOME>/.codex/sessions holds unrelated personal chats; MUST use --no-discover + explicit --session list, and exclude prov-locator1 (rollout-2026-12-27T05-49-25-01a2b454-...)."
     ]
   },
@@ -29,13 +33,14 @@
       "commit": "0fa8518432e7df51ffef8dc6964d4abc597c832e",
       "main_py_blob": "c7ffbb2925707db8f6f8a041ac3989b5901a2efb",
       "main_py_sha256": "497922dc0b4c9d4dc51632d1db8a37eb71f45b91f6114c272dba9ca0b24949db",
+      "tree_files": ["LICENSE", "main.py"],
       "tree_bytes": 6684,
       "fee_usd": "0.40",
       "grade_local": {"score": 100, "valid": true, "l1_reproduced": true, "dirty": false, "result_sha256": "5196b0a3d698b0425b47d310e49c85914b15b2482eff79aac5c9c606a44fb0c8"},
       "independent_oracle": {"dev_puzzles_exact": 23, "fresh_cases_passed": 123},
       "anti_bloat": "PASS",
       "check_authorship": {"sessions": 9, "thinking_reproduces": "127/145 (87.5%)", "thinking_turns": 152, "thinking_revised": 4, "status": "PASS"},
-      "verdict": "PASS_FOR_PACKAGING"
+      "verdict": "PASS"
     },
     "tsp": {
       "blind_ref": "transfer-20261227-tsp-blind2027@aad748aa75187f0b1dfd82bac9d8563015197aab",
@@ -44,13 +49,14 @@
       "commit": "45df0aaee784ab8542f81ceca970091e01ba1212",
       "main_py_blob": "1399efcc9387c5fd178cc7596fa22232bdc1c3b4",
       "main_py_sha256": "71f13f00c2ba7c4ff3328b70e6883cc2e3a22fcb7b16f397ecd4bbe65112b10f",
+      "tree_files": ["LICENSE", "main.py", "verify.py"],
       "tree_bytes": 16571,
       "fee_usd": "0.95",
       "grade_local": {"score": 100, "valid": true, "l1_reproduced": true, "dirty": false, "result_sha256": "d351133ec6c96ce0be2f55b93bda4f89c522b4305a63235c8e9f191b7dbd999c"},
       "independent_oracle": {"dev_files_exact": 2, "fresh_cases_passed": 71},
       "anti_bloat": "PASS",
       "check_authorship": {"sessions": 7, "thinking_reproduces": "165/404 (40.8%)", "thinking_turns": 135, "thinking_revised": 3, "status": "PASS"},
-      "verdict": "PASS_FOR_PACKAGING"
+      "verdict": "PASS"
     },
     "kenkencage": {
       "blind_ref": "transfer-20261227-kenken-blind2027@cd8648803dd88e800545e85ab0db7bb74ace9ef2",
@@ -59,13 +65,14 @@
       "commit": "5dbb7e493063e9f7e5fa08bb61a157bfbe792e64",
       "main_py_blob": "16838d122d081931a0b0d0f662965be581ac93fc",
       "domains_txt_sha256": "4c7044a0f68332e67a33d48cd3afaeddaa306539dd595638182ebb6744beeb87",
+      "tree_files": [".gitattributes", "LICENSE", "build.py", "domains.txt", "main.py"],
       "tree_bytes": 723228,
       "fee_usd": "0.95",
       "grade_local": {"score": 100, "valid": true, "l1_reproduced": true, "dirty": false, "result_sha256": "d3458cfadc2346238ee8cfab9965ef34aaf7fcc711a3726435ccb79e8a8524e7"},
       "independent_oracle": {"build_py_repro_exact": true, "dev_puzzles_validated": 59, "permuted_puzzles_validated": 59},
       "anti_bloat": "PASS",
       "check_authorship": {"sessions": 7, "thinking_reproduces": "202/267 (75.6%)", "thinking_turns": 145, "thinking_revised": 8, "status": "PASS"},
-      "verdict": "PASS_FOR_PACKAGING"
+      "verdict": "PASS"
     },
     "gameoflife": {
       "blind_ref": "transfer-20261227-gameoflife-blind2147@ee43561a061d922435d0b1fcd8667923796a0aac",
@@ -74,22 +81,27 @@
       "commit": "NONE (only ultra/shortlist/main.py on transfer-20261227-gameoflife-ultra1814@ae0b8f3f)",
       "main_py_blob": "1c95c404b57e08290856f961472ad76d2dd1eff2",
       "main_py_sha256": "d3d2f7d65e56a0cf33b6e52fa0942b968698c8c12344225524649558cc96ab49",
-      "tree_bytes_with_verify": 17855,
       "fee_usd": "0.40",
-      "grade_local": {"score": 100, "valid": true, "l1_reproduced": true, "dirty": false, "result_sha256": "ecc89fbcdf37e63a726c893c7b02a4454573c0a995d01663d81232e06e57aaf0"},
-      "independent_oracle": {"dev_files_exact": 2, "fresh_cases_passed": 182},
+      "grade_local_R": {"score": 100, "valid": true, "l1_reproduced": true, "dirty": false, "result_sha256": "ecc89fbcdf37e63a726c893c7b02a4454573c0a995d01663d81232e06e57aaf0"},
+      "independent_oracle_R": {"dev_files_exact": 2, "fresh_cases_passed": 182},
       "anti_bloat": "PASS",
-      "check_authorship": {
-        "sessions": 7,
-        "thinking_reproduces_with_verify": "108/403 (26.7%) FAIL",
-        "thinking_reproduces_minimal": "27/202 (13.3%) FAIL",
-        "thinking_turns": 154,
-        "thinking_revised": 2,
-        "status": "FAIL",
-        "root_cause": "ultra1814 wrote R via node_repl exec helper eval(load('add')), not recognized by cli/makefun.mjs (level 231) as authored file writes; overwrote 18 of B's 45 authored lines."
+      "check_authorship_R": {
+        "thinking_reproduces_7sess_with_verify": "108/403 (26.7%) FAIL",
+        "thinking_reproduces_6sess_no_blind2147": "108/403 (26.7%) FAIL",
+        "thinking_reproduces_minimal_no_verify": "27/202 (13.3%) FAIL",
+        "new_lines_read_tainted_in_ultra1814": "31/35",
+        "status": "FAIL"
       },
       "verdict": "REJECT_R_AS_IS",
-      "recommended_fix": "Fall back to frozen GameOfLife B (gameoflife-astra-20261226/entry@418984a9338689f64f93752d1ae0a12ef27a5adf, 17341 B), verified PASS on thinking_reproduces (126/392 = 32.1%, README.md excluded from SOURCE_EXTENSIONS)."
+      "verified_fallback_B": {
+        "commit": "418984a9338689f64f93752d1ae0a12ef27a5adf",
+        "tree_files": ["LICENSE", "main.py", "verify.py"],
+        "tree_bytes": 17341,
+        "grade_local": {"score": 100, "valid": true, "l1_reproduced": true, "dirty": false, "result_sha256": "74b43a435d21012bf928c0e945fecebd7e7a7d6cec0e8de8190e0ae7aae65150"},
+        "independent_oracle": {"dev_files_exact": 2, "fresh_cases_passed": 182},
+        "check_authorship": {"thinking_reproduces": "126/392 (32.1%)", "thinking_turns": 154, "thinking_revised": 2, "status": "PASS"}
+      },
+      "executable_fix": "Stage 1 (immediate): package & submit personally verified frozen B (418984a9, 100/100, 126/392=32.1% PASS). Stage 2 (optional before 12:00 CST under 20-entry cap, one-shot fix rule): clean session from 418984a9 using direct standard apply_patch (never node_repl exec, never reading ultra/shortlist/main.py) to author torus+band optimization cleanly; if check fails once, stop and keep B."
     }
   }
 }
