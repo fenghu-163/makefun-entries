@@ -1,0 +1,51 @@
+{
+  "node": "v22.20.0",
+  "bundle": "e05d8ac4f823431df8b5b8c6898efccb90b8ada8b5b27cd89335e6d06b47e33c",
+  "libHash": "dc67187521b24025ff952f8c231485a6eb92d6d71d29edd2a08154ffb4376129",
+  "ram": [
+    1434,
+    1402,
+    1404
+  ],
+  "runMs": [
+    283,
+    286
+  ],
+  "identicalFiles": 10,
+  "size": 1710147,
+  "entries": 12,
+  "images": [
+    {
+      "file": "1-title.jpg",
+      "w": 1280,
+      "h": 800,
+      "bytes": 260573,
+      "sha": "26568e54b275f1371b37bf0cc9c59ee62e6c91d0d92065206a96de789bdb2bf4"
+    },
+    {
+      "file": "2-sprint.jpg",
+      "w": 1280,
+      "h": 800,
+      "bytes": 225059,
+      "sha": "b2c77df01457d2d79d08c465f11de12229164a921f83933f10a03e02a44b0d99"
+    },
+    {
+      "file": "3-retry.jpg",
+      "w": 1280,
+      "h": 800,
+      "bytes": 228242,
+      "sha": "f88d054d50bf7f93e39e53b4ae1e34d647129c7ddbbdc886923431df13ee5ca4"
+    }
+  ],
+  "refs": [
+    "sprint.js",
+    "city.js",
+    "screen.js",
+    "play.js",
+    "kit.svg"
+  ],
+  "gameBytes": 24948,
+  "gameFiles": 6,
+  "dossierBytes": 971325,
+  "dossierSha256": "9ff4f38c4c767032e0def425c841ec3040417e5184efcf81fc330635915ef972"
+}

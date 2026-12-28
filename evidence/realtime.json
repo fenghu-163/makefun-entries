@@ -1,0 +1,22 @@
+{
+  "version": "159.0.8154.113",
+  "ramMin": 1112,
+  "errors": [],
+  "requests": [
+    "/index.html",
+    "/kit.svg",
+    "/sprint.js",
+    "/city.js",
+    "/screen.js",
+    "/play.js"
+  ],
+  "firstRun": {
+    "time": 506,
+    "hearts": 0,
+    "score": 400,
+    "over": true,
+    "audio": "running",
+    "clock": 8622.899999976158
+  },
+  "retry": true
+}

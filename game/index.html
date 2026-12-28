@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VOLT PAW • Rail Sprint</title>
+<style>
+  html,body { height:100%; margin:0; background:#080520; overflow:hidden }
+  body { display:grid; place-items:center; touch-action:none; user-select:none }
+  canvas { display:block; width:min(100vw,160vh); height:auto; cursor:pointer }
+  output { position:absolute; clip-path:inset(100%) }
+</style>
+<canvas width="1280" height="800" aria-label="Volt Paw. Space or tap to start, change rails or replay. Catch yellow bolts. Dodge red mines. Flip late for a perfect dodge."></canvas>
+<output aria-live="polite"></output>
+<img hidden src="kit.svg" alt="">
+<script src="sprint.js"></script>
+<script src="city.js"></script>
+<script src="screen.js"></script>
+<script src="play.js"></script>
+</html>

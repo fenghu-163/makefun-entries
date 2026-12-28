@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="670" viewBox="0 0 700 670">
+ <defs>
+  <linearGradient id="fur" x2=".4" y2="1">
+   <stop stop-color="#6337c6"/><stop offset=".42" stop-color="#272262"/><stop offset="1" stop-color="#100c30"/>
+  </linearGradient>
+  <linearGradient id="pink" x2=".2" y2="1">
+   <stop stop-color="#ffaca3"/><stop offset=".32" stop-color="#ff5077"/><stop offset=".7" stop-color="#ff1361"/><stop offset="1" stop-color="#ae087d"/>
+  </linearGradient>
+  <linearGradient id="ice" x2=".4" y2="1">
+   <stop stop-color="white"/><stop offset=".45" stop-color="#89ffff"/><stop offset="1" stop-color="#00bbed"/>
+  </linearGradient>
+  <linearGradient id="gold" x2="0" y2="1">
+   <stop stop-color="#ffffba"/><stop offset=".55" stop-color="#ffeb11"/><stop offset="1" stop-color="#ff8a05"/>
+  </linearGradient>
+  <path id="head" d="M163 195 Q133 109 159 22 Q174 9 300 108 Q362 91 451 110 Q536 46 581 51 Q606 100 579 215 L627 190 607 253 654 248 614 312 646 326 559 355 Q506 421 382 423 Q232 423 169 355 L89 325 124 311 74 253 130 263 98 199Z"/>
+  <path id="paw" d="M-91 28 C-132 -9 -107 -59 -75 -58 C-76 -121 -3 -140 19 -98 C65 -144 126 -82 99 -37 C144 -28 131 39 95 48 C83 110 -31 142 -70 86Z"/>
+ </defs>
+ <g stroke="#090724" stroke-width="13" stroke-linejoin="round" stroke-linecap="round">
+  <!-- Streaming scarf and the trailing leg -->
+  <path fill="url(#pink)" stroke="#ff927f" stroke-width="6" d="M334 395 Q243 434 163 377 Q85 325 1 373 L85 382 15 432 Q92 413 143 449 Q211 508 312 467Z"/>
+  <path fill="#850866" stroke="none" d="M45 420 Q126 374 189 431 L165 407 Q221 443 282 429 L254 473 Q204 486 159 448 Q98 407 45 420"/>
+  <path fill="url(#fur)" stroke="#4ffbff" stroke-width="8" d="M364 442 Q306 411 205 498 L173 530 C103 504 75 586 114 621 Q147 645 197 613 L321 584Z"/>
+  <path fill="url(#fur)" d="M244 460 Q183 552 264 586 Q347 617 455 520 L445 429Z"/>
+  <path fill="#8050ed" stroke="none" d="M290 581 Q362 575 383 543 L372 567 419 537 Q349 600 290 581"/>
+  <path fill="#fe2757" d="M215 375 Q263 478 451 462 L532 379Z"/>
+  <path fill="url(#pink)" d="M204 370 Q368 430 533 365 Q523 425 458 445 L339 491 Q237 452 204 370"/>
+  <path fill="#ff9c81" stroke="none" d="M222 389 Q346 440 482 393 L373 442 397 424 Q284 451 222 389"/>
+  <path fill="url(#gold)" stroke-width="8" d="M344 446 L383 466 371 509 322 514 307 475Z"/>
+  <path fill="#ff7819" stroke="none" d="M312 477 L349 494 379 467 368 506 324 510Z"/>
+  <path fill="#fff" stroke="none" d="M326 470 L343 452 352 466 333 481Z"/>
+  <!-- Cocked head and electric ear rims -->
+  <g transform="rotate(-6 376 255)">
+   <use href="#head" stroke="#4bffff" stroke-width="23"/>
+   <use href="#head" fill="url(#fur)"/>
+   <path fill="#8762ff" stroke="none" d="M169 35 L286 112 226 117 169 69 160 128Z M248 151 Q355 77 481 136 L423 125 454 146 Q386 119 314 146 L327 133Z"/>
+   <path fill="url(#pink)" stroke-width="9" d="M188 203 Q164 147 180 61 L287 144Z M480 140 Q525 96 565 78 Q582 120 553 213Z"/>
+   <path fill="#b00d73" stroke="none" d="M186 90 L251 152 191 180 Q181 134 220 139Z M511 152 L553 97 540 148 562 126 548 188Z"/>
+   <path fill="#713cd3" stroke="none" d="M126 226 L215 250 178 200 256 240 193 336 119 275 159 279Z M502 174 L558 160 540 194 579 182 556 228Z"/>
+   <path fill="#161039" stroke="none" d="M167 230 L242 141 232 171 280 147 257 192 182 262Z M524 168 L588 207 539 198Z"/>
+   <path fill="#3e3392" stroke="none" d="M168 311 Q232 400 320 390 L265 368 386 392 515 377 Q381 455 222 374Z"/>
+   <!-- Faceted midnight visor -->
+   <path fill="#071029" stroke="#776aff" stroke-width="8" d="M196 227 Q220 158 329 198 Q385 221 459 198 Q578 159 587 238 Q601 338 502 340 Q446 339 399 321 Q355 333 300 339 Q175 354 196 227Z"/>
+   <path fill="#1e2658" stroke="none" d="M217 210 Q240 183 301 199 L225 314 Q180 261 217 210 M323 203 L339 208 251 328 239 323Z M499 193 L540 191 464 326 434 320Z"/>
+   <path fill="url(#ice)" stroke="#0baacc" stroke-width="6" d="M250 222 Q303 242 354 274 Q320 330 277 300 Q235 271 250 222Z M551 214 Q564 255 536 291 Q498 324 457 274Z"/>
+   <path fill="#fff" stroke="none" d="M254 226 L343 273 266 248Z M547 219 L544 239 470 271Z"/>
+   <path fill="#ff5187" stroke-width="6" stroke="#ff5187" d="M234 302 L225 311 M250 311 L242 321 M567 301 L558 311 M579 294 L571 305"/>
+   <path fill="url(#gold)" stroke-width="8" d="M383 117 L440 113 399 162 439 157 361 235 377 185 340 190Z"/>
+   <path fill="#fff" stroke="none" d="M352 182 L387 123 423 119 389 133Z"/>
+   <!-- Fangs, whiskers and cheek stripes -->
+   <path fill="#07051f" stroke-width="6" d="M345 330 Q386 344 403 320 Q419 337 455 322 Q406 437 345 330Z"/>
+   <path fill="#fc547b" stroke="none" d="M381 366 Q398 343 428 356 Q408 387 381 366Z"/>
+   <path fill="#fff" stroke="none" d="M353 335 L385 336 371 352Z M421 334 L448 328 429 348Z"/>
+   <path fill="#fc7398" stroke-width="7" d="M382 304 Q402 295 424 302 Q416 320 403 324 Q391 323 382 304Z"/>
+   <path fill="none" stroke="#47f9ff" stroke-width="7" d="M166 299 L61 281 M172 321 L57 338 M589 292 L661 276 M580 314 L659 330"/>
+   <path fill="#fe489c" stroke="none" d="M126 226 L191 247 174 268 192 285 154 270Z M614 220 L596 253 586 215Z"/>
+   <path fill="#d7ffff" stroke="none" d="M159 25 L202 52 165 43 146 109Z M289 106 L367 96 335 109Z M551 55 L584 49 593 89 573 60Z"/>
+  </g>
+  <!-- Jet gauntlet -->
+  <g transform="translate(187 490) rotate(-30) scale(.68)">
+   <use href="#paw" fill="#2b2264" stroke="#43f8ff" stroke-width="23"/>
+   <use href="#paw" fill="url(#fur)"/>
+   <path fill="none" stroke="#7e6dfb" stroke-width="10" d="M-85 -38 Q-43 -12 -54 30 M-19 -81 Q19 -49 4 9 M56 -81 Q94 -51 68 -7"/>
+   <path fill="url(#ice)" stroke="none" d="M-103 -21 L-154 36 -95 13Z M-58 7 L-93 72 -37 40Z M0 4 L-15 65 25 29Z"/>
+  </g>
+  <!-- The leading paw is coming out of the picture plane. -->
+  <g transform="translate(506 499) rotate(16) scale(1.19)">
+   <use href="#paw" stroke="#59ffff" stroke-width="24"/>
+   <use href="#paw" fill="url(#fur)" stroke-width="11"/>
+   <path fill="#7062e7" stroke="none" d="M-98 -18 Q-91 -99 -47 -16 Q-24 -42 -69 -63 Q-53 -134 1 -104 L-14 -76 19 -66 Q40 -127 95 -68 Q78 -112 27 -88 L15 -102 Q-37 -141 -72 -54 Q-108 -49 -98 -18Z"/>
+   <g fill="url(#pink)" stroke-width="7">
+    <ellipse cx="-74" cy="-14" rx="25" ry="33" transform="rotate(-29 -74 -14)"/>
+    <ellipse cx="-25" cy="-65" rx="26" ry="32" transform="rotate(-13 -25 -65)"/>
+    <ellipse cx="47" cy="-70" rx="26" ry="32" transform="rotate(27 47 -70)"/>
+    <ellipse cx="90" cy="-10" rx="24" ry="30" transform="rotate(33 90 -10)"/>
+    <path d="M-53 62 Q-66 41 -34 24 Q-4 -23 22 -10 Q43 -7 52 12 Q83 24 62 54 Q52 65 25 62 Q-33 95 -53 62Z"/>
+   </g>
+   <path fill="url(#gold)" stroke="none" d="M9 1 L36 -2 16 24 37 19 -5 61 3 36 -17 40Z"/>
+   <path fill="none" stroke="#fff8e8" stroke-width="6" d="M-86 -23 L-81 -30 M-38 -73 L-31 -81 M38 -80 L48 -86 M87 -20 L93 -24 M-39 46 L-28 37"/>
+  </g>
+ </g>
+</svg>
