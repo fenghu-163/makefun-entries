@@ -3,6 +3,7 @@ import os
 
 
 FLOOR = bytes(i == 46 for i in range(256))
+PORTALS = bytes(i in (10, 46) for i in range(256))
 EMPTY = bytes(49 if i == 46 else 48 for i in range(256))
 
 
@@ -14,7 +15,8 @@ def walk(h, w, colors, steps, degree, wrap, grid):
         stride += 1
     # Zero is closed, one is open. Negative sentinels redirect an edge
     # crossing, including a diagonal across both edges, to its real cell.
-    cells = list(grid.translate(FLOOR))
+    floor = grid.translate(PORTALS if wrap else FLOOR)
+    cells = list(floor)
     cells.extend([0] * (2 * stride + 2))
     if wrap:
         for y in range(-1, h + 1):
@@ -33,6 +35,20 @@ def walk(h, w, colors, steps, degree, wrap, grid):
     offsets = (-1, 1, -stride, stride)
     if degree == 8:
         offsets += (stride + 1, stride - 1, 1 - stride, -1 - stride)
+
+    # Build one byte per cell, with one bit per possible exit. Translate
+    # the whole plane at once in each direction. Keep wrap portals enabled
+    # here and inspect the actual destination only when we cross one.
+    margin = b'\1' * (stride + 1) if wrap else b''
+    plane = int.from_bytes(margin + floor + margin, 'little')
+    exits = 0
+    directions = [()]
+    for bit, offset in enumerate(offsets):
+        shift = offset * 8 - bit
+        exits |= plane >> shift if shift > 0 else plane << -shift
+        directions += [subset + (offset,) for subset in directions]
+    size = len(floor) + 2 * len(margin) + stride + 1
+    codes = exits.to_bytes(size, 'little')[len(margin):]
     for p in queue:
         stamp = cells[p]
         if not stamp:
@@ -42,7 +58,7 @@ def walk(h, w, colors, steps, degree, wrap, grid):
         if stamp < 16:
             continue
         claim = stamp - 8
-        for offset in offsets:
+        for offset in directions[codes[p]]:
             q = p + offset
             if other := cells[q]:
                 if other < 0:
@@ -57,6 +73,10 @@ def walk(h, w, colors, steps, degree, wrap, grid):
                     cells[q] = 0
                     counts[-1] += 1
     return counts
+
+
+def merge(bag, color, claim):
+    bag[color] = bag[color] | claim if color in bag else claim
 
 
 def solve(h, w, colors, steps, degree, wrap, grid):
@@ -75,9 +95,8 @@ def solve(h, w, colors, steps, degree, wrap, grid):
     tw = (w - 1) // nx + 1
     stride = tw + 1
     target = 4000 if nx > 1 else (6000 if w < 96 else 10000)
-    th = target // stride
-    ny = (h - 1) // th + 1
-    th = (h - 1) // ny + 1
+    bands = (h * stride - 1) // target + 1
+    th = (h - 1) // bands + 1
     ny = (h - 1) // th + 1
     outside = ny * nx
     first = ((1 << (th * stride)) - 1) // ((1 << stride) - 1)
@@ -137,11 +156,9 @@ def solve(h, w, colors, steps, degree, wrap, grid):
             if nx > 1:
                 if edge := bits & first:
                     if a := edge << ls & free[left]:
-                        bag = bags[left]
-                        bag[color] = bag[color] | a if color in bag else a
+                        merge(bags[left], color, a)
                 if a := bits >> rs & first & free[right]:
-                    bag = bags[right]
-                    bag[color] = bag[color] | a if color in bag else a
+                    merge(bags[right], color, a)
             elif wrap:
                 if edge := bits & first:
                     side |= edge << ls
@@ -150,16 +167,13 @@ def solve(h, w, colors, steps, degree, wrap, grid):
             if degree == 8:
                 bits |= side
             if a := (side | bits << stride | bits >> stride) & free[i]:
-                bag = bags[i]
-                bag[color] = bag[color] | a if color in bag else a
+                merge(bags[i], color, a)
             if edge := bits & top:
                 if a := edge << us & free[up]:
-                    bag = bags[up]
-                    bag[color] = bag[color] | a if color in bag else a
+                    merge(bags[up], color, a)
             if edge := bits >> ds:
                 if a := edge & free[down]:
-                    bag = bags[down]
-                    bag[color] = bag[color] | a if color in bag else a
+                    merge(bags[down], color, a)
 
         active = []
         for i, bag in enumerate(bags):
