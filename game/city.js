@@ -105,9 +105,10 @@ function solarFlare(x, y, radius) {
   pen.restore();
 }
 
-function posterBackground(t) {
+function posterBackground(t, showRails = false) {
   pen.drawImage(skyline, 0, 0);
-  solarFlare(928, 358, 269);
+  if (showRails) solarFlare(880, 253, 211);
+  else solarFlare(928, 358, 269);
   const shade = pen.createLinearGradient(0, 0, 830, 0);
   shade.addColorStop(0, '#0a0633dc');
   shade.addColorStop(.58, '#0a0633c0');
@@ -122,6 +123,7 @@ function posterBackground(t) {
     path('M'+x+' '+y+'l'+w+' -5 -54 '+(i%5+3)+'Z', ['#cd268483','#8a68fe7e','#02eaff7a'][i%3]);
   }
   pen.restore();
+  if (showRails) return;
   path('M375 795L663 676 569 665 719 599 607 615 905 475 1254 518 913 651 973 656 616 806Z', '#5916c7');
   path('M393 808L820 624 617 658 942 506 1280 522 923 626 1016 616 415 825Z', '#0ceaff');
   path('M556 779L903 622 775 644 1025 562 1237 553 929 608 1002 606Z', '#f6ffff');

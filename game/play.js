@@ -52,7 +52,7 @@ function frame(stamp) {
       if (run.finished) {
         best = Math.max(best, run.score);
         try { localStorage.setItem('voltpaw.best', String(best)); } catch {}
-        statusText.value = 'Game over. Score '+run.score+'. Press Space to retry.';
+        statusText.value = (run.hearts ? '60s CLEAR! ' : 'Game over. ')+'Score '+run.score+'. Press Space to retry.';
       }
     }
     if (run.finished) gameOver(run, best, now);

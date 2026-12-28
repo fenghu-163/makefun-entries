@@ -63,6 +63,7 @@ const trace = JSON.parse(readFileSync(new URL('evidence/offline.json', import.me
 let seed = 155;
 const replay = new Sprint(() => (seed = seed * 16807 % 2147483647) / 2147483647);
 const beats = new Set(trace.beats);
+assert.deepEqual(trace.shots.slice(1).map(shot => [shot.time, shot.score]), [[3159, 62950], [3600, 81750]]);
 for (const shot of trace.shots.slice(1)) {
   while (replay.time < shot.time && !replay.finished) {
     if (beats.has(replay.time)) assert.ok(replay.flipRails());
@@ -72,5 +73,10 @@ for (const shot of trace.shots.slice(1)) {
     assert.equal(replay[key], shot[key], key);
   }
   assert.equal(replay.finished, shot.over);
+  if (!shot.over) {
+    assert.equal(replay.time - replay.lastFlip, 14);
+    assert.equal(replay.time - replay.lastPerfect, 3);
+    assert.equal(replay.gates[replay.next].at - replay.time, 33);
+  }
 }
 console.log('32 full sprints, four timing boundaries, one knockout and the Chrome replay passed.');

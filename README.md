@@ -24,6 +24,6 @@ The game is original. The unchanged dossier library in `vendor/` comes from the 
 
 ## Verification
 
-The three images are full 1280 × 800 Chrome renders. [Offline replay](evidence/offline.json) records their states and the Space presses in ticks. Browser time was advanced deterministically with a seeded random stream. The game itself has no replay or screenshot mode. The simulation test also reproduces the 25,350-point live frame and 81,750-point finish from those inputs.
+The three images are full 1280 × 800 Chrome renders. [Offline replay](evidence/offline.json) records their states and the Space presses in ticks. For capture, the browser supplied a clock starting the run at 302 ms and a random stream seeded with 155. The game itself has no replay or screenshot mode. At tick 3,159, 14 ticks after a flip, the HUD shows 62,950 points and eight seconds left. The simulation test reproduces that frame and the 81,750-point clear at tick 3,600 with 32 Perfect catches and a 75-bolt streak.
 
 [Real-time play](evidence/realtime.json) used a local static server, normal browser time, keyboard and pointer input, and a connection policy blocking external resources. [Build results](evidence/verified.json) record the two identical Node 22 outputs, JPEG hashes and independent dossier rebuild. The official judge compares screenshots and a short source outline on the server. Arcade points do not determine the competition rank.

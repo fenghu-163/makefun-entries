@@ -1,22 +1,57 @@
 {
   "version": "159.0.8154.113",
-  "ramMin": 1112,
+  "ramMin": 803,
   "errors": [],
   "requests": [
-    "/index.html",
-    "/kit.svg",
-    "/sprint.js",
-    "/city.js",
-    "/screen.js",
-    "/play.js"
+    "index.html",
+    "kit.svg",
+    "sprint.js",
+    "city.js",
+    "screen.js",
+    "play.js",
+    "favicon.ico"
   ],
+  "external": [],
   "firstRun": {
-    "time": 506,
-    "hearts": 0,
-    "score": 400,
-    "over": true,
+    "time": 3600,
+    "hearts": 3,
+    "score": 82500,
+    "perfects": 32,
+    "longest": 75,
+    "finished": true,
     "audio": "running",
-    "clock": 8622.899999976158
+    "stage": [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        900
+      ],
+      [
+        3,
+        1800
+      ],
+      [
+        4,
+        2700
+      ]
+    ],
+    "keys": 23,
+    "mouse": 27,
+    "runAtEnd": {
+      "t": 60015.90000003576,
+      "observed": 60023.80000001192
+    },
+    "timingMs": {
+      "p50": 16.69999999999709,
+      "p95": 16.700000000004366,
+      "longest": 266.6,
+      "over50": 1
+    }
   },
-  "retry": true
+  "retry": true,
+  "idleKnockout": 314,
+  "reloadBest": 82500
 }
